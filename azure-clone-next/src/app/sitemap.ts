@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { getBlogSlugs, getMarketingSlugs } from '@/lib/content';
+import { NOINDEX_PATHS } from '@/lib/noindex';
 
 const BASE = 'https://azure.folio3.com';
 
@@ -26,7 +27,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/case-studies/agentic-document-knowledge-workflow-and-compliance-solution/',
   ];
   // every catch-all design page (so the sitemap covers the full site, not a hardcoded subset)
-  const marketing = getMarketingSlugs().map((p) => `/${p.slug.join('/')}/`);
+  const marketing = getMarketingSlugs().map((p) => `/${p.slug.join('/')}/`).filter((p) => !NOINDEX_PATHS.has(p));
 
   const staticRoutes = Array.from(new Set([...bespoke, ...marketing])).map((path) => ({
     url: `${BASE}${path}`,

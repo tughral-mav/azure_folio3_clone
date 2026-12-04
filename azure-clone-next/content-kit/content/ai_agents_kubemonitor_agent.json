@@ -1,8 +1,8 @@
 {
   "url": "https://azure.folio3.com/ai-agents/kubemonitor-agent/",
   "meta": {
-    "title": "KubeMonitor Copilot: Conversational Kubernetes Observability",
-    "description": "Real-time Kubernetes monitoring made conversational. Instantly track pod status, view detailed metrics, and check resource usage using simple, natural language commands.",
+    "title": "KubeMonitor Copilot: AI Agent for Kubernetes",
+    "description": "KubeMonitor Copilot is an AI agent for Kubernetes monitoring. Check pod status, metrics and resource usage across namespaces using plain language.",
     "canonical": "https://azure.folio3.com/ai-agents/kubemonitor-agent/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2025/11/kubernetes.webp",
     "h1Count": 1

@@ -6,7 +6,8 @@
     "description": "Azure, Microsoft's cloud computing platform, serves as the foundation around which the Power Platform was constructed. When employing the Power Platform, enables businesses to take advantage of the scalability and stability offered by Azure. In addition, the Power Platform's and Azure's tight integration provides companies with a streamlined experience when it comes to developing and deploying apps.",
     "canonical": "https://azure.folio3.com/blog/power-platform-on-azure/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2023/05/x835687_Cloud_storage_Data_transfer_protection_and_data_center__b11a9918-d1d5-4e3e-936f-2a177cbe11e4.png",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoDescription": "Learn what the Power Platform on Azure is, its main components and the benefits of building on Azure. See how to get started with this beginner guide."
   },
   "sections": [
     {

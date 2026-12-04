@@ -6,7 +6,8 @@
     "description": "Master connecting to AWS data sources with Fabric for hybrid cloud. Steps for secure data transfer and analysis for a scalable, cost-efficient system.",
     "canonical": "https://azure.folio3.com/blog/connecting-to-aws-data-sources-with-microsoft-fabric/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2024/10/connecting-to-aws-data-sources-with-fabric.jpg",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "AWS Data Sources in Microsoft Fabric: Hybrid Cloud"
   },
   "sections": [
     {

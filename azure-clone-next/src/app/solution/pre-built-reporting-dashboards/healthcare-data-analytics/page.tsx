@@ -279,21 +279,7 @@ const jsonLd = {
         'Healthcare analytics solutions from Folio3: pre-built, HIPAA-ready Power BI and Microsoft Fabric dashboards for hospitals, clinics and payers that connect to EHR, claims and finance data.',
       provider: { '@id': `${ORIGIN}/#organization` },
       areaServed: ['US', 'GB', 'Middle East', 'AU'],
-      isRelatedTo: [
-        { '@type': 'SoftwareApplication', name: 'Microsoft Power BI' },
-        { '@type': 'SoftwareApplication', name: 'Microsoft Fabric' },
-      ],
       url: CANONICAL,
-    },
-    {
-      '@type': 'Organization',
-      '@id': `${ORIGIN}/#organization`,
-      name: 'Folio3',
-      url: `${ORIGIN}/`,
-      sameAs: [
-        'https://marketplace.microsoft.com/nb-no/product/folio3software.fabric_solution_discovery',
-        'https://www.linkedin.com/company/folio3',
-      ],
     },
     {
       '@type': 'WebPage',
@@ -319,7 +305,7 @@ const jsonLd = {
       '@type': 'ItemList',
       name: 'Pre-built Power BI healthcare dashboards',
       numberOfItems: catalog.length,
-      itemListElement: catalog.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: d.name })),
+      itemListElement: catalog.map((d, i) => ({ '@type': 'ListItem', position: i + 1, name: d.name, url: `${CANONICAL}#dashboards` })),
     },
     {
       '@type': 'FAQPage',

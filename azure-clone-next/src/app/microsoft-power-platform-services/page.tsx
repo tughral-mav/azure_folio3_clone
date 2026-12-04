@@ -16,7 +16,7 @@ const FORM = '#pgForm';
 export const metadata: Metadata = {
   title: 'Microsoft Power Platform Consulting Services',
   description:
-    'Drive enterprise innovation with Microsoft Power Platform consulting — Power Apps, Power Automate, Power BI, Power Pages and Copilot Studio for agile, low-code business transformation.',
+    'Microsoft Power Platform consulting for Power Apps, Power Automate, Power BI, Power Pages and Copilot Studio. Build low-code apps faster. Talk to us.',
   alternates: { canonical: `/${SLUG}/` },
 };
 

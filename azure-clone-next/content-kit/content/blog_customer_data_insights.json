@@ -6,7 +6,8 @@
     "description": "Lead the market by profiting from customer data insights via personalized marketing. Types, sources, and analysis of customer data unfolded.",
     "canonical": "https://azure.folio3.com/blog/customer-data-insights/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2024/06/customer-data-insights.jpg",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Customer Data Insights for Personalized Marketing"
   },
   "sections": [
     {
@@ -104,7 +105,7 @@
       "headings": [
         {
           "tag": "h1",
-          "text": "Leveraging Customer Data Insights for Personalized Marketing"
+          "text": "Using Customer Data Insights for Personalized Marketing"
         },
         {
           "tag": "h2",
