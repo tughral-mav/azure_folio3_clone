@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getCaptured, getMarketingSlugs, getFaq } from '@/lib/content';
 import { CapturedRenderer } from '@/components/CapturedRenderer';
@@ -36,6 +37,64 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     alternates: { canonical: `/${slug.join('/')}/` },
     openGraph: { title, description, type: 'website', url: `/${slug.join('/')}/`, ...(ogImage ? { images: [ogImage] } : {}) },
   };
+}
+
+/** Hub pages that the live site left as empty shells (no H1, no body). Each gets a real H1, a
+ *  one-line intro and crawlable links to its existing child pages (SEO batch 1, approved). */
+const HUBS: Record<string, { h1: string; intro: string; links: { label: string; href: string }[] }> = {
+  'ai-agents': {
+    h1: 'Azure AI Agents Built on Microsoft Copilot',
+    intro: 'Explore the AI agents Folio3 builds on Microsoft Azure and Copilot. Each page explains what the agent does and how it works.',
+    links: [
+      { label: 'IT Asset Management Agent', href: '/ai-agents/it-asset-management-agent/' },
+      { label: 'KubeMonitor Kubernetes Agent', href: '/ai-agents/kubemonitor-agent/' },
+      { label: 'SmartExpense Agent', href: '/ai-agents/smartexpense-agent/' },
+      { label: 'AI Ticketing and Customer Service Agent', href: '/ai-agents/ai-powered-ticketing-and-customer-service-agent/' },
+      { label: 'Microsoft Fabric Data Agents', href: '/ai-agents/fabric-data-agents/' },
+    ],
+  },
+  solution: {
+    h1: 'Pre-Built Azure Solutions for Data, Reporting and Apps',
+    intro: "Browse Folio3's pre-built solutions for Microsoft Azure, Power BI and Dynamics 365.",
+    links: [
+      { label: 'Pre-Built Reporting Dashboards', href: '/solution/pre-built-reporting-dashboards/' },
+      { label: 'IntelliFabric Self-Service Analytics', href: '/solution/intellifabric/' },
+      { label: 'Dynamics 365 CPQ Solution', href: '/solution/dynamics-365-cpq/' },
+      { label: 'Employee Self-Service App', href: '/solution/folio3-employee-self-service-app/' },
+    ],
+  },
+  copilotsolutions: {
+    h1: 'Microsoft Copilot Solutions for Every Team',
+    intro: 'Explore pre-built Copilot agents and use cases for finance, HR, retail and recruitment teams.',
+    links: [
+      { label: 'AI Scenario Library', href: '/ai-scenario-library/' },
+      { label: 'Copilot in Finance', href: '/ai-scenario-library/finance/' },
+      { label: 'Copilot for HR Teams', href: '/ai-scenario-library/human-resources/' },
+      { label: 'Copilot in Retail', href: '/ai-scenario-library/copilot-in-retail/' },
+      { label: 'Copilot for Recruitment', href: '/ai-powered-solutions/copilot-for-recruitment/' },
+    ],
+  },
+};
+
+function HubIntro({ hub }: { hub: (typeof HUBS)[string] }) {
+  return (
+    <section className="bg-surface-tint py-16 lg:py-20">
+      <div className="container-x">
+        <h1 className="max-w-3xl text-3xl font-bold leading-tight text-ink lg:text-5xl">{hub.h1}</h1>
+        <p className="mt-4 max-w-2xl text-lg text-body">{hub.intro}</p>
+        <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {hub.links.map((l) => (
+            <li key={l.href}>
+              <Link href={l.href} className="flex h-full items-center justify-between gap-3 rounded-xl border border-surface-line bg-white p-5 font-semibold text-ink shadow-card transition-colors hover:text-brand">
+                {l.label}
+                <span aria-hidden="true" className="text-brand">→</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
 }
 
 function titleFromSlug(slug: string[]) {
@@ -99,6 +158,7 @@ export default async function MarketingPage({ params }: { params: Promise<{ slug
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
+      {HUBS[slug.join('/')] && <HubIntro hub={HUBS[slug.join('/')]} />}
       <CapturedRenderer page={page} title={title} slug={slug[slug.length - 1]} faq={getFaq(slug.join('/'))} />
     </>
   );

@@ -6,7 +6,8 @@
     "description": "Discover the top business intelligence tools. Compare features of leading BI platforms to choose the best solution for data-driven decisions.",
     "canonical": "https://azure.folio3.com/blog/top-business-intelligence-tools/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2025/11/top-business-intelligence-tools.jpg",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Top Business Intelligence Tools Compared"
   },
   "sections": [
     {
@@ -104,7 +105,7 @@
       "headings": [
         {
           "tag": "h1",
-          "text": "Top Business Intelligence Tools in 2025"
+          "text": "Top Business Intelligence Tools"
         },
         {
           "tag": "h2",

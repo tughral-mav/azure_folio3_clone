@@ -14,10 +14,10 @@ const TITLE = 'Azure Cloud Migration Services';
 const DESC = "Move servers, apps and databases to Azure with Folio3's Azure cloud migration services. Free assessment, phased plan, ongoing support.";
 
 export const metadata: Metadata = {
-  title: TITLE, // layout template appends "| Folio3 Azure"
+  title: TITLE, // layout template appends "| Folio3"
   description: DESC,
   alternates: { canonical: PATH },
-  openGraph: { title: `${TITLE} | Folio3 Azure`, description: DESC, type: 'website', url: PATH },
+  openGraph: { title: `${TITLE} | Folio3`, description: DESC, type: 'website', url: PATH },
 };
 
 const ICON_PATHS: Record<string, string> = {
@@ -176,7 +176,7 @@ function CtaButton({ children, href = FORM }: { children: React.ReactNode; href?
 export default function AzureCloudMigrationPage() {
   const pageUrl = `${ORIGIN}${PATH}`;
   const ld = [
-    { '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${pageUrl}#webpage`, url: pageUrl, name: `${TITLE} | Folio3 Azure`, description: DESC, isPartOf: { '@id': `${ORIGIN}/#website` }, breadcrumb: { '@id': `${pageUrl}#breadcrumb` }, inLanguage: 'en-US' },
+    { '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${pageUrl}#webpage`, url: pageUrl, name: `${TITLE} | Folio3`, description: DESC, isPartOf: { '@id': `${ORIGIN}/#website` }, breadcrumb: { '@id': `${pageUrl}#breadcrumb` }, inLanguage: 'en-US' },
     {
       '@context': 'https://schema.org', '@type': 'BreadcrumbList', '@id': `${pageUrl}#breadcrumb`,
       itemListElement: [

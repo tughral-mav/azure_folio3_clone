@@ -70,8 +70,9 @@ export function Header() {
                   {item.label}
                 </Link>
               )}
-              {item.children && openIdx === i && (
-                <div className="absolute left-0 top-full w-64 rounded-lg border border-surface-line bg-white p-2 shadow-cardHover">
+              {/* always in the HTML (crawlable <a href> links); shown/hidden with CSS only */}
+              {item.children && (
+                <div className={clsx('absolute left-0 top-full w-64 rounded-lg border border-surface-line bg-white p-2 shadow-cardHover', openIdx !== i && 'hidden')}>
                   {item.children.map((c) =>
                     c.children ? (
                       // item with a nested flyout submenu (e.g. Azure Data Analytics, Copilot Agent)
@@ -94,8 +95,8 @@ export function Header() {
                           <span>{c.label}</span>
                           <ChevronRight />
                         </Link>
-                        {openSub === c.label && (
-                          <div className="absolute left-full top-0 ml-1 w-64 rounded-lg border border-surface-line bg-white p-2 shadow-cardHover">
+                        {(
+                          <div className={clsx('absolute left-full top-0 ml-1 w-64 rounded-lg border border-surface-line bg-white p-2 shadow-cardHover', openSub !== c.label && 'hidden')}>
                             {c.children.map((gc) => (
                               <Link key={gc.href} href={gc.href} className="block rounded-md px-3 py-2 text-sm text-body hover:bg-surface-tint hover:text-brand">
                                 {gc.label}

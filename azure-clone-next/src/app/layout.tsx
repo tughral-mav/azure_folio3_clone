@@ -32,7 +32,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://azure.folio3.com'),
   title: {
     default: 'Folio3 | Azure Cloud Services',
-    template: '%s | Folio3 Azure',
+    template: '%s | Folio3',
   },
   description:
     'Microsoft Solutions Partner for Azure cloud, data analytics, Microsoft Fabric and Copilot. Build, run and manage applications with Folio3.',

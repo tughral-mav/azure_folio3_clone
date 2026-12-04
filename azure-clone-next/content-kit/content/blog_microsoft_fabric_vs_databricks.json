@@ -6,7 +6,8 @@
     "description": "Compare Microsoft Fabric and DataBricks to decide which suits your analytics needs. Learn about pricing and how Folio3 can boost your data strategy.",
     "canonical": "https://azure.folio3.com/blog/microsoft-fabric-vs-databricks/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2024/04/microsoft-fabric-vs-databricks.jpg",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Microsoft Fabric vs Databricks: Which to Choose?"
   },
   "sections": [
     {
@@ -104,7 +105,7 @@
       "headings": [
         {
           "tag": "h1",
-          "text": "Microsoft Fabric Vs DataBricks: A Guide for Analytics Landscape in 2024"
+          "text": "Microsoft Fabric Vs DataBricks: A Guide to the Analytics Landscape"
         },
         {
           "tag": "h2",

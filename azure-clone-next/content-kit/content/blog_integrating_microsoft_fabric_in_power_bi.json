@@ -6,7 +6,9 @@
     "description": "Learn to integrate Microsoft Fabric with Power BI. Study administrative roles and features for tenants and test the integration to boost data analytics capabilities.",
     "canonical": "https://azure.folio3.com/blog/integrating-microsoft-fabric-in-power-bi/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2024/05/microsoft-fabric-power-bi.jpg",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Fabric Power BI Integration: A How-To Guide",
+    "seoDescription": "Learn how to integrate Microsoft Fabric with Power BI, including admin roles, tenant settings and testing, to strengthen your data analytics capabilities."
   },
   "sections": [
     {

@@ -6,7 +6,9 @@
     "description": "Azure Data Factory is a cloud-based data integration solution that is offered by Microsoft. It gives you the ability to develop, schedule.",
     "canonical": "https://azure.folio3.com/blog/azure-data-factory-etl-tool/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2023/10/Azure-Data-Factory-vs.-Competitors-Choosing-the-Best-ETL-Tool-in-2023.png",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Azure ETL Tools: Data Factory vs Top Competitors",
+    "seoDescription": "Azure Data Factory is Microsoft's cloud ETL and data integration service. Compare it with five leading ETL tools on features to choose the right one."
   },
   "sections": [
     {
@@ -104,7 +106,7 @@
       "headings": [
         {
           "tag": "h1",
-          "text": "Azure Data Factory vs. Competitors: Choosing the Best ETL Tool in 2023"
+          "text": "Azure Data Factory vs. Competitors: Choosing the Best ETL Tool"
         },
         {
           "tag": "h2",

@@ -6,7 +6,9 @@
     "description": "Debunk developing Power BI dashboards with Microsoft Fabric. The integration steps, benefits, and optimization techniques.",
     "canonical": "https://azure.folio3.com/blog/power-bi-dashboards-with-microsoft-fabric/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2024/08/powerbi-dashbords-with-fabric.jpg",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Build Power BI Dashboards in Microsoft Fabric",
+    "seoDescription": "Learn how to build Power BI dashboards in Microsoft Fabric end to end, from the integration steps to the benefits and practical optimization techniques."
   },
   "sections": [
     {

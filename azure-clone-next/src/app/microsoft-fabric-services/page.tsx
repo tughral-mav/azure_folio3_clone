@@ -15,7 +15,7 @@ const SLUG = 'microsoft-fabric-services';
 const FORM = '#pgForm';
 
 export const metadata: Metadata = {
-  title: 'Microsoft Fabric Services — Unified Data & Analytics | Folio3',
+  title: 'Microsoft Fabric Services: Unified Data & Analytics',
   description:
     'Microsoft Fabric implementation services from Folio3 — unify data integration, engineering, warehousing, data science, real-time analytics and Power BI on a single AI-powered platform.',
   alternates: { canonical: `/${SLUG}/` },

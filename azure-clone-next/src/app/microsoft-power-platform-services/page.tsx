@@ -14,7 +14,7 @@ const SLUG = 'microsoft-power-platform-services';
 const FORM = '#pgForm';
 
 export const metadata: Metadata = {
-  title: 'Microsoft Power Platform Services — Enterprise Innovation & Efficiency | Folio3',
+  title: 'Microsoft Power Platform Consulting Services',
   description:
     'Drive enterprise innovation with Microsoft Power Platform consulting — Power Apps, Power Automate, Power BI, Power Pages and Copilot Studio for agile, low-code business transformation.',
   alternates: { canonical: `/${SLUG}/` },

@@ -6,7 +6,9 @@
     "description": "The biggest difference is in the storage engine. ADLA uses HDFS, which is a file system designed for storing large amounts of data.",
     "canonical": "https://azure.folio3.com/blog/azure-data-lake-analytics-vs-synapse/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2023/10/Manage-your-Almond-Farm-Finances-with-AgriERPs-Farm-Financial-Management-Capabilities-1.png",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Synapse vs Azure Data Lake Analytics: Differences",
+    "seoDescription": "Compare Azure Synapse Analytics and Azure Data Lake Analytics: storage engines, supported data types and pricing. Learn which big data service fits you."
   },
   "sections": [
     {

@@ -52,7 +52,7 @@ const caseStudies: CaseItem[] = [
 ];
 
 const CANONICAL = 'https://azure.folio3.com/microsoft-fabric-services/training/';
-const TITLE = 'Microsoft Fabric Training | Folio3';
+const TITLE = 'Microsoft Fabric Training for Data & BI Teams';
 const DESCRIPTION =
   'Upskill your team with Microsoft Fabric training in analytics, Power BI, data engineering, governance, and OneLake.';
 const OG_IMAGE = '/wp-content/uploads/2023/07/Microsoft-Fabric-Implementation-Services.webp';

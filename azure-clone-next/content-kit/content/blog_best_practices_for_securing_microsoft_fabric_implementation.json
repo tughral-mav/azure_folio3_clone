@@ -6,7 +6,9 @@
     "description": "Powerful plan to implement Microsoft Fabric Security, including Azure Service Fabric security, automated deployments, and cluster security.",
     "canonical": "https://azure.folio3.com/blog/best-practices-for-securing-microsoft-fabric-implementation/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2024/09/practices-for-securing-microsoft-fabric-implementation.jpg",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Azure Service Fabric Security: Best Practices",
+    "seoDescription": "Best practices for Azure Service Fabric security: node-to-node and client-to-node security, RBAC and Resource Manager templates to protect your clusters."
   },
   "sections": [
     {

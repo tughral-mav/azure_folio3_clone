@@ -6,7 +6,8 @@
     "description": "Master Microsoft Fabric for PowerBI reporting and analytics. Grasp data management, real-time processing, and analytics to refine business insights.",
     "canonical": "https://azure.folio3.com/blog/microsoft-fabric-for-powerbi-reporting/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2024/09/fabric-for-powerbi-reporting.jpg",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Power BI and Microsoft Fabric: Advanced Reporting"
   },
   "sections": [
     {
@@ -104,7 +105,7 @@
       "headings": [
         {
           "tag": "h1",
-          "text": "Leveraging Microsoft Fabric for Advanced PowerBI Reporting and Analytics"
+          "text": "Using Microsoft Fabric for Advanced Power BI Reporting and Analytics"
         },
         {
           "tag": "h2",

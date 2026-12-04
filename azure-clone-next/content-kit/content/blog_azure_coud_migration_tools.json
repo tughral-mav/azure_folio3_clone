@@ -6,7 +6,8 @@
     "description": "We've compiled the top ten Azure cloud migration tools and performed a detailed comparison, considering features, functionality, pricing, and more.",
     "canonical": "https://azure.folio3.com/blog/azure-coud-migration-tools/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2023/04/Azure-Cognitive-Search.webp",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Azure Migration Tools: 10 Best Options Compared"
   },
   "sections": [
     {
@@ -104,7 +105,7 @@
       "headings": [
         {
           "tag": "h1",
-          "text": "10 Best Cloud Migration Tools for Azure: A Comparative Analysis Introduction"
+          "text": "10 Best Cloud Migration Tools for Azure: A Comparative Analysis"
         },
         {
           "tag": "h2",
