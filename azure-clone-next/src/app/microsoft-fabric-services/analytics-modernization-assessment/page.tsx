@@ -55,7 +55,7 @@ const caseStudies: CaseItem[] = [
 ];
 
 const CANONICAL = 'https://azure.folio3.com/microsoft-fabric-services/analytics-modernization-assessment';
-const TITLE = 'Analytics Modernization Assessment | Microsoft Fabric | Folio3';
+const TITLE = 'Microsoft Fabric Analytics Modernization Assessment';
 const DESCRIPTION =
   'Free Analytics Modernization Assessment by a Microsoft Solutions Partner. Get your Fabric Readiness Score, gap analysis, and 4-week migration roadmap.';
 const OG_IMAGE = '/wp-content/uploads/2023/07/Microsoft-Fabric-Implementation-Services.webp';

@@ -6,7 +6,9 @@
     "description": "This is a panoramic overview of Microsoft Fabric SKUs, including key features and benefits. Choose the correct SKU for your business needs.",
     "canonical": "https://azure.folio3.com/blog/overview-of-microsoft-fabric-skus/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2024/09/overview-of-microsoft-fabric-skus.jpg",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Microsoft Fabric SKUs: Features and Benefits",
+    "seoDescription": "An overview of Microsoft Fabric SKUs with their key features and benefits. Compare the options and choose the right Fabric SKU for your business needs."
   },
   "sections": [
     {
@@ -104,7 +106,7 @@
       "headings": [
         {
           "tag": "h1",
-          "text": "Comprehensive Overview of Microsoft Fabric SKUs: Features and Benefits"
+          "text": "Overview of Microsoft Fabric SKUs: Features and Benefits"
         },
         {
           "tag": "h2",

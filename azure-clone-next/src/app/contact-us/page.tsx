@@ -5,7 +5,7 @@ import { ContactForm } from '@/components/forms/ContactForm';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
 
 export const metadata: Metadata = {
-  title: 'Contact Us — Azure Cloud Services | Folio3',
+  title: 'Contact Us: Azure Cloud, Data & AI Services',
   description: 'Reach out for general inquiries about Azure cloud services. Talk to Folio3’s Microsoft-certified Azure architects about your cloud, data or Copilot project.',
   alternates: { canonical: '/contact-us/' },
 };

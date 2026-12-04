@@ -14,7 +14,7 @@ const SLUG = 'azure-managed-services';
 const FORM = '#pgForm';
 
 export const metadata: Metadata = {
-  title: 'Azure Managed Services — Seamless, Worry-Free Cloud Management | Folio3',
+  title: 'Azure Managed Services: Monitoring & Security',
   description: 'Seamless Azure management for worry-free cloud operations — holistic support, monitoring, backup, disaster recovery, advanced security and CSP expertise.',
   alternates: { canonical: `/${SLUG}/` },
 };

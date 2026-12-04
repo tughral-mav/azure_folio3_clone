@@ -11,7 +11,7 @@ const SLUG = 'ai-scenario-library';
 const FORM = '#pgForm';
 
 export const metadata: Metadata = {
-  title: 'AI Scenario Library — Pre-Built Copilot Agents on Azure | Folio3',
+  title: 'AI Scenario Library: Pre-Built Copilot Agents',
   description:
     'Explore the Folio3 Copilot Agent Library — ready-to-deploy AI agents for finance, marketing, sales, HR, IT and 8 industries, built on secure, enterprise-grade Azure.',
   alternates: { canonical: `/${SLUG}/` },

@@ -6,7 +6,9 @@
     "description": "Explore how Microsoft Azure revolutionizes digital asset management (DAM) with AI, scalable infrastructure, and unparalleled security. Unlock efficiency, comply with global standards, and drive business growth.",
     "canonical": "https://azure.folio3.com/blog/azure-asset-management/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2024/03/The-Ultimate-Guide-to-Leveraging-Microsoft-Azure-for-Enhanced-Asset-Management.png",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Digital Asset Management on Azure: AI and Security",
+    "seoDescription": "Digital asset management on Azure uses AI, scalable storage and strong security to organize media files and documents. Learn how it supports compliance."
   },
   "sections": [
     {
@@ -104,7 +106,7 @@
       "headings": [
         {
           "tag": "h1",
-          "text": "The Ultimate Guide to Leveraging Microsoft Azure for Enhanced Asset Management"
+          "text": "Digital Asset Management With Microsoft Azure: A Guide"
         },
         {
           "tag": "h2",

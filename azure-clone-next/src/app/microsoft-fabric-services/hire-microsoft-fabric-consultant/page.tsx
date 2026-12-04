@@ -8,7 +8,7 @@ import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
 
 const SLUG = 'microsoft-fabric-services/hire-microsoft-fabric-consultant';
 const CANONICAL = `https://azure.folio3.com/${SLUG}/`;
-const TITLE = 'Hire Microsoft Fabric Consultants | Folio3';
+const TITLE = 'Hire Microsoft Fabric Consultants & Data Architects';
 const DESCRIPTION =
   'Hire Microsoft Fabric consultants for strategy, migration, data engineering, governance, Power BI, and scalable analytics.';
 const OG_IMAGE = '/wp-content/uploads/2024/06/microsoft-fabric-services-ipad-screen.webp';

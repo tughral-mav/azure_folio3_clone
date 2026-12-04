@@ -16,8 +16,8 @@ const SLUG = 'azure-data-analytics';
 const FORM = '#pgForm';
 
 export const metadata: Metadata = {
-  title: 'Azure Data Analytics Services — End-to-End Data & BI | Folio3',
-  description: 'End-to-end data analytics services on Azure — automated ETL/ELT pipelines, data warehousing, visualization, predictive analytics and BI solutions for every domain.',
+  title: 'Azure Data Analytics Services: ETL, Warehouse & BI',
+  description: 'Azure data analytics services from Folio3: automated ETL/ELT pipelines, data warehousing, visualization and predictive analytics. Talk to our team.',
   alternates: { canonical: `/${SLUG}/` },
 };
 
@@ -57,7 +57,7 @@ export default function AzureDataAnalyticsPage() {
   const sec = (rx: RegExp) => parsed.find(({ units }) => units.some((u) => rx.test(u.title)));
   const allImgsOf = (p: { lead: Unit; units: Unit[] }) => [...p.lead.imgs, ...p.units.flatMap((u) => u.imgs)];
 
-  const hero = sec(/end-to-end data analytics services/i)!;
+  const hero = sec(/end-to-end (azure )?data analytics services/i)!;
   const h1u = hero.units.find((u) => u.tag === 'h1')!;
   const heroCtas = (h1u.ctas.length ? h1u.ctas : hero.lead.ctas).slice(0, 2);
   const heroDesktop = allImgsOf(hero).filter((i) => !/-mobile/i.test(i.src)).sort((a, b) => b.w - a.w);

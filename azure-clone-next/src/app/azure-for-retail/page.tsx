@@ -16,7 +16,7 @@ const SLUG = 'azure-for-retail';
 const FORM = '#pgForm';
 
 export const metadata: Metadata = {
-  title: 'Azure for Retail — Microsoft Azure Retail Solutions | Folio3',
+  title: 'Azure for Retail: Microsoft Retail Solutions',
   description: 'Re-imagine the customer journey with Microsoft Azure for retail — personalized interactions, supply-chain efficiency and multi-channel retail operations.',
   alternates: { canonical: `/${SLUG}/` },
 };
@@ -53,7 +53,7 @@ export default function AzureForRetailPage() {
   const page = getCaptured(SLUG)!;
   const sec = (rx: RegExp) => page.sections.map((s) => parse(s.items ?? [])).find(({ units }) => units.some((u) => rx.test(u.title)));
 
-  const hero = sec(/re-?imagining the customer/i)!;
+  const hero = sec(/re-?imagining the (retail )?customer/i)!;
   const h1u = hero.units.find((u) => u.tag === 'h1')!;
   const heroCtas = h1u.ctas.slice(0, 2);
   const heroImg = [...hero.lead.imgs, ...hero.units.flatMap((u) => u.imgs)].find((i) => i.w >= 200)?.src;

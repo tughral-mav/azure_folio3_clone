@@ -14,7 +14,7 @@ const SLUG = 'azure-cloud-service';
 const FORM = '#pgForm';
 
 export const metadata: Metadata = {
-  title: 'Azure Cloud Professional Services — Reliable Cloud Solutions | Folio3',
+  title: 'Azure Cloud Services: Strategy, Migration & DevOps',
   description: 'Create reliable cloud-based solutions with Azure — cloud strategy & consulting, application development, DevOps automation and cloud migration services.',
   alternates: { canonical: `/${SLUG}/` },
 };

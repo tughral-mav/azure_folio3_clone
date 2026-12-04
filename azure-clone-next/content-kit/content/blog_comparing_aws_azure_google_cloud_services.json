@@ -6,7 +6,9 @@
     "description": "The Ultimate Guide to Comparing AWS vs Azure vs Google Cloud Services is a comprehensive guide that compares the features, benefits, and pricing of each of the three cloud computing platforms that Amazon Web Services (AWS), Microsoft Azure, and Google Cloud Platform offer.",
     "canonical": "https://azure.folio3.com/blog/comparing-aws-azure-google-cloud-services/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2023/05/x835687_Businessman_with_cloud_computing_diagram_show_on_hand.__8495534b-061d-445d-932b-2c41b2e34c38.png",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "AWS vs Azure vs Google Cloud: Services Compared",
+    "seoDescription": "Compare AWS, Microsoft Azure and Google Cloud on features, benefits and pricing, and find out which cloud platform best fits your business needs."
   },
   "sections": [
     {
@@ -104,7 +106,7 @@
       "headings": [
         {
           "tag": "h1",
-          "text": "The Ultimate Guide to Comparing AWS, Azure & Google Cloud Services"
+          "text": "Comparing AWS, Azure & Google Cloud Services: A Guide"
         },
         {
           "tag": "h2",

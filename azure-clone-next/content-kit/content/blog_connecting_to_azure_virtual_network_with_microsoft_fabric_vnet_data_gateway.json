@@ -6,7 +6,8 @@
     "description": "Grasp connecting Azure via VNet Data Gateway with Fabric. Boost performance and control costs while setting up and managing your data gateway.",
     "canonical": "https://azure.folio3.com/blog/connecting-to-azure-virtual-network-with-microsoft-fabric-vnet-data-gateway/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2024/10/usning-vnet-data-gateaway-with-fabric.jpg",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "VNet Data Gateway: Connect Fabric to Azure VNet"
   },
   "sections": [
     {

@@ -12,6 +12,7 @@ export const NAV: NavItem[] = [
     label: 'Services',
     href: '#',
     children: [
+      { label: 'All Services', href: '/services/' },
       { label: 'Azure Cloud Services', href: '/azure-cloud-service/' },
       {
         label: 'Azure Data Analytics',

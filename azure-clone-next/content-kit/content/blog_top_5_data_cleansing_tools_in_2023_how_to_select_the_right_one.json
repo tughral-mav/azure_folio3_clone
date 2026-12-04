@@ -6,7 +6,9 @@
     "description": null,
     "canonical": "https://azure.folio3.com/blog/top-5-data-cleansing-tools-in-2023-how-to-select-the-right-one/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2023/11/top-5-data-cleansing-tools.png",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Top 5 Data Cleansing Tools and How to Choose One",
+    "seoDescription": "Compare five leading data cleansing tools and learn how to choose the right one based on scalability, integrations and cost to improve your data quality."
   },
   "sections": [
     {
@@ -104,7 +106,7 @@
       "headings": [
         {
           "tag": "h1",
-          "text": "Top 5 Data Cleansing Tools In 2023: How to Select The Right One"
+          "text": "Top 5 Data Cleansing Tools: How to Select the Right One"
         },
         {
           "tag": "h2",

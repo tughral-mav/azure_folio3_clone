@@ -6,7 +6,9 @@
     "description": "n this comprehensive guide, we will explore the meaning of ELT, how it works, its benefits, and its differences compared to ETL.",
     "canonical": "https://azure.folio3.com/blog/what-is-elt-meaning/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2024/01/Azure-Blog-Images-850-×-560-px-6.png",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "What Is ELT? Meaning, Process and ELT vs ETL",
+    "seoDescription": "ELT means Extract, Load and Transform. Learn how the ELT process works, its main benefits and how it differs from ETL in modern data management."
   },
   "sections": [
     {
@@ -104,7 +106,7 @@
       "headings": [
         {
           "tag": "h1",
-          "text": "What is ELT Meaning? A Comprehensive Guide to Extract, Load & Transform"
+          "text": "What Is ELT? A Guide to Extract, Load & Transform"
         },
         {
           "tag": "h2",
