@@ -6,7 +6,8 @@
     "description": "Master connecting to on-premise data sources with Microsoft Fabric. Its essential components, setup processes, and use cases for hybrid cloud environments.",
     "canonical": "https://azure.folio3.com/blog/connecting-to-on-premise-data-sources-with-microsoft-fabric/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2024/10/connecting-to-on-premise-data-sources-with-microsoft-fabric.jpg",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "On-Premise Data Sources in Microsoft Fabric"
   },
   "sections": [
     {

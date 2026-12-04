@@ -6,7 +6,9 @@
     "description": "Decode the difference between business intelligence and business analytics. Learn which approach solves your enterprise data challenges and drives ROI in 2025.",
     "canonical": "https://azure.folio3.com/blog/business-intelligence-vs-business-analytics/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2025/09/business-intelligence-vs-business-analytics.jpg",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Business Intelligence vs Business Analytics",
+    "seoDescription": "Learn the difference between business intelligence and business analytics, and find out which approach best solves your enterprise data challenges."
   },
   "sections": [
     {
@@ -104,7 +106,7 @@
       "headings": [
         {
           "tag": "h1",
-          "text": "Business Intelligence vs Business Analytics Decoded: Which Solves Your Data Challenges?"
+          "text": "Business Intelligence vs Business Analytics: Which Solves Your Data Challenges?"
         },
         {
           "tag": "h2",

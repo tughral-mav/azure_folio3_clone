@@ -7,7 +7,7 @@ import { BlogCategoryList } from '@/components/sections/BlogCategoryList';
 
 export const metadata: Metadata = {
   title: 'Blog',
-  description: 'Insights on Microsoft Azure, Fabric, Power BI, Copilot and data analytics from Folio3.',
+  description: 'The Folio3 Azure blog covers Microsoft Azure, Microsoft Fabric, Power BI, Copilot and data analytics. Read practical guides, comparisons and how-to posts.',
   alternates: { canonical: '/blog/' },
 };
 

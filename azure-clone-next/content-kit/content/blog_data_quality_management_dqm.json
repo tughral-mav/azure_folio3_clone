@@ -6,7 +6,9 @@
     "description": "Data quality management (DQM) is the process of ensuring that data is accurate, complete, consistent, timely, and accessible. It is a critical part of any business that relies on data to make decisions. DQM can improve decision-making, reduce costs, and enhance customer service.",
     "canonical": "https://azure.folio3.com/blog/data-quality-management-dqm/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2023/10/Azure-Blog-Images-850-×-560-px-2.png",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Data Quality Management: Dimensions and Practices",
+    "seoDescription": "Data quality management (DQM) keeps data accurate, complete, consistent and timely. Learn its dimensions, common challenges, best practices and tools."
   },
   "sections": [
     {
@@ -104,7 +106,7 @@
       "headings": [
         {
           "tag": "h1",
-          "text": "Data Quality Management: A Comprehensive Guide"
+          "text": "Data Quality Management: A Complete Guide"
         },
         {
           "tag": "h2",

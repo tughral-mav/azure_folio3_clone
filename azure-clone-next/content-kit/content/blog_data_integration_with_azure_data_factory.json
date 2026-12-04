@@ -6,7 +6,8 @@
     "description": "In this guide, we'll explain how Azure Data Factory works and show you how it simplifies data integration and why it's a preferred tool.",
     "canonical": "https://azure.folio3.com/blog/data-integration-with-azure-data-factory/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2023/10/Azure-Blog-Images-850-×-560-px-1.png",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Azure Data Factory: A Guide to Data Integration"
   },
   "sections": [
     {
@@ -104,7 +105,7 @@
       "headings": [
         {
           "tag": "h1",
-          "text": "Simplifying Data Integration with Azure Data Factory: A Comprehensive Guide to ADF"
+          "text": "Simplifying Data Integration with Azure Data Factory: A Guide to ADF"
         },
         {
           "tag": "h2",

@@ -6,7 +6,9 @@
     "description": "Unify manufacturing IIoT data with Azure Synapse and Power BI. Learn the architecture to process petabytes of sensor data, reduce downtime by 50%, and gain real-time OEE insights.",
     "canonical": "https://azure.folio3.com/blog/azure-synapse-power-bi/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2025/11/azure-synapse-power-bi.jpg",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Azure Synapse and Power BI for Manufacturing IoT",
+    "seoDescription": "Learn how Azure Synapse and Power BI work together for manufacturing IoT analytics: the architecture, key use cases and best practices. See how to start."
   },
   "sections": [
     {

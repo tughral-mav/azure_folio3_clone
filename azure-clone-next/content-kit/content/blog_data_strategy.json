@@ -6,7 +6,9 @@
     "description": "Data strategy is essential for businesses to thrive in the data-driven world of 2023. It provides a compass to navigate data and make informed decisions, drives efficiency and productivity, enables innovation, and mitigates risks.",
     "canonical": "https://azure.folio3.com/blog/data-strategy/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2023/11/Azure-Blog-Images-850-×-560-px-3.png",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Data Strategy: 8 Crucial Elements for Success",
+    "seoDescription": "A data strategy guides how a business collects, manages and uses data to make informed decisions. Learn the 8 crucial elements and how to apply them."
   },
   "sections": [
     {
@@ -104,7 +106,7 @@
       "headings": [
         {
           "tag": "h1",
-          "text": "8 Crucial Elements for a Successful Data Strategy in 2023"
+          "text": "8 Crucial Elements for a Successful Data Strategy"
         },
         {
           "tag": "h2",

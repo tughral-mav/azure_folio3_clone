@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getCaptured, getMarketingSlugs, getFaq } from '@/lib/content';
 import { CapturedRenderer } from '@/components/CapturedRenderer';
+import { NOINDEX_PATHS } from '@/lib/noindex';
 
 // SSG for marketing pages (per BLUEPRINT.md §1.3). Unknown paths 404.
 export const dynamicParams = false;
@@ -34,6 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title,
     description,
+    ...(NOINDEX_PATHS.has(`/${slug.join('/')}/`) ? { robots: { index: false, follow: true } } : {}),
     alternates: { canonical: `/${slug.join('/')}/` },
     openGraph: { title, description, type: 'website', url: `/${slug.join('/')}/`, ...(ogImage ? { images: [ogImage] } : {}) },
   };

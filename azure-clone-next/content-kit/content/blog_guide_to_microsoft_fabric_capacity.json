@@ -6,7 +6,9 @@
     "description": "Unlock the full potential of Microsoft Fabric with our comprehensive guide on capacity management.",
     "canonical": "https://azure.folio3.com/blog/guide-to-microsoft-fabric-capacity/",
     "ogImage": "https://azure.folio3.com/wp-content/uploads/2024/05/microsoft-fabric-capacity.jpg",
-    "h1Count": 1
+    "h1Count": 1,
+    "seoTitle": "Microsoft Fabric Capacity: Compute and Metrics",
+    "seoDescription": "Learn what Microsoft Fabric capacity is, the types of compute it covers and how the Capacity Metrics app works, so you can plan and scale with confidence."
   },
   "sections": [
     {

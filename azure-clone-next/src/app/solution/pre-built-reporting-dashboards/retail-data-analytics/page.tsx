@@ -442,11 +442,11 @@ const jsonLd = {
       name: 'Retail Data Analytics Dashboards',
       serviceType: 'Retail data analytics and pre-built Power BI reporting dashboards on Microsoft Fabric',
       description: META_DESCRIPTION,
-      provider: { '@type': 'Organization', name: 'Folio3 Software Inc.', url: 'https://azure.folio3.com/' },
+      provider: { '@id': 'https://azure.folio3.com/#organization' },
       areaServed: ['US', 'GB', 'AE', 'AU', 'CA'],
       url: CANONICAL,
       isRelatedTo: {
-        '@type': 'SoftwareApplication',
+        '@type': 'Service',
         name: 'IntelliFabric',
         url: 'https://azure.folio3.com/solution/intellifabric/',
       },
