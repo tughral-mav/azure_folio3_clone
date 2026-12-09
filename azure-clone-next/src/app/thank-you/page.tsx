@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
+import { PageSchema } from '@/components/seo/PageSchema';
 
 export const metadata: Metadata = {
   title: 'Thank You',
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
 export default function ThankYou() {
   return (
     <>
+      <PageSchema path="/thank-you/" name={'Thank You'} description={String(metadata.description)} crumbs={['Thank You']} />
       <section className="bg-[linear-gradient(110deg,#eef3f8_0%,#dfeaf5_100%)]">
         <div className="container-x grid items-center gap-12 py-16 lg:grid-cols-2 lg:py-24">
           <div>

@@ -2,12 +2,14 @@
 
 import { useId, useState } from 'react';
 import clsx from 'clsx';
-import { InlineLinks, stripInlineLinks } from '@/components/ui/InlineLinks';
+import { InlineLinks } from '@/components/ui/InlineLinks';
+import { FaqSchema } from '@/components/seo/FaqSchema';
 
 export type FaqItem = { q: string; a: string };
 
 /** Replaces 27 Elementor accordions/page with one component. Renders FAQPage JSON-LD for SEO. */
-export function Accordion({ items, headingLevel }: { items: FaqItem[]; headingLevel?: 'h3' }) {
+/** `schema={false}` when the page emits one combined FAQPage itself (pages with several accordions). */
+export function Accordion({ items, headingLevel, schema = true }: { items: FaqItem[]; headingLevel?: 'h3'; schema?: boolean }) {
   const [open, setOpen] = useState<number | null>(0);
   const uid = useId();
   return (
@@ -41,20 +43,7 @@ export function Accordion({ items, headingLevel }: { items: FaqItem[]; headingLe
           </div>
         </div>
       ))}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: items.map((it) => ({
-              '@type': 'Question',
-              name: it.q,
-              acceptedAnswer: { '@type': 'Answer', text: stripInlineLinks(it.a) },
-            })),
-          }),
-        }}
-      />
+      {schema && <FaqSchema items={items} />}
     </div>
   );
 }

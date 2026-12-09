@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getBlogSlugs, getBlogPost } from '@/lib/content';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
+import { FaqSchema } from '@/components/seo/FaqSchema';
 
 // ISR — blog posts revalidate hourly (per BLUEPRINT.md §1.3)
 export const revalidate = 3600;
@@ -33,25 +34,49 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
 
   const url = `https://azure.folio3.com/blog/${slug}/`;
   const absImg = post.heroImage ? (post.heroImage.startsWith('http') ? post.heroImage : `https://azure.folio3.com${post.heroImage}`) : undefined;
+  // Structured data — one connected graph per post (WebPage ⇄ BlogPosting ⇄ BreadcrumbList), linked by
+  // @id to the site-wide Organization/WebSite in layout.tsx. The description mirrors the meta description.
+  const ORG = 'https://azure.folio3.com/#organization';
+  const firstPara = post.body[0] ? (post.body[0].length > 155 ? `${post.body[0].slice(0, 152).replace(/\s+\S*$/, '')}…` : post.body[0]) : undefined;
+  const description = post.seoDescription ?? post.description ?? firstPara;
+  const wordCount = post.bodyHtml ? post.bodyHtml.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length : undefined;
+  const orgRef = { '@type': 'Organization', '@id': ORG, name: 'Folio3 Azure', url: 'https://azure.folio3.com/' };
+  const webPageLd = {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': `${url}#webpage`,
+    url,
+    name: post.seoTitle ?? post.title,
+    description,
+    isPartOf: { '@id': 'https://azure.folio3.com/#website' },
+    breadcrumb: { '@id': `${url}#breadcrumb` },
+    ...(absImg ? { primaryImageOfPage: { '@type': 'ImageObject', url: absImg } } : {}),
+    inLanguage: 'en-US',
+  };
   const articleLd = {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
-    headline: post.title,
-    description: post.description ?? undefined,
-    image: absImg,
+    '@id': `${url}#article`,
+    url,
+    headline: post.title.length > 110 ? `${post.title.slice(0, 107).trimEnd()}…` : post.title,
+    description,
+    ...(absImg ? { image: { '@type': 'ImageObject', url: absImg } } : {}),
     datePublished: post.datePublished,
     dateModified: post.dateModified,
-    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
-    author: { '@type': 'Organization', name: 'Folio3 Azure', url: 'https://azure.folio3.com' },
+    mainEntityOfPage: { '@id': `${url}#webpage` },
+    isPartOf: { '@id': 'https://azure.folio3.com/blog/#blog' },
+    author: orgRef,
     publisher: {
-      '@type': 'Organization',
-      name: 'Folio3 Azure',
+      ...orgRef,
       logo: { '@type': 'ImageObject', url: 'https://azure.folio3.com/wp-content/uploads/2022/06/folio3_by_azure.svg' },
     },
+    ...(wordCount ? { wordCount } : {}),
+    inLanguage: 'en-US',
   };
   const breadcrumbLd = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
+    '@id': `${url}#breadcrumb`,
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://azure.folio3.com/' },
       { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://azure.folio3.com/blog/' },
@@ -59,17 +84,12 @@ export default async function BlogPost({ params }: { params: Promise<{ slug: str
     ],
   };
 
-  const faqLd = post.faq.length > 0 ? {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: post.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
-  } : null;
-
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
-      {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />}
+      <FaqSchema items={post.faq} pageUrl={url} />
       <article className="container-x max-w-3xl py-16">
         <h1 className="text-3xl font-bold leading-tight lg:text-4xl">{post.title}</h1>
         {post.dateModified && (

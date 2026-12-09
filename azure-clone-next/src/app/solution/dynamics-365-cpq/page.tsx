@@ -3,6 +3,8 @@ import { join } from 'node:path';
 import type { Metadata } from 'next';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
 import { CpqScripts } from './cpq-scripts';
+import { PageSchema } from '@/components/seo/PageSchema';
+import { FaqSchema } from '@/components/seo/FaqSchema';
 
 /**
  * The Dynamics 365 CPQ landing page is authored as a self-contained HTML file
@@ -27,6 +29,13 @@ const FONTS_HREF =
 
 // Strip <script> tags out of the body — CpqScripts handles that behavior.
 const BODY = BODY_RAW.replace(/<script[\s\S]*?<\/script>/g, '');
+
+// Visible FAQ (<details class="faq">) → FAQPage structured data, so the markup always matches the page.
+const decode = (t: string) =>
+  t.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;/g, "'").replace(/&quot;/g, '"').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+const FAQ = [...BODY.matchAll(/<details class="faq">\s*<summary>([\s\S]*?)<\/summary>\s*<div class="faq-body">([\s\S]*?)<\/div>\s*<\/details>/g)].map(
+  (m) => ({ q: decode(m[1]), a: decode(m[2]) }),
+);
 
 const SCOPE = '.cpq-page';
 
@@ -147,6 +156,14 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <>
+      <PageSchema
+        path="/solution/dynamics-365-cpq/"
+        name="CPQ for Dynamics 365 on the Microsoft Cloud"
+        description={String(metadata.description)}
+        crumbs={['Solution', 'Dynamics 365 CPQ']}
+        service={{ name: 'Folio3 CPQ for Microsoft Dynamics 365', serviceType: 'Configure, Price, Quote (CPQ) solution for Microsoft Dynamics 365 CRM' }}
+      />
+      <FaqSchema items={FAQ} pageUrl="https://azure.folio3.com/solution/dynamics-365-cpq/" />
       <div className="cpq-page">
         <style dangerouslySetInnerHTML={{ __html: SCOPED_STYLE }} />
         <div dangerouslySetInnerHTML={{ __html: BODY }} />

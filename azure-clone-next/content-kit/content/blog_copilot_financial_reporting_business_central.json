@@ -199,20 +199,20 @@
    "a": "No. Copilot in Business Central is embedded inside the BC application for in-ERP tasks. Copilot for Finance is an AI agent that works in conjunction with Microsoft 365 tools, including Outlook and Teams, and integrates with Business Central, offering real-time access to ERP data from outside BC."
   },
   {
-   "q": "Does Copilot give me real-time financial data from Business Central?",
-   "a": "Yes. Copilot in Business Central queries live BC tables when you ask a question. Copilot for Finance's native BC integration also provides real-time access in Outlook to customer aging data, unpaid invoices, and contact information from Business Central."
+   "q": "Does Copilot give me real-time financial data?",
+   "a": "Yes. Copilot in Business Central queries live BC tables when you ask a question. There is no stale cache. Copilot for Finance’s native BC integration also provides real-time access in Outlook to customer aging data, unpaid invoices, and contact information from Business Central."
   },
   {
-   "q": "Is Copilot-generated financial commentary audit-defensible?",
-   "a": "It can be, when configured correctly. The controller remains the human-in-the-loop sign-off. Copilot drafts, humans approve. Every interaction is logged against standard Business Central permission sets."
+   "q": "Is Copilot-generated commentary audit-defensible?",
+   "a": "It can be, when configured correctly. The controller remains the human-in-the-loop sign-off. Copilot drafts; humans approve. Every interaction is logged against standard BC permission sets."
   },
   {
-   "q": "Does Copilot support multi-entity consolidated reporting in Business Central?",
-   "a": "Not natively at the group level. For multi-entity real-time consolidation, you typically layer Microsoft Fabric and Copilot in Power BI on top of several Business Central environments, with a custom Copilot Studio agent for scheduled group reporting."
+   "q": "Does it work for multi-entity consolidated reporting?",
+   "a": "Not natively at the group level. For multi-entity real-time consolidation, you typically layer Microsoft Fabric and Copilot in Power BI on top of several BC environments, with a custom Copilot Studio agent for scheduled group reporting."
   },
   {
-   "q": "Is Copilot in Business Central free for finance users?",
-   "a": "Copilot in Business Central is included with your Business Central license at no additional cost. Extended scenarios such as custom Copilot Studio agents or grounding on your own documents consume separate Azure OpenAI resources."
+   "q": "Is Copilot in BC free for finance users?",
+   "a": "Copilot in Business Central is included with your Business Central license at no additional cost. Extended scenarios (custom Copilot Studio agents, grounding on your own documents) consume separate Azure OpenAI resources."
   }
  ],
  "related": [

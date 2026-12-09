@@ -6,6 +6,7 @@ import type { CapturedItem } from '@/lib/content';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
 import { Counter } from '@/components/ui/Counter';
 import { Reveal } from '@/components/ui/Reveal';
+import { PageSchema } from '@/components/seo/PageSchema';
 
 const SLUG = 'ai-scenario-library';
 const FORM = '#pgForm';
@@ -139,6 +140,7 @@ export default function AiScenarioLibraryPage() {
 
   return (
     <>
+      <PageSchema path="/ai-scenario-library/" name={'AI Scenario Library: Pre-Built Copilot Agents'} description={String(metadata.description)} crumbs={['AI Scenario Library']} type="CollectionPage" />
       {/* HERO */}
       <section className="relative overflow-hidden bg-[linear-gradient(110deg,#eef3f8_0%,#dfeaf5_100%)]">
         {heroBgUrl && <Image src={heroBgUrl} alt="" fill priority sizes="100vw" className="object-cover object-right" />}

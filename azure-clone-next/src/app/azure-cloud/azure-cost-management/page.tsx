@@ -129,7 +129,7 @@ const jsonLd = [
     '@type': 'Service',
     name: 'Azure Cost Management Services',
     serviceType: 'Azure cost optimization',
-    provider: { '@type': 'Organization', name: 'Folio3', url: 'https://azure.folio3.com/' },
+    provider: { '@type': 'Organization', '@id': 'https://azure.folio3.com/#organization', name: 'Folio3 Azure', url: 'https://azure.folio3.com/' },
     areaServed: 'Worldwide',
     url: CANONICAL,
     description: META_DESCRIPTION,

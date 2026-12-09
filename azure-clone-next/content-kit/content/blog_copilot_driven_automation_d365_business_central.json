@@ -182,27 +182,27 @@
  "faq": [
   {
    "q": "Is Copilot in Business Central free?",
-   "a": "Copilot in Business Central is included with your Business Central license at no extra cost. Extended scenarios that build on Azure OpenAI Service, such as custom agents or grounding on your own documents, consume separate Azure resources."
+   "a": "Currently, Copilot in Business Central is included with your Business Central licence at no extra cost. Extended scenarios that build on Azure OpenAI Service (custom agents, grounding on your own documents) consume separate Azure resources."
   },
   {
    "q": "Does Copilot in Business Central work on-premises?",
-   "a": "No. Copilot is exclusive to Business Central online and is not available for on-premises or private cloud deployments."
+   "a": "No. Copilot is exclusive to Business Central online."
   },
   {
    "q": "Is my data used to train the AI models?",
    "a": "No. Business data is not used to train the underlying language model, and all Copilot interactions respect existing role-based access and security settings within Dynamics 365."
   },
   {
-   "q": "Can Copilot in Business Central see my Microsoft 365 data?",
-   "a": "There is no direct connection between Copilot in Business Central and Microsoft 365 Copilot. Copilot features inside Business Central are unaware of your Microsoft 365 data. Microsoft 365 Copilot, in the other direction, can read Business Central data."
+   "q": "Can Copilot in BC see my Microsoft 365 data?",
+   "a": "Currently, there’s no direct connection between Copilot in Business Central and Microsoft 365 Copilot. Copilot features inside Business Central are unaware of your Microsoft 365 data. Microsoft 365 Copilot, in the other direction, can read Business Central data."
   },
   {
    "q": "What are Business Central agents?",
-   "a": "Business Central ships agents including the Sales Order Agent and Payables Agent, which run in the background to automate transactional work. Custom agents can be built in Copilot Studio against Business Central through the MCP Server for Business Central."
+   "a": "Business Central ships agents including the Sales Order Agent and Payables Agent, which run in the background to automate transactional work. Custom agents can be built in Copilot Studio against Business Central through the MCP Server for BC."
   },
   {
-   "q": "Can partners extend Copilot in Business Central?",
-   "a": "Yes. Partners can extend Copilot using Business Central’s development platform by registering new capabilities through the AI module, and can build custom agents in Copilot Studio using the MCP Server for Business Central."
+   "q": "Can partners extend Copilot?",
+   "a": "Partners can extend Copilot using Business Central’s development platform by registering new capabilities through the AI module."
   }
  ],
  "related": [

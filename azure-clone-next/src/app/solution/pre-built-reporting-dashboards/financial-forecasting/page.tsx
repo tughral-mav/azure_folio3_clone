@@ -219,10 +219,20 @@ const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
     {
+      '@type': 'WebPage',
+      '@id': `${CANONICAL}#webpage`,
+      url: CANONICAL,
+      name: TITLE.replace(/\s*\|\s*Folio3$/, ''),
+      description: META_DESCRIPTION,
+      isPartOf: { '@id': 'https://azure.folio3.com/#website' },
+      breadcrumb: { '@id': `${CANONICAL}#breadcrumb` },
+      inLanguage: 'en-US',
+    },
+    {
       '@type': 'Service',
       name: PRODUCT,
       serviceType: 'Pre-built financial forecasting dashboard for Power BI and Microsoft Fabric',
-      provider: { '@type': 'Organization', name: 'Folio3', url: 'https://azure.folio3.com/' },
+      provider: { '@type': 'Organization', '@id': 'https://azure.folio3.com/#organization', name: 'Folio3 Azure', url: 'https://azure.folio3.com/' },
       areaServed: 'Worldwide',
       url: CANONICAL,
       description:
@@ -230,9 +240,10 @@ const jsonLd = {
     },
     {
       '@type': 'BreadcrumbList',
+      '@id': `${CANONICAL}#breadcrumb`,
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://azure.folio3.com/' },
-        { '@type': 'ListItem', position: 2, name: 'Solutions' },
+        { '@type': 'ListItem', position: 2, name: 'Solution', item: 'https://azure.folio3.com/solution/' },
         { '@type': 'ListItem', position: 3, name: 'Pre-Built Reporting Dashboards', item: 'https://azure.folio3.com/solution/pre-built-reporting-dashboards/' },
         { '@type': 'ListItem', position: 4, name: 'Financial Forecasting', item: CANONICAL },
       ],

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { Section, SectionHeading } from '@/components/ui/Section';
 import { ServiceCardGrid } from '@/components/sections/ServiceCardGrid';
 import { CTABanner } from '@/components/sections/CTABanner';
+import { PageSchema } from '@/components/seo/PageSchema';
 
 export const metadata: Metadata = {
   title: 'Industries',
@@ -21,6 +22,7 @@ const INDUSTRIES = [
 export default function IndustriesIndex() {
   return (
     <>
+      <PageSchema path="/industries/" name={'Industries'} description={String(metadata.description)} crumbs={['Industries']} type="CollectionPage" />
       <Section>
         <SectionHeading
           as="h1"

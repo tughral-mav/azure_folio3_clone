@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { Reveal } from '@/components/ui/Reveal';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
 import { DashboardTabs, type DashboardFunction } from './dashboard-tabs';
+import { PageSchema } from '@/components/seo/PageSchema';
 
 const CANONICAL = 'https://azure.folio3.com/solution/pre-built-reporting-dashboards';
 const TITLE = 'Pre-Built Reporting Dashboards | Power BI & Azure | Folio3';
@@ -428,11 +429,7 @@ const serviceJsonLd = {
   '@type': 'Service',
   name: 'Pre-Built Reporting Dashboards',
   serviceType: 'Power BI dashboard solutions',
-  provider: {
-    '@type': 'Organization',
-    name: 'Folio3',
-    url: 'https://azure.folio3.com/',
-  },
+  provider: { '@type': 'Organization', '@id': 'https://azure.folio3.com/#organization', name: 'Folio3 Azure', url: 'https://azure.folio3.com/' },
   areaServed: 'Worldwide',
   url: CANONICAL,
   description: DESCRIPTION,
@@ -454,6 +451,7 @@ function CheckList({ items, cols = 2 }: { items: string[]; cols?: 1 | 2 }) {
 export default function PreBuiltReportingDashboardsPage() {
   return (
     <>
+      <PageSchema path="/solution/pre-built-reporting-dashboards/" name={TITLE.replace(/\s*\|\s*Folio3$/, '')} description={DESCRIPTION} crumbs={['Solution', 'Pre-Built Reporting Dashboards']} />
       {/* Fold 1 — Hero */}
       <section className="relative overflow-hidden bg-[linear-gradient(110deg,#eef3f8_0%,#dfeaf5_100%)]">
         <div className="container-x relative grid items-center gap-10 py-16 lg:grid-cols-2 lg:py-24">

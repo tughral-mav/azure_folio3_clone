@@ -5,6 +5,7 @@ import { Reveal } from '@/components/ui/Reveal';
 import { AwardsBand } from '@/components/sections/AwardsBand';
 import { AutoScrollCases, type CaseItem } from '@/components/sections/AutoScrollCases';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
+import { PageSchema } from '@/components/seo/PageSchema';
 
 const SLUG = 'microsoft-fabric-services/hire-microsoft-fabric-consultant';
 const CANONICAL = `https://azure.folio3.com/${SLUG}/`;
@@ -434,11 +435,7 @@ const serviceJsonLd = {
   '@type': 'Service',
   name: 'Microsoft Fabric Consulting Services',
   serviceType: 'Microsoft Fabric Consulting, Migration & Implementation',
-  provider: {
-    '@type': 'Organization',
-    name: 'Folio3',
-    url: 'https://azure.folio3.com/',
-  },
+  provider: { '@type': 'Organization', '@id': 'https://azure.folio3.com/#organization', name: 'Folio3 Azure', url: 'https://azure.folio3.com/' },
   areaServed: 'Worldwide',
   url: CANONICAL,
   description: DESCRIPTION,
@@ -447,6 +444,7 @@ const serviceJsonLd = {
 export default function HireMicrosoftFabricConsultantPage() {
   return (
     <>
+      <PageSchema path="/microsoft-fabric-services/hire-microsoft-fabric-consultant/" name={TITLE} description={DESCRIPTION} crumbs={['Microsoft Fabric Services', 'Hire Microsoft Fabric Consultant']} />
       {/* Fold 1 — Hero */}
       <section className="relative overflow-hidden bg-[linear-gradient(110deg,#eef3f8_0%,#dfeaf5_100%)]">
         <div className="container-x relative grid items-center gap-10 py-16 lg:grid-cols-2 lg:py-24">

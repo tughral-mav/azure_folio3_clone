@@ -5,6 +5,7 @@ import { Reveal } from '@/components/ui/Reveal';
 import { AwardsBand } from '@/components/sections/AwardsBand';
 import { AutoScrollCases, type CaseItem } from '@/components/sections/AutoScrollCases';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
+import { PageSchema } from '@/components/seo/PageSchema';
 
 // Real Results — latest first. Savills and City University of Seattle are
 // preserved (per the brief); the other 4 are recent case studies pulled from
@@ -206,11 +207,7 @@ const serviceJsonLd = {
   '@type': 'Service',
   name: 'Analytics Modernization Assessment',
   serviceType: 'Microsoft Fabric Readiness Assessment',
-  provider: {
-    '@type': 'Organization',
-    name: 'Folio3',
-    url: 'https://azure.folio3.com/',
-  },
+  provider: { '@type': 'Organization', '@id': 'https://azure.folio3.com/#organization', name: 'Folio3 Azure', url: 'https://azure.folio3.com/' },
   areaServed: 'Worldwide',
   url: CANONICAL,
   description: DESCRIPTION,
@@ -219,6 +216,7 @@ const serviceJsonLd = {
 export default function AnalyticsModernizationAssessmentPage() {
   return (
     <>
+      <PageSchema path="/microsoft-fabric-services/analytics-modernization-assessment/" name={TITLE} description={DESCRIPTION} crumbs={['Microsoft Fabric Services', 'Analytics Modernization Assessment']} />
       {/* Fold 1 — Hero */}
       <section className="relative overflow-hidden bg-[linear-gradient(110deg,#eef3f8_0%,#dfeaf5_100%)]">
         <div className="container-x relative grid items-center gap-10 py-16 lg:grid-cols-2 lg:py-24">

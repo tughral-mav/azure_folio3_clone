@@ -89,7 +89,7 @@ export default function Page() {
   const rest = { ...page, sections: restIdx >= 0 ? page.sections.slice(restIdx) : page.sections.filter((s) => !(s.items ?? []).some((i) => i.t === 'h' && i.tag === 'h1')) };
 
   const pageUrl = `${ORIGIN}/${SLUG}/`;
-  const webPageLd = { '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${pageUrl}#webpage`, url: pageUrl, name: page.meta.title, description: page.meta.description, isPartOf: { '@id': `${ORIGIN}/#website` }, breadcrumb: { '@id': `${pageUrl}#breadcrumb` }, inLanguage: 'en-US' };
+  const webPageLd = { '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${pageUrl}#webpage`, url: pageUrl, name: page.meta.title.replace(/\s*\|\s*Folio3( Azure)?\s*$/i, ''), description: page.meta.description, isPartOf: { '@id': `${ORIGIN}/#website` }, breadcrumb: { '@id': `${pageUrl}#breadcrumb` }, inLanguage: 'en-US' };
   const breadcrumbLd = { '@context': 'https://schema.org', '@type': 'BreadcrumbList', '@id': `${pageUrl}#breadcrumb`, itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: `${ORIGIN}/` }, { '@type': 'ListItem', position: 2, name: TITLE, item: pageUrl }] };
 
   return (
