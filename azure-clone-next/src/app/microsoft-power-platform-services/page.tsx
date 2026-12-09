@@ -9,6 +9,7 @@ import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
 import { Accordion } from '@/components/sections/Accordion';
 import { Reveal } from '@/components/ui/Reveal';
 import { Breadcrumb } from '@/components/ui/Breadcrumb';
+import { PageSchema } from '@/components/seo/PageSchema';
 
 const SLUG = 'microsoft-power-platform-services';
 const FORM = '#pgForm';
@@ -159,6 +160,7 @@ export default function MicrosoftPowerPlatformServicesPage() {
 
   return (
     <>
+      <PageSchema path="/microsoft-power-platform-services/" name={'Microsoft Power Platform Consulting Services'} description={String(metadata.description)} crumbs={['Microsoft Power Platform Services']} service={{ name: 'Microsoft Power Platform Consulting Services', serviceType: 'Microsoft Power Platform consulting and implementation' }} />
       {/* HERO */}
       <section className="relative overflow-hidden bg-[linear-gradient(110deg,#eef3f8_0%,#dfeaf5_100%)]">
         {heroBgUrl && <Image src={heroBgUrl} alt="" fill priority sizes="100vw" className="object-cover object-right" />}

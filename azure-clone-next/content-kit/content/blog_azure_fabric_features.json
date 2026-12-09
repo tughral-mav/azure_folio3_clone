@@ -448,5 +448,31 @@
       "href": "/blog/how-azure-fabric-and-copilot-enable-ai-driven-financial-planning/",
       "image": ""
     }
+  ],
+  "faq": [
+    {
+      "q": "What is the primary benefit of using Copilot in Azure Fabric?",
+      "a": "The primary benefit is democratizing data access and accelerating time-to-insight. Copilot uses generative AI to allow business users to query data, generate reports, and summarize semantic models using natural language, significantly reducing reliance on specialized technical staff."
+    },
+    {
+      "q": "How does the Data Activator feature support no-code automation?",
+      "a": "Data Activator allows users to define “Reflexes” (triggers) based on specific conditions or thresholds detected in data from Power BI or streaming sources. When the condition is met (e.g., sales below a set level), it automatically triggers actions like sending alerts or initiating Power Automate flows, all without writing any code."
+    },
+    {
+      "q": "Does Azure Fabric replace the need for separate data warehousing tools?",
+      "a": "Microsoft Fabric includes a comprehensive Data Warehouse workload and a Lakehouse architecture, both built on OneLake."
+    },
+    {
+      "q": "What new developer tools are available in Azure Fabric?",
+      "a": "The latest developer tools include native Git integration (with Azure DevOps and GitHub) for version control and CI/CD across almost all Fabric items (Lakehouses, Notebooks, Activators)."
+    },
+    {
+      "q": "How does Azure Fabric achieve enhanced cost efficiency?",
+      "a": "Fabric achieves enhanced cost efficiency primarily by enforcing a “no data movement” principle through OneLake. By eliminating data duplication and complex, multi-stage ETL processes, organizations dramatically reduce storage costs, compute overhead, and the administrative burden associated with managing multiple data environments. To explore tailored cost optimization strategies for your organization, visit Folio3 Azure."
+    },
+    {
+      "q": "How does OneLake governance improve data compliance?",
+      "a": "OneLake centralizes data storage and, through its new Govern Tab and deep integration with Microsoft Purview, allows administrators to unify access controls, apply sensitivity labels, and trace end-to-end data lineage, ensuring comprehensive and consistent adherence to regulatory and internal compliance policies."
+    }
   ]
 }

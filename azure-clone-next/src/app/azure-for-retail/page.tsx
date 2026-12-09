@@ -11,6 +11,7 @@ import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
 import { AwardsBand } from '@/components/sections/AwardsBand';
 import { Accordion } from '@/components/sections/Accordion';
 import { Reveal } from '@/components/ui/Reveal';
+import { PageSchema } from '@/components/seo/PageSchema';
 
 const SLUG = 'azure-for-retail';
 const FORM = '#pgForm';
@@ -125,6 +126,7 @@ export default function AzureForRetailPage() {
 
   return (
     <>
+      <PageSchema path="/azure-for-retail/" name={'Azure for Retail: Microsoft Retail Solutions'} description={String(metadata.description)} crumbs={['Azure for Retail']} service={{ name: 'Azure for Retail', serviceType: 'Azure cloud, data and AI solutions for retail', audience: 'Retail businesses' }} />
       {/* HERO */}
       <section className="relative overflow-hidden bg-[linear-gradient(110deg,#eef3f8_0%,#dfeaf5_100%)]">
         {heroBgUrl && <Image src={heroBgUrl} alt="" fill priority sizes="100vw" className="object-cover object-right" />}

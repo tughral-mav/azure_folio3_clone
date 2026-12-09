@@ -4,6 +4,7 @@ import { getBlogSlugs, getBlogPost, getBlogCategories } from '@/lib/content';
 import { Breadcrumb } from '@/components/ui/Breadcrumb';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
 import { BlogCategoryList } from '@/components/sections/BlogCategoryList';
+import { PageSchema } from '@/components/seo/PageSchema';
 
 export const metadata: Metadata = {
   title: 'Blog',
@@ -22,6 +23,7 @@ export default function BlogIndex() {
 
   return (
     <>
+      <PageSchema path="/blog/" name={'Blog'} description={String(metadata.description)} crumbs={['Blog']} type="CollectionPage" extra={[{ '@type': 'Blog', '@id': 'https://azure.folio3.com/blog/#blog', name: 'Folio3 Azure Blog', url: 'https://azure.folio3.com/blog/', description: String(metadata.description), publisher: { '@id': 'https://azure.folio3.com/#organization' }, inLanguage: 'en-US', blogPost: posts.map((p) => ({ '@type': 'BlogPosting', '@id': `https://azure.folio3.com/blog/${p.slug}/#article`, headline: p.title, url: `https://azure.folio3.com/blog/${p.slug}/` })) }]} />
       {/* banner header (our-blog-banner background) */}
       <section className="relative overflow-hidden bg-brand-ink">
         <Image src="/wp-content/uploads/2023/06/our-blog-banner.webp" alt="" fill priority sizes="100vw" className="object-cover opacity-30" />

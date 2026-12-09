@@ -449,5 +449,27 @@
       "href": "/blog/how-azure-fabric-and-copilot-enable-ai-driven-financial-planning/",
       "image": ""
     }
+  ],
+  "faq": [
+    {
+      "q": "What is Azure Arc and why do organizations need it?",
+      "a": "Azure Arc extends Azure’s governance, security, and management to on-prem, edge, and multi-cloud environments. Organizations need it to eliminate fragmented tools and manage everything through a unified control plane."
+    },
+    {
+      "q": "How does Azure Arc simplify hybrid and multi-cloud management?",
+      "a": "It unifies security, governance, and operations across all connected resources. This reduces manual effort, improves visibility, and ensures consistency across platforms."
+    },
+    {
+      "q": "What resources can Azure Arc manage?",
+      "a": "Azure Arc can manage servers, Kubernetes clusters, databases, and edge devices. It brings them all into Azure for centralized administration."
+    },
+    {
+      "q": "How does Azure Arc improve security?",
+      "a": "It integrates with Microsoft Defender for Cloud for unified threat detection and compliance monitoring. Security policies apply consistently across all environments."
+    },
+    {
+      "q": "What are the main business benefits of Azure Arc?",
+      "a": "Organizations gain higher IT productivity, lower operational overhead, and more accurate cost insights. It also enables modernization without disrupting existing systems. Azure DevOps testing guide Azure cloud trends"
+    }
   ]
 }

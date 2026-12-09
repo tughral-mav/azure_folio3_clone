@@ -5,6 +5,7 @@ import { Reveal } from '@/components/ui/Reveal';
 import { AwardsBand } from '@/components/sections/AwardsBand';
 import { AutoScrollCases, type CaseItem } from '@/components/sections/AutoScrollCases';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
+import { PageSchema } from '@/components/seo/PageSchema';
 
 const caseStudies: CaseItem[] = [
   {
@@ -272,17 +273,14 @@ const courseJsonLd = {
   '@type': 'Course',
   name: 'Microsoft Fabric Training for Enterprise Teams',
   description: DESCRIPTION,
-  provider: {
-    '@type': 'Organization',
-    name: 'Folio3',
-    sameAs: 'https://azure.folio3.com/',
-  },
+  provider: { '@type': 'Organization', '@id': 'https://azure.folio3.com/#organization', name: 'Folio3 Azure', url: 'https://azure.folio3.com/' },
   url: CANONICAL,
 };
 
 export default function MicrosoftFabricTrainingPage() {
   return (
     <>
+      <PageSchema path="/microsoft-fabric-services/training/" name={TITLE} description={DESCRIPTION} crumbs={['Microsoft Fabric Services', 'Training']} />
       {/* Fold 1 — Hero */}
       <section className="relative overflow-hidden bg-[linear-gradient(110deg,#eef3f8_0%,#dfeaf5_100%)]">
         <div className="container-x relative grid items-center gap-10 py-16 lg:grid-cols-2 lg:py-24">

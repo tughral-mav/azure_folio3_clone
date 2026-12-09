@@ -405,5 +405,19 @@
       "href": "/blog/how-azure-fabric-and-copilot-enable-ai-driven-financial-planning/",
       "image": ""
     }
+  ],
+  "faq": [
+    {
+      "q": "What are the most prominent trends in data and analytics?",
+      "a": "The strongest trends in data analytics in 2025 are the development of AI-based analytics, the use of data fabric platforms, and the increased significance of real-time decision-making."
+    },
+    {
+      "q": "What are the main challenges in data analytics?",
+      "a": "One of the primary problems of data analytics is managing large volumes of data that have multiple sources and guaranteeing its quality and accuracy. Also, data security and adherence to privacy rules are some of the primary concerns of businesses."
+    },
+    {
+      "q": "What is the future of data analytics?",
+      "a": "The future of data analytics is centered around further development of AI and machine learning, which will rely on more insights and prediction abilities. The data processing will be more important in real-time, which will allow businesses to react to the changes in the market instantly. latest Microsoft Azure trends"
+    }
   ]
 }

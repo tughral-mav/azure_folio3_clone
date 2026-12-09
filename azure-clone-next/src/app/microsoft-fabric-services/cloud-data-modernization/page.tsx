@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { Reveal } from '@/components/ui/Reveal';
 import { AutoScrollCases, type CaseItem } from '@/components/sections/AutoScrollCases';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
+import { PageSchema } from '@/components/seo/PageSchema';
 
 const CANONICAL = 'https://azure.folio3.com/microsoft-fabric-services/cloud-data-modernization';
 const TITLE = 'Microsoft Fabric Data Modernization Services | Folio3';
@@ -322,11 +323,7 @@ const serviceJsonLd = {
   '@type': 'Service',
   name: 'Microsoft Fabric Cloud Data Modernization',
   serviceType: 'Cloud Data Modernization with Microsoft Fabric',
-  provider: {
-    '@type': 'Organization',
-    name: 'Folio3',
-    url: 'https://azure.folio3.com/',
-  },
+  provider: { '@type': 'Organization', '@id': 'https://azure.folio3.com/#organization', name: 'Folio3 Azure', url: 'https://azure.folio3.com/' },
   areaServed: 'Worldwide',
   url: CANONICAL,
   description: DESCRIPTION,
@@ -365,6 +362,7 @@ function CapabilityBlock({
 export default function CloudDataModernizationPage() {
   return (
     <>
+      <PageSchema path="/microsoft-fabric-services/cloud-data-modernization/" name={TITLE.replace(/\s*\|\s*Folio3$/, '')} description={DESCRIPTION} crumbs={['Microsoft Fabric Services', 'Cloud Data Modernization']} />
       {/* Fold 1 — Hero */}
       <section className="relative overflow-hidden bg-[linear-gradient(110deg,#eef3f8_0%,#dfeaf5_100%)]">
         <div className="container-x relative grid items-center gap-10 py-16 lg:grid-cols-2 lg:py-24">

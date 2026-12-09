@@ -9,6 +9,7 @@ import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
 import { Accordion } from '@/components/sections/Accordion';
 import { Reveal } from '@/components/ui/Reveal';
 import { Breadcrumb } from '@/components/ui/Breadcrumb';
+import { PageSchema } from '@/components/seo/PageSchema';
 
 const SLUG = 'azure-managed-services';
 const FORM = '#pgForm';
@@ -128,6 +129,7 @@ export default function AzureManagedServicesPage() {
 
   return (
     <>
+      <PageSchema path="/azure-managed-services/" name={'Azure Managed Services: Monitoring & Security'} description={String(metadata.description)} crumbs={['Azure Managed Services']} service={{ name: 'Azure Managed Services', serviceType: 'Azure managed services: monitoring, security and support' }} />
       {/* HERO */}
       <section className="relative overflow-hidden bg-[linear-gradient(110deg,#eef3f8_0%,#dfeaf5_100%)]">
         {heroBgUrl && <Image src={heroBgUrl} alt="" fill priority sizes="100vw" className="object-cover object-right" />}

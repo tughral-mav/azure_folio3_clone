@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { ContactForm } from '@/components/forms/ContactForm';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
+import { PageSchema } from '@/components/seo/PageSchema';
 
 export const metadata: Metadata = {
   title: 'Contact Us: Azure Cloud, Data & AI Services',
@@ -19,6 +20,7 @@ const DETAILS = [
 export default function ContactPage() {
   return (
     <>
+      <PageSchema path="/contact-us/" name={'Contact Us: Azure Cloud, Data & AI Services'} description={String(metadata.description)} crumbs={['Contact Us']} type="ContactPage" />
       {/* hero — banner background + illustration */}
       <section className="relative overflow-hidden bg-[linear-gradient(110deg,#eef3f8_0%,#dfeaf5_100%)]">
         <Image src="/wp-content/uploads/2023/06/contact_us-banner.webp" alt="" fill priority sizes="100vw" className="object-cover object-right opacity-90" />

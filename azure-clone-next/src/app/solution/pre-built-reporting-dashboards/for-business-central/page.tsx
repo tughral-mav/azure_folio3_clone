@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { CircleCheckBig, DatabaseZap, Target, TrendingUp } from 'lucide-react';
 import { Reveal } from '@/components/ui/Reveal';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
+import { PageSchema } from '@/components/seo/PageSchema';
 
 const CANONICAL =
   'https://azure.folio3.com/solution/pre-built-reporting-dashboards/for-business-central';
@@ -375,11 +376,7 @@ const serviceJsonLd = {
   '@type': 'Service',
   name: 'Pre-Built Power BI Dashboards for Dynamics 365 Business Central',
   serviceType: 'Business Central Power BI dashboards',
-  provider: {
-    '@type': 'Organization',
-    name: 'Folio3',
-    url: 'https://azure.folio3.com/',
-  },
+  provider: { '@type': 'Organization', '@id': 'https://azure.folio3.com/#organization', name: 'Folio3 Azure', url: 'https://azure.folio3.com/' },
   areaServed: 'Worldwide',
   url: CANONICAL,
   description: DESCRIPTION,
@@ -457,6 +454,7 @@ function DashboardCard({ d, compact = false }: { d: Dashboard; compact?: boolean
 export default function PreBuiltBusinessCentralDashboardsPage() {
   return (
     <>
+      <PageSchema path="/solution/pre-built-reporting-dashboards/for-business-central/" name={TITLE.replace(/\s*\|\s*Folio3$/, '')} description={DESCRIPTION} crumbs={['Solution', 'Pre-Built Reporting Dashboards', 'For Business Central']} />
       {/* Hero */}
       <section className="relative overflow-hidden bg-[linear-gradient(110deg,#eef3f8_0%,#dfeaf5_100%)]">
         <div className="container-x relative grid items-center gap-10 py-16 lg:grid-cols-[1.05fr_1fr] lg:py-24">

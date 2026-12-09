@@ -12,6 +12,7 @@ import { CaseStudies } from '@/components/sections/CaseStudies';
 import { CaseFlip } from '@/components/sections/CaseFlip';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
 import { Accordion } from '@/components/sections/Accordion';
+import { FaqSchema } from '@/components/seo/FaqSchema';
 import { Reveal } from '@/components/ui/Reveal';
 import { VideoEmbed } from '@/components/ui/VideoEmbed';
 
@@ -114,6 +115,7 @@ export function OrderedRenderer({ page, title, slug, faq = [] }: { page: Capture
   // full FAQ Q&A re-captured from the live accordion (the original capture had questions only)
   const pageFaq = getFaqFull(page.url ?? '');
   let faqRendered = false;
+  const faqSchemaItems: { q: string; a: string }[] = []; // one combined FAQPage per page
   let solutionRendered = false; // case-study "Our Solution" (some captures duplicate the section)
   let caseGridRendered = false; // a "Real Results" case-study grid rendered (suppresses the synthetic nav)
   // n-tabs widget content re-captured from the live (many tabbed sections rendered as flat lists)
@@ -699,13 +701,13 @@ export function OrderedRenderer({ page, title, slug, faq = [] }: { page: Capture
     if (heading && (faqHeadMatch || /common queries|frequently asked|^faqs?\b|what makes us the best choice|streamline your .+ (business|operations)/i.test(heading))) {
       // only let the re-captured page FAQ claim THIS heading (a page can have two accordion sections,
       // e.g. manufacturing's "Major Challenges" + "Partner with Folio3…" — the latter uses faq.json Q&A).
-      if (pageFaq && !faqRendered && faqHeadMatch) { faqRendered = true; out.push(renderFaq(key++, heading, subtitle, pageFaq.items, tone, allImgs.find((im) => im.w >= 150)?.src)); continue; }
+      if (pageFaq && !faqRendered && faqHeadMatch) { faqRendered = true; faqSchemaItems.push(...pageFaq.items); out.push(renderFaq(key++, heading, subtitle, pageFaq.items, tone, allImgs.find((im) => im.w >= 150)?.src)); continue; }
       if (faq.length) {
         const answers = units.slice(1).flatMap((u) => [u.title, ...u.paras]).filter((t) => t.length > 30);
         // exclude the section subtitle when it sits in the answer paragraphs, else the Q↔A pairing shifts by one
         const ans = (answers.length ? answers : units[0].paras.filter((p) => p.length > 30)).filter((a) => a !== subtitle);
         const fitems = faq.map((q, i) => ({ q, a: ans[i] ?? '' })).filter((x) => x.a);
-        if (fitems.length) { out.push(renderFaq(key++, heading, subtitle, fitems, tone, allImgs.find((im) => im.w >= 150)?.src)); continue; }
+        if (fitems.length) { faqSchemaItems.push(...fitems); out.push(renderFaq(key++, heading, subtitle, fitems, tone, allImgs.find((im) => im.w >= 150)?.src)); continue; }
       }
     }
     // blue CTA band: heading + short subtitle + cta, no sub-entries. The subtitle is often a SECOND
@@ -744,7 +746,7 @@ export function OrderedRenderer({ page, title, slug, faq = [] }: { page: Capture
 
   // FAQ accordion fallback — if the page has re-captured FAQs but no section heading matched, render
   // the accordion here (before the CTA), where the live places it.
-  if (pageFaq && !faqRendered) { faqRendered = true; out.push(renderFaq(key++, pageFaq.heading, undefined, pageFaq.items, 'bg-surface-tint', undefined)); }
+  if (pageFaq && !faqRendered) { faqRendered = true; faqSchemaItems.push(...pageFaq.items); out.push(renderFaq(key++, pageFaq.heading, undefined, pageFaq.items, 'bg-surface-tint', undefined)); }
 
   // "Explore More Services" — the live links to related service/solution pages in-content;
   // the capture missed that nav section, so render it from the verified per-page link map. Skip it
@@ -784,6 +786,7 @@ export function OrderedRenderer({ page, title, slug, faq = [] }: { page: Capture
       {allAssets.map((src, i) => <img key={i} src={src} alt="" width={2} height={2} loading="lazy" />)}
     </div>,
   );
+  out.push(<FaqSchema key={key++} items={faqSchemaItems} pageUrl={page.url ? new URL(page.url, 'https://azure.folio3.com').href : undefined} />);
   return <>{out}</>;
 }
 
@@ -855,7 +858,7 @@ function renderFaq(key: number, heading: string, subtitle: string | undefined, i
     <section key={key} className={`py-20 lg:py-28 ${tone}`}><div className="container-x"><Reveal animation="fadeInUp"><h2 className="text-center text-2xl lg:text-3xl">{heading}</h2></Reveal>{subtitle && <p className="mx-auto mb-10 mt-3 max-w-2xl text-center text-body">{subtitle}</p>}{!subtitle && <div className="mb-10" />}
       <div className={faqImg ? 'grid items-start gap-10 lg:grid-cols-[1fr_1.2fr]' : 'mx-auto max-w-3xl'}>
         {faqImg && <Reveal animation="zoomIn"><Image src={faqImg} alt="" width={520} height={460} className="h-auto w-full rounded-2xl" /></Reveal>}
-        <Accordion items={items} />
+        <Accordion items={items} schema={false} />
       </div></div></section>
   );
 }

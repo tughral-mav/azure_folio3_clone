@@ -11,6 +11,7 @@ import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
 import { Accordion } from '@/components/sections/Accordion';
 import { Reveal } from '@/components/ui/Reveal';
 import { Breadcrumb } from '@/components/ui/Breadcrumb';
+import { PageSchema } from '@/components/seo/PageSchema';
 
 const SLUG = 'azure-data-analytics';
 const FORM = '#pgForm';
@@ -157,6 +158,7 @@ export default function AzureDataAnalyticsPage() {
 
   return (
     <>
+      <PageSchema path="/azure-data-analytics/" name={'Azure Data Analytics Services: ETL, Warehouse & BI'} description={String(metadata.description)} crumbs={['Azure Data Analytics']} service={{ name: 'Azure Data Analytics Services', serviceType: 'Data analytics, ETL, data warehousing and BI consulting on Microsoft Azure' }} />
       {/* HERO */}
       <section className="relative overflow-hidden bg-[linear-gradient(110deg,#eef3f8_0%,#dfeaf5_100%)]">
         {heroBgUrl && <Image src={heroBgUrl} alt="" fill priority sizes="100vw" className="object-cover object-right" />}

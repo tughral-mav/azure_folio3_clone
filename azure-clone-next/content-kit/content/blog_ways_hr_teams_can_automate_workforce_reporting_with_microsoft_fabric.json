@@ -446,5 +446,27 @@
       "href": "/blog/azure-fabric-features/",
       "image": ""
     }
+  ],
+  "faq": [
+    {
+      "q": "How can HR teams start automating workforce reporting with Microsoft Fabric?",
+      "a": "Start by centralizing HRIS and payroll data in OneLake, then build Data Factory pipelines for automated ingestion and Power BI role-based templates for distribution. These three steps alone eliminate the majority of manual reporting effort."
+    },
+    {
+      "q": "What governance and security features does Microsoft Fabric provide for HR data?",
+      "a": "Fabric enforces role-based access controls, sensitivity labels, data lineage tracking, and row-level security all configured once at the OneLake level and applied consistently across every workload, including Power BI reports, Copilot queries, and Data Activator monitors."
+    },
+    {
+      "q": "How does Copilot support non-technical HR users in reporting?",
+      "a": "Copilot lets HR professionals query workforce data using natural language asking questions directly in Fabric, Teams, or Excel without writing queries or waiting for analyst support making self-service analytics accessible across the entire HR function."
+    },
+    {
+      "q": "What is the difference between a Lakehouse and a Data Warehouse for HR data?",
+      "a": "The Lakehouse handles diverse data types and supports AI and machine learning workloads like attrition prediction. The Data Warehouse handles structured, SQL-based reporting conformed dimensions and facts for headcount, payroll, and recruiting metrics that feed Power BI dashboards."
+    },
+    {
+      "q": "What HR reporting use cases does Data Activator support?",
+      "a": "Data Activator can monitor headcount against plan, flag overdue training completions, alert on recruiting SLA breaches, and surface overtime threshold crossings automatically notifying the right people in Teams or triggering Power Automate workflows without any manual monitoring. Microsoft Fabric training for teams"
+    }
   ]
 }

@@ -6,6 +6,7 @@ import { HERO_FG } from '@/lib/hero-fg';
 import { CaseStudies } from '@/components/sections/CaseStudies';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
 import { Accordion } from '@/components/sections/Accordion';
+import { FaqSchema } from '@/components/seo/FaqSchema';
 import { Reveal } from '@/components/ui/Reveal';
 import { OrderedRenderer } from '@/components/OrderedRenderer';
 
@@ -219,8 +220,10 @@ export function CapturedRenderer({ page, title, slug, faq = [] }: { page: Captur
     </div>
   );
 
+  const faqSchemaItems = blocks.flatMap((b) => (b.kind === 'faq' ? b.items : []));
   return (
     <>
+      <FaqSchema items={faqSchemaItems} pageUrl={page.url ? new URL(page.url, 'https://azure.folio3.com').href : undefined} />
       {/* hero */}
       {heroBg && !heroFg ? (
         // full-width captured banner (illustration baked in on the right). Rendered
@@ -301,7 +304,7 @@ export function CapturedRenderer({ page, title, slug, faq = [] }: { page: Captur
                 <Reveal animation="fadeInUp"><h2 className="text-center text-2xl lg:text-3xl">{b.heading}</h2></Reveal>
                 {b.subtitle && <p className="mx-auto mb-10 mt-3 max-w-2xl text-center text-body">{b.subtitle}</p>}
                 <div className="mx-auto max-w-3xl">
-                  <Accordion items={b.items} />
+                  <Accordion items={b.items} schema={false} />
                 </div>
               </div>
             </section>

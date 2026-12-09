@@ -501,7 +501,7 @@ const faqs = [
   },
 ];
 
-const PROVIDER = { '@type': 'Organization', name: 'Folio3', url: 'https://azure.folio3.com/' };
+const PROVIDER = { '@type': 'Organization', '@id': 'https://azure.folio3.com/#organization', name: 'Folio3 Azure', url: 'https://azure.folio3.com/' };
 
 const jsonLd = [
   {
