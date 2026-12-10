@@ -52,7 +52,13 @@ function FoldTexture() {
   );
 }
 
-const AGENTS = ['Service desk agent', 'Recruitment agent', 'Expense agent', 'IT asset agent', 'Fabric data agents'];
+const AGENTS = [
+  { label: 'Service desk agent', href: '/ai-agents/ai-powered-ticketing-and-customer-service-agent/' },
+  { label: 'Recruitment agent', href: '/ai-powered-solutions/copilot-for-recruitment/' },
+  { label: 'Expense agent', href: '/ai-agents/smartexpense-agent/' },
+  { label: 'IT asset agent', href: '/ai-agents/it-asset-management-agent/' },
+  { label: 'Fabric data agents', href: '/ai-agents/fabric-data-agents/' },
+];
 
 const ctaBase =
   'inline-flex w-full items-center justify-center rounded border border-brand-navy px-4 py-[18px] text-center text-sm uppercase leading-snug tracking-[2px] transition-colors duration-300 lg:text-base';
@@ -110,9 +116,14 @@ export function FdeFold() {
         <div className="relative flex flex-col gap-5 border-t border-[#1D262D]/15 pt-10">
           <p className="text-base font-bold uppercase leading-none tracking-[2px] text-white">Agents we take to production</p>
           <ul className="flex flex-wrap gap-3">
-            {AGENTS.map((agent) => (
-              <li key={agent} className="rounded bg-[#106BFF] px-4 py-3 text-[15px] font-medium leading-none text-white">
-                {agent}
+            {AGENTS.map(({ label, href }) => (
+              <li key={label}>
+                <Link
+                  href={href}
+                  className="block rounded bg-[#106BFF] px-4 py-3 text-[15px] font-medium leading-none text-white transition-colors duration-300 hover:bg-white hover:text-brand-navy"
+                >
+                  {label}
+                </Link>
               </li>
             ))}
           </ul>
