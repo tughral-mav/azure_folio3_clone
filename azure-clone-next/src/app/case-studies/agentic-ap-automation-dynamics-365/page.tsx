@@ -5,7 +5,6 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { Reveal } from '@/components/ui/Reveal';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
-import { SolutionTabs } from './SolutionTabs';
 import { Icon } from './icons';
 import content from '../../../../content-kit/case-studies/agentic-ap-automation-dynamics-365.json';
 
@@ -36,6 +35,32 @@ export function generateMetadata(): Metadata {
 const localImg = (p: string) => (p && existsSync(path.join(process.cwd(), 'public', p)) ? p : '');
 
 const splitHi = (t: string) => { const w = t.split(' '); if (w.length < 3) return { head: t, tail: '' }; const n = Math.ceil(w.length * 0.6); return { head: w.slice(0, n).join(' ') + ' ', tail: w.slice(n).join(' ') }; };
+
+type InlineLink = { anchor: string; href: string };
+
+/** Wraps the FIRST exact occurrence of each anchor in `text` with a link (wording untouched).
+ *  Relative hrefs use next/link; absolute ones a plain <a>. */
+function linkify(text: string, links: InlineLink[] | undefined, className: string): React.ReactNode {
+  if (!links?.length) return text;
+  const hits = links
+    .map((l) => ({ ...l, at: text.indexOf(l.anchor) }))
+    .filter((l) => l.at >= 0)
+    .sort((a, b) => a.at - b.at);
+  const out: React.ReactNode[] = [];
+  let pos = 0;
+  hits.forEach((h, i) => {
+    if (h.at < pos) return;
+    out.push(text.slice(pos, h.at));
+    out.push(h.href.startsWith('/') || h.href.startsWith('#')
+      ? <Link key={i} href={h.href} className={className}>{h.anchor}</Link>
+      : <a key={i} href={h.href} className={className}>{h.anchor}</a>);
+    pos = h.at + h.anchor.length;
+  });
+  out.push(text.slice(pos));
+  return out;
+}
+const BODY_LINK = 'font-medium text-brand underline decoration-brand/40 underline-offset-2 hover:decoration-brand';
+const LIGHT_LINK = 'text-white underline decoration-white/50 underline-offset-2 hover:decoration-white';
 
 const Check = () => (
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" className="mt-1 h-4 w-4 shrink-0 text-brand" aria-hidden><path d="m5 12 4.5 4.5L19 7" /></svg>
@@ -107,7 +132,7 @@ export default function Page() {
               {c.client.profiles.map((p) => (
                 <div key={p.title} className="rounded-2xl border border-white/20 bg-white/10 p-6">
                   <h3 className="text-lg font-semibold">{p.title}</h3>
-                  <p className="mt-1 text-sm font-medium text-white/75">{p.platform}</p>
+                  <p className="mt-1 text-sm font-medium text-white/75">{linkify(p.platform, 'platformLinks' in p ? p.platformLinks : undefined, LIGHT_LINK)}</p>
                   <p className="mt-3 text-sm leading-relaxed text-white/90">{p.text}</p>
                 </div>
               ))}
@@ -195,9 +220,25 @@ export default function Page() {
         <div className="container-x">
           <div className="mx-auto max-w-4xl text-center">
             <Reveal animation="fadeInUp"><h2 className="text-3xl font-bold leading-tight text-ink lg:text-4xl">{c.solution.heading}</h2></Reveal>
-            <p className="mt-5 leading-relaxed text-body">{c.solution.intro}</p>
+            <p className="mt-5 leading-relaxed text-body">{linkify(c.solution.intro, c.solution.introLinks, BODY_LINK)}</p>
           </div>
-          <SolutionTabs groups={c.solution.groups} />
+          {c.solution.groups.map((g, gi) => (
+            <div key={g.heading} className={gi ? 'mt-14' : 'mt-12'}>
+              <h3 className="text-center text-2xl font-bold text-ink">{linkify(g.heading, 'headingLinks' in g ? g.headingLinks : undefined, BODY_LINK)}</h3>
+              <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+                {g.items.map((t, i) => (
+                  <Reveal key={t.text} animation="fadeInUp" delay={(i % 3) * 60} className="h-full">
+                    <div className="flex h-full flex-col items-center rounded-2xl border border-surface-line bg-white p-7 text-center shadow-card card-hover">
+                      <span className="flex h-16 w-16 items-center justify-center rounded-full bg-brand/10 text-brand">
+                        <Icon name={t.icon} className="[&>svg]:h-8 [&>svg]:w-8" />
+                      </span>
+                      <p className="mt-5 text-sm leading-relaxed text-body">{linkify(t.text, 'links' in t ? t.links : undefined, BODY_LINK)}</p>
+                    </div>
+                  </Reveal>
+                ))}
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 
@@ -288,7 +329,7 @@ export default function Page() {
         <div className="pointer-events-none absolute inset-0 [background:radial-gradient(60%_120%_at_75%_30%,rgba(255,255,255,0.16)_0%,transparent_60%)]" />
         <div className="container-x relative grid items-center gap-10 lg:grid-cols-2">
           <div>
-            <h2 className="max-w-2xl text-3xl font-bold leading-tight text-white lg:text-4xl">{c.closing.heading}</h2>
+            <h2 className="max-w-2xl text-3xl font-bold leading-tight text-white lg:text-4xl">{linkify(c.closing.heading, c.closing.headingLinks, LIGHT_LINK)}</h2>
             <p className="mt-4 max-w-xl text-white/85">{c.closing.subtitle}</p>
             <Link href={c.closing.cta.href} className="btn mt-7 bg-brand-navy uppercase tracking-wide text-white hover:bg-white hover:text-brand-navy">{c.closing.cta.text}</Link>
           </div>
@@ -298,6 +339,25 @@ export default function Page() {
 
       {/* ---------- Standard contact form block ---------- */}
       <OneToOneCTA tone="light" />
+
+      {/* ---------- Related content ---------- */}
+      <section className="section bg-white">
+        <div className="container-x">
+          <Reveal animation="fadeInUp"><h2 className="text-center text-3xl font-bold leading-tight text-ink lg:text-4xl">{c.related.heading}</h2></Reveal>
+          <div className="mx-auto mt-12 grid max-w-5xl grid-cols-1 gap-6 md:grid-cols-2">
+            {c.related.items.map((r) => {
+              const img = localImg(r.img);
+              return (
+                <Link key={r.href} href={r.href} className="group flex flex-col rounded-2xl border border-surface-line bg-white p-5 shadow-card transition-shadow hover:shadow-cardHover">
+                  {img && <Image src={img} alt="" width={696} height={476} sizes="(min-width: 768px) 40vw, 100vw" className="aspect-[16/9] h-auto w-full rounded-lg border border-surface-line object-cover" />}
+                  <span className="mt-5 text-lg font-semibold text-ink group-hover:text-brand">{r.title}</span>
+                  <span className="mt-1 text-sm font-semibold text-brand">Read More →</span>
+                </Link>
+              );
+            })}
+          </div>
+        </div>
+      </section>
     </>
   );
 }

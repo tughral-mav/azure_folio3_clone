@@ -31,6 +31,7 @@
       {
         "title": "A North American Business Central customer",
         "platform": "Microsoft Dynamics 365 Business Central",
+        "platformLinks": [{ "anchor": "Microsoft Dynamics 365 Business Central", "href": "https://dynamics.folio3.com/" }],
         "text": "This customer is validating the reusable AP-agent foundation, configurable supplier rules, controlled ERP actions, invoice and credit-memo handling, and approval and posting patterns."
       },
       {
@@ -96,12 +97,13 @@
   "solution": {
     "heading": "Folio3 Solution",
     "intro": "A reusable Agentic AP Automation platform is being implemented. It connects invoice understanding with live Dynamics data, explicit customer policy and controlled ERP execution, while keeping financial rules and high-risk actions outside unrestricted model control. The goal is one product, not two unrelated custom solutions: a shared core with ERP-specific adapters for Business Central and Dynamics 365 Finance & Supply Chain Management.",
+    "introLinks": [{ "anchor": "Dynamics 365 Finance & Supply Chain Management", "href": "/solution/pre-built-reporting-dashboards/for-dynamics-365/" }],
     "groups": [
       {
         "heading": "Shared AP Automation Core",
         "items": [
           { "icon": "scan", "text": "Document Intelligence for header and line extraction, field confidence and source location, including handwritten and difficult documents" },
-          { "icon": "agent", "text": "Agent Framework to gather context and coordinate each processing step" },
+          { "icon": "agent", "text": "Agent Framework to gather context and coordinate each processing step", "links": [{ "anchor": "Agent Framework", "href": "/data-science-ai/microsoft-copilot-consulting/" }] },
           { "icon": "plug", "text": "Controlled services and MCP tools for ERP reads and for creating draft ERP transactions" },
           { "icon": "vendor", "text": "Supplier intelligence built from Dynamics master data and approved invoice history" },
           { "icon": "match", "text": "AP decisioning for duplicate checks, PO and receipt matching, tolerances and accounting recommendations" },
@@ -111,6 +113,7 @@
       },
       {
         "heading": "Business Central Adapter",
+        "headingLinks": [{ "anchor": "Business Central Adapter", "href": "/solution/pre-built-reporting-dashboards/for-business-central/" }],
         "items": [
           { "icon": "mail", "text": "An automated AP mailbox and upload flow built on the existing agentic AP foundation" },
           { "icon": "vendor", "text": "Business Central vendor master, mappings, dimensions, payment terms and customer-configurable supplier rules for supplier context" },
@@ -261,8 +264,16 @@
   },
   "closing": {
     "heading": "Ready to put agentic AI to work on Accounts Payable?",
+    "headingLinks": [{ "anchor": "agentic AI", "href": "/ai-scenario-library/" }],
     "subtitle": "Talk to our experts to see how an agentic AP platform can turn incoming supplier invoices into controlled, auditable Dynamics 365 transactions.",
     "cta": { "text": "TALK TO OUR EXPERTS", "href": "#pgForm" },
     "img": "/wp-content/uploads/2024/01/Scale-Your-Business-with-.png"
+  },
+  "related": {
+    "heading": "Related Content",
+    "items": [
+      { "title": "Agentic Regulatory Compliance Assistant", "href": "/case-studies/agentic-regulatory-compliance-assistant-document-portal/", "img": "/wp-content/uploads/2026/11/regulatory-compliance-assistant-card.webp" },
+      { "title": "SmartExpense Agent", "href": "/ai-agents/smartexpense-agent/", "img": "/wp-content/uploads/2025/11/head-smartexpense-copilot.webp" }
+    ]
   }
 }
