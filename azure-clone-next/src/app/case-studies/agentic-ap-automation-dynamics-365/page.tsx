@@ -295,12 +295,12 @@ export default function Page() {
               {c.impact.bullets.map((b) => <li key={b} className="flex gap-3 text-body"><Check /><span>{b}</span></li>)}
             </ul>
           </div>
-          <div className="mx-auto mt-14 max-w-4xl rounded-2xl bg-[#eef3fb] p-8 text-center lg:p-10">
-            <p className="leading-relaxed text-ink">{c.impact.principle}</p>
-            <ol className="mt-6 flex flex-wrap items-center justify-center gap-2" aria-label="AP flow">
+          <div className="mx-auto mt-14 max-w-5xl rounded-2xl bg-[#eef3fb] p-8 text-center lg:p-10">
+            <p className="mx-auto max-w-4xl leading-relaxed text-ink">{c.impact.principle}</p>
+            <ol className="mt-6 flex flex-wrap items-center justify-center gap-2 lg:flex-nowrap lg:gap-1.5" aria-label="AP flow">
               {c.impact.flow.map((f, i) => (
-                <li key={f} className="flex items-center gap-2">
-                  <span className="rounded-full bg-brand px-4 py-1.5 text-sm font-semibold text-white">{f}</span>
+                <li key={f} className="flex items-center gap-2 lg:gap-1.5">
+                  <span className="whitespace-nowrap rounded-full bg-brand px-4 py-1.5 text-sm font-semibold text-white lg:px-3.5">{f}</span>
                   {i < c.impact.flow.length - 1 && <span aria-hidden className="font-bold text-brand">→</span>}
                 </li>
               ))}
