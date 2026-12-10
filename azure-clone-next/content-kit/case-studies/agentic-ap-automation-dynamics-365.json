@@ -113,7 +113,6 @@
       },
       {
         "heading": "Business Central Adapter",
-        "headingLinks": [{ "anchor": "Business Central Adapter", "href": "/solution/pre-built-reporting-dashboards/for-business-central/" }],
         "items": [
           { "icon": "mail", "text": "An automated AP mailbox and upload flow built on the existing agentic AP foundation" },
           { "icon": "vendor", "text": "Business Central vendor master, mappings, dimensions, payment terms and customer-configurable supplier rules for supplier context" },

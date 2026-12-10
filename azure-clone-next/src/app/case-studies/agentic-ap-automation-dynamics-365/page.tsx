@@ -5,6 +5,7 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { Reveal } from '@/components/ui/Reveal';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
+import { SolutionTabs } from './SolutionTabs';
 import { Icon } from './icons';
 import content from '../../../../content-kit/case-studies/agentic-ap-automation-dynamics-365.json';
 
@@ -222,23 +223,7 @@ export default function Page() {
             <Reveal animation="fadeInUp"><h2 className="text-3xl font-bold leading-tight text-ink lg:text-4xl">{c.solution.heading}</h2></Reveal>
             <p className="mt-5 leading-relaxed text-body">{linkify(c.solution.intro, c.solution.introLinks, BODY_LINK)}</p>
           </div>
-          {c.solution.groups.map((g, gi) => (
-            <div key={g.heading} className={gi ? 'mt-14' : 'mt-12'}>
-              <h3 className="text-center text-2xl font-bold text-ink">{linkify(g.heading, 'headingLinks' in g ? g.headingLinks : undefined, BODY_LINK)}</h3>
-              <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                {g.items.map((t, i) => (
-                  <Reveal key={t.text} animation="fadeInUp" delay={(i % 3) * 60} className="h-full">
-                    <div className="flex h-full flex-col items-center rounded-2xl border border-surface-line bg-white p-7 text-center shadow-card card-hover">
-                      <span className="flex h-16 w-16 items-center justify-center rounded-full bg-brand/10 text-brand">
-                        <Icon name={t.icon} className="[&>svg]:h-8 [&>svg]:w-8" />
-                      </span>
-                      <p className="mt-5 text-sm leading-relaxed text-body">{linkify(t.text, 'links' in t ? t.links : undefined, BODY_LINK)}</p>
-                    </div>
-                  </Reveal>
-                ))}
-              </div>
-            </div>
-          ))}
+          <SolutionTabs groups={c.solution.groups.map((g) => ({ heading: g.heading, items: g.items.map((t) => ({ icon: t.icon, text: t.text, content: linkify(t.text, 'links' in t ? t.links : undefined, BODY_LINK) })) }))} />
         </div>
       </section>
 
