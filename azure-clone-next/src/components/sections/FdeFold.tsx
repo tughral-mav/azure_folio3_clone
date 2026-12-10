@@ -78,7 +78,7 @@ export function FdeFold() {
             <div className="flex flex-wrap gap-x-4 gap-y-3">
               <Link
                 href="/forward-deployed-engineering/"
-                className={`${ctaBase} bg-brand-navy font-medium text-white hover:bg-white hover:text-brand-navy sm:w-[482px] sm:max-w-full sm:px-6`}
+                className={`${ctaBase} bg-white font-bold text-brand-navy hover:bg-brand-navy hover:text-white sm:w-[482px] sm:max-w-full sm:px-6`}
               >
                 See forward deployed engineering
               </Link>
