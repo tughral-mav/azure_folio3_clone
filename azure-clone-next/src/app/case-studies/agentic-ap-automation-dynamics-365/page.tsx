@@ -324,25 +324,6 @@ export default function Page() {
 
       {/* ---------- Standard contact form block ---------- */}
       <OneToOneCTA tone="light" />
-
-      {/* ---------- Related content ---------- */}
-      <section className="section bg-white">
-        <div className="container-x">
-          <Reveal animation="fadeInUp"><h2 className="text-center text-3xl font-bold leading-tight text-ink lg:text-4xl">{c.related.heading}</h2></Reveal>
-          <div className="mx-auto mt-12 grid max-w-5xl grid-cols-1 gap-6 md:grid-cols-2">
-            {c.related.items.map((r) => {
-              const img = localImg(r.img);
-              return (
-                <Link key={r.href} href={r.href} className="group flex flex-col rounded-2xl border border-surface-line bg-white p-5 shadow-card transition-shadow hover:shadow-cardHover">
-                  {img && <Image src={img} alt="" width={696} height={476} sizes="(min-width: 768px) 40vw, 100vw" className="aspect-[16/9] h-auto w-full rounded-lg border border-surface-line object-cover" />}
-                  <span className="mt-5 text-lg font-semibold text-ink group-hover:text-brand">{r.title}</span>
-                  <span className="mt-1 text-sm font-semibold text-brand">Read More →</span>
-                </Link>
-              );
-            })}
-          </div>
-        </div>
-      </section>
     </>
   );
 }

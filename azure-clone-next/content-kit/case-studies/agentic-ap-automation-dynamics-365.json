@@ -267,12 +267,5 @@
     "subtitle": "Talk to our experts to see how an agentic AP platform can turn incoming supplier invoices into controlled, auditable Dynamics 365 transactions.",
     "cta": { "text": "TALK TO OUR EXPERTS", "href": "#pgForm" },
     "img": "/wp-content/uploads/2024/01/Scale-Your-Business-with-.png"
-  },
-  "related": {
-    "heading": "Related Content",
-    "items": [
-      { "title": "Agentic Regulatory Compliance Assistant", "href": "/case-studies/agentic-regulatory-compliance-assistant-document-portal/", "img": "/wp-content/uploads/2026/11/regulatory-compliance-assistant-card.webp" },
-      { "title": "SmartExpense Agent", "href": "/ai-agents/smartexpense-agent/", "img": "/wp-content/uploads/2025/11/head-smartexpense-copilot.webp" }
-    ]
   }
 }
