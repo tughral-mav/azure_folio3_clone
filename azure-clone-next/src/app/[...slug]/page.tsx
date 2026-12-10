@@ -105,6 +105,10 @@ function HubIntro({ hub }: { hub: (typeof HUBS)[string] }) {
 const INSERT_AFTER: Record<string, InsertAfter> = {
   'data-science-ai/microsoft-copilot-consulting': { heading: 'Our Comprehensive Microsoft Copilot Services', node: <FdeFold /> },
   'ai-powered-solutions': { heading: 'Our AI Services', node: <FdeFold /> },
+  'azure-for-logistics-and-transport': { heading: 'Our Azure Services for Supply Chain Managers', node: <FdeFold /> },
+  'azure-for-healthcare': { heading: 'Empowering Providers to Elevate Patient Care', node: <FdeFold /> },
+  'azure-for-manufacturing': { heading: 'Powerful Azure Solutions for Your Manufacturing Business', node: <FdeFold /> },
+  'azure-for-construction': { heading: 'Azure Solutions For Construction Managers', node: <FdeFold /> },
   'ai-powered-solutions/copilot-for-recruitment': { heading: 'Intelligent Sourcing & Screening', node: <FdeFold /> },
   'ai-agents/smartexpense-agent': { heading: 'Instant, Chat-Based Submission & AI Extraction', node: <FdeFold /> },
   'ai-agents/it-asset-management-agent': { heading: 'Conversational Tracking & Provisioning', node: <FdeFold /> },

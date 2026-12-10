@@ -12,6 +12,7 @@ import { AwardsBand } from '@/components/sections/AwardsBand';
 import { Accordion } from '@/components/sections/Accordion';
 import { Reveal } from '@/components/ui/Reveal';
 import { PageSchema } from '@/components/seo/PageSchema';
+import { FdeFold } from '@/components/sections/FdeFold';
 
 const SLUG = 'azure-for-retail';
 const FORM = '#pgForm';
@@ -182,6 +183,8 @@ export default function AzureForRetailPage() {
 
       {/* POWERFUL SOLUTIONS — 8-tab interface */}
       <RetailSolutionTabs heading={solHead} eyebrow="Azure Solutions for Retail" tabs={tabs} />
+
+      <FdeFold />
 
       {/* BLUE CTA BAND — heading + button left, illustration right */}
       <section className="relative overflow-hidden bg-[linear-gradient(120deg,#143CD5_0%,#1742E7_55%,#2F69F2_100%)] py-16 lg:py-20">
