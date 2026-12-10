@@ -10,6 +10,7 @@ import { Accordion } from '@/components/sections/Accordion';
 import { Reveal } from '@/components/ui/Reveal';
 import { Breadcrumb } from '@/components/ui/Breadcrumb';
 import { PageSchema } from '@/components/seo/PageSchema';
+import { FdeFold } from '@/components/sections/FdeFold';
 
 const SLUG = 'azure-managed-services';
 const FORM = '#pgForm';
@@ -169,6 +170,8 @@ export default function AzureManagedServicesPage() {
 
       {/* HERE'S WHAT WE HAVE GOT — feature groups */}
       <FeatureGroups slug={SLUG} heading={diveHead.title} subtitle={diveHead.paras[0]} groups={diveGroups} tone="bg-surface-tint" />
+
+      <FdeFold />
 
       {/* READY TO WORK — blue band */}
       <section className="relative overflow-hidden bg-[linear-gradient(120deg,#143CD5_0%,#1742E7_55%,#2F69F2_100%)] py-16 lg:py-20">

@@ -10,6 +10,7 @@ import { Accordion } from '@/components/sections/Accordion';
 import { Reveal } from '@/components/ui/Reveal';
 import { Breadcrumb } from '@/components/ui/Breadcrumb';
 import { PageSchema } from '@/components/seo/PageSchema';
+import { FdeFold } from '@/components/sections/FdeFold';
 
 const SLUG = 'azure-cloud-service';
 const FORM = '#pgForm';
@@ -184,6 +185,8 @@ export default function AzureCloudServicePage() {
 
       {/* LET'S DIVE INTO — feature-group blocks */}
       <FeatureGroups slug={SLUG} heading={diveHead.title} subtitle={diveHead.paras[0]} groups={diveGroups} tone="bg-surface-tint" />
+
+      <FdeFold />
 
       {/* TAKE A SEAMLESS CLOUD RIDE — blue band */}
       <section className="relative overflow-hidden bg-[linear-gradient(120deg,#143CD5_0%,#1742E7_55%,#2F69F2_100%)] py-16 lg:py-20">

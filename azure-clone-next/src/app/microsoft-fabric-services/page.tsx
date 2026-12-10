@@ -11,6 +11,7 @@ import { Accordion } from '@/components/sections/Accordion';
 import { Reveal } from '@/components/ui/Reveal';
 import { Breadcrumb } from '@/components/ui/Breadcrumb';
 import { PageSchema } from '@/components/seo/PageSchema';
+import { FdeFold } from '@/components/sections/FdeFold';
 
 const SLUG = 'microsoft-fabric-services';
 const FORM = '#pgForm';
@@ -223,6 +224,8 @@ export default function MicrosoftFabricServicesPage() {
       {powerTabs.length >= 2 && (
         <RetailSolutionTabs heading={powerHead.title} eyebrow={powerHead.paras[0]} tabs={powerTabs} />
       )}
+
+      <FdeFold />
 
       {/* §5 IMPLEMENTATION SERVICES — blue CTA band */}
       <section className="bg-[linear-gradient(120deg,#143CD5_0%,#1742E7_60%,#2F69F2_100%)] py-16 lg:py-20">
