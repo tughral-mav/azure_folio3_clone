@@ -5,6 +5,7 @@ import { HomeHero } from '@/components/sections/HomeHero';
 import { PartnerDesignations } from '@/components/sections/PartnerDesignations';
 import { IndustriesShowcase } from '@/components/sections/IndustriesShowcase';
 import { DiscoverCloud } from '@/components/sections/DiscoverCloud';
+import { FdeFold } from '@/components/sections/FdeFold';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/' },
@@ -62,6 +63,8 @@ export default function HomePage() {
       <PartnerDesignations />
 
       <DiscoverCloud />
+
+      <FdeFold />
 
       <IndustriesShowcase />
 
