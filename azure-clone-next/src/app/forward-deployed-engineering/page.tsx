@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import { FdeFold } from '@/components/sections/FdeFold';
 import {
   Activity,
   ArrowRight,
@@ -571,6 +572,8 @@ export default function ForwardDeployedEngineeringPage() {
           </div>
         </div>
       </section>
+
+      <FdeFold />
 
       {/* The team */}
       <section className="py-16 lg:py-24">
