@@ -1,0 +1,268 @@
+{
+  "slug": "case-studies/agentic-ap-automation-dynamics-365",
+  "meta": {
+    "title": "Agentic AP Automation for Dynamics 365 | Folio3 Azure",
+    "description": "See how two early adopters on Business Central and Dynamics 365 Finance & Supply Chain Management are validating an agentic AP automation platform.",
+    "ogImage": "/wp-content/uploads/2026/12/agentic-ap-automation-dynamics-365.webp"
+  },
+  "card": {
+    "title": "Agentic AP Automation",
+    "blurb": "See how two Dynamics 365 customers are validating an agentic AP platform that turns supplier invoices into controlled, auditable ERP transactions.",
+    "img": "/wp-content/uploads/2026/12/agentic-ap-automation-card.webp"
+  },
+  "hero": {
+    "eyebrow": "Agentic AP Automation | Early Adopter / Design Partner",
+    "h1": "Agentic Accounts Payable Automation for Microsoft Dynamics 365",
+    "cta": { "text": "CONTACT US TO AUTOMATE ACCOUNTS PAYABLE", "href": "#pgForm" },
+    "img": "/wp-content/uploads/2026/12/agentic-ap-automation-dynamics-365.webp"
+  },
+  "client": {
+    "facts": [
+      { "icon": "handshake", "label": "Early Adopter / Design Partner" },
+      { "icon": "invoice", "label": "Accounts Payable" },
+      { "icon": "erp", "label": "Microsoft Dynamics 365" }
+    ],
+    "eyebrow": "About The Clients",
+    "name": "Two Existing Customers on Two Dynamics 365 Platforms",
+    "description": [
+      "This early-adopter program brings together two existing customers. They run different Microsoft Dynamics 365 ERP platforms but share the same Accounts Payable challenge: turning incoming supplier invoices into accurate, controlled and auditable ERP transactions with less manual effort."
+    ],
+    "profiles": [
+      {
+        "title": "A North American Business Central customer",
+        "platform": "Microsoft Dynamics 365 Business Central",
+        "text": "This customer is validating the reusable AP-agent foundation, configurable supplier rules, controlled ERP actions, invoice and credit-memo handling, and approval and posting patterns."
+      },
+      {
+        "title": "A high-volume Dynamics 365 enterprise customer",
+        "platform": "Microsoft Dynamics 365 Finance & Supply Chain Management",
+        "text": "This customer is validating enterprise supplier master checks, PO and product-receipt matching, financial dimensions, D365 workflow, vendor invoice automation and higher-volume processing."
+      }
+    ]
+  },
+  "outcomes": {
+    "heading": "Business Outcomes Being Validated",
+    "stats": [
+      { "value": "Reduce", "desc": "repetitive invoice entry and correction" },
+      { "value": "Increase", "desc": "controlled straight-through processing for clean invoices" },
+      { "value": "Complete", "desc": "evidence for automated decisions" }
+    ],
+    "areasHeading": "Key Business Areas Impacted Include:",
+    "areas": [
+      "Invoice handling time and cycle time",
+      "Manual touches per invoice",
+      "Touchless processing rate",
+      "Supplier identification accuracy",
+      "Header and line validation accuracy",
+      "PO/receipt match rate",
+      "Exception and duplicate rates",
+      "Approval cycle time",
+      "Cost per invoice and per 1,000 invoices",
+      "Time spent entering financial dimensions",
+      "Time spent resolving cost invoices",
+      "Auditability of automated and human decisions"
+    ]
+  },
+  "customer": {
+    "heading": "The Customers",
+    "paragraphs": [
+      "Traditional invoice-capture tools improve data extraction, but AP teams still perform substantial work after capture. Capture explains what an invoice says. It does not consistently answer whether the invoice is financially ready to proceed.",
+      "Across the two early-adopter scenarios, the product is being shaped around these recurring operational pain points:"
+    ],
+    "bullets": [
+      "Invoices arrive by email in mixed formats, including PDFs, images, scans and handwritten documents.",
+      "Multiple invoices inside one file, very large documents and high-volume utility batches can be difficult to process reliably.",
+      "Incorrect or inconsistent supplier names can lead to the wrong vendor account.",
+      "Missing or invalid PO references can send invoices through the wrong PO or cost-invoice process.",
+      "Financial dimensions and cost centers often require manual completion.",
+      "Cost invoices may require repetitive line-by-line validation or a manual summary-line workaround.",
+      "AP users manually compare invoices with purchase orders and product receipts and investigate quantity, price, tax, freight and currency differences.",
+      "Duplicate checks, exception ownership, approval routing and audit evidence are spread across people and systems."
+    ]
+  },
+  "needs": {
+    "eyebrow": "The Problem",
+    "heading": "What The Companies Needed",
+    "intro": "The early-adopter program is validating an AP automation layer that goes beyond OCR and can:",
+    "items": [
+      { "icon": "scan", "text": "Accept invoices in any format and extract headers and lines with confidence and source evidence" },
+      { "icon": "vendor", "text": "Identify the correct supplier without relying on an exact name match" },
+      { "icon": "route", "text": "Send each invoice down the correct PO, cost/non-PO or credit-note path" },
+      { "icon": "match", "text": "Match invoices against purchase orders and product receipts using configured policy and tolerances" },
+      { "icon": "shield", "text": "Answer one question for every invoice:", "strong": "“Is this invoice correct, compliant and ready to proceed?”" }
+    ],
+    "cta": { "text": "Request a call", "href": "#pgForm" }
+  },
+  "solution": {
+    "heading": "Folio3 Solution",
+    "intro": "A reusable Agentic AP Automation platform is being implemented. It connects invoice understanding with live Dynamics data, explicit customer policy and controlled ERP execution, while keeping financial rules and high-risk actions outside unrestricted model control. The goal is one product, not two unrelated custom solutions: a shared core with ERP-specific adapters for Business Central and Dynamics 365 Finance & Supply Chain Management.",
+    "groups": [
+      {
+        "heading": "Shared AP Automation Core",
+        "items": [
+          { "icon": "scan", "text": "Document Intelligence for header and line extraction, field confidence and source location, including handwritten and difficult documents" },
+          { "icon": "agent", "text": "Agent Framework to gather context and coordinate each processing step" },
+          { "icon": "plug", "text": "Controlled services and MCP tools for ERP reads and for creating draft ERP transactions" },
+          { "icon": "vendor", "text": "Supplier intelligence built from Dynamics master data and approved invoice history" },
+          { "icon": "match", "text": "AP decisioning for duplicate checks, PO and receipt matching, tolerances and accounting recommendations" },
+          { "icon": "alert", "text": "Exception management with a reason, owner, age, evidence and recommended action for every exception" },
+          { "icon": "audit", "text": "A single audit trail for extraction, validation, policy, agent recommendations, human overrides, approvals and ERP results" }
+        ]
+      },
+      {
+        "heading": "Business Central Adapter",
+        "items": [
+          { "icon": "mail", "text": "An automated AP mailbox and upload flow built on the existing agentic AP foundation" },
+          { "icon": "vendor", "text": "Business Central vendor master, mappings, dimensions, payment terms and customer-configurable supplier rules for supplier context" },
+          { "icon": "match", "text": "A Business Central-specific PO/receipt tool extension, as the customer scenario requires" },
+          { "icon": "ledger", "text": "Business Central G/L, fixed asset, dimension, tax and payment-term rules for accounting" },
+          { "icon": "plug", "text": "BC extensions and APIs for controlled invoice and credit-memo creation, approval and permitted posting" }
+        ]
+      },
+      {
+        "heading": "Finance & Supply Chain Management Adapter",
+        "items": [
+          { "icon": "mail", "text": "Automated mailbox and batch intake with high-volume job tracking and recovery" },
+          { "icon": "vendor", "text": "D365 supplier master, vendor groups, tax, currency, terms, legal entity and default dimensions for supplier context" },
+          { "icon": "match", "text": "Native PO, PO-line, product-receipt and matching-policy context from D365" },
+          { "icon": "ledger", "text": "D365 main account, financial dimensions, tax, PO/non-PO and historical recommendation patterns for accounting" },
+          { "icon": "workflow", "text": "Pending vendor invoice creation, D365 vendor invoice automation and D365 workflow for approval and execution" }
+        ]
+      }
+    ]
+  },
+  "workflow": {
+    "heading": "End-to-End Agentic AP Workflow",
+    "steps": [
+      {
+        "icon": "mail",
+        "title": "Receive the Invoice",
+        "intro": "The approved AP mailbox, upload channel or batch source creates a tracked invoice-processing job.",
+        "value": "Processing starts automatically, and every document has a clear status."
+      },
+      {
+        "icon": "scan",
+        "title": "Understand the Document",
+        "intro": "Document Intelligence:",
+        "bullets": [
+          "Classifies invoices, credit notes and supporting documents",
+          "Extracts supplier, invoice number, dates, currency, PO references, totals, tax, quantities, prices and amounts",
+          "Keeps the original value, normalized comparison value, field confidence and source location",
+          "Routes low-confidence critical information to review instead of silently accepting it"
+        ],
+        "value": "Difficult documents can enter the same controlled process as clean digital invoices."
+      },
+      {
+        "icon": "vendor",
+        "title": "Validate the Supplier",
+        "intro": "The agent resolves the supplier using:",
+        "bullets": [
+          "Vendor account, name and aliases",
+          "Tax ID, address and email domain",
+          "Other available evidence"
+        ],
+        "outro": "It then checks vendor status, terms, currency, tax registration and required Dynamics setup. Approved historical invoices summarize the supplier's normal behavior, including common accounts, dimensions, currencies, terms, PO usage and amount ranges. These patterns are supporting evidence only. Explicit customer policy and Dynamics master data remain authoritative.",
+        "value": "Supplier selection does not depend on an exact name match."
+      },
+      {
+        "icon": "route",
+        "title": "Determine the Invoice Path",
+        "intro": "The system confirms whether the invoice follows a PO, cost/non-PO, credit-note or other supported process.",
+        "value": "A blank or invalid PO does not force the invoice down the wrong process."
+      },
+      {
+        "icon": "match",
+        "title": "Validate PO and Receipt",
+        "intro": "PO invoices are checked against:",
+        "bullets": [
+          "Purchase orders and PO lines",
+          "Product receipts",
+          "The configured two-way or three-way matching policy",
+          "Price, quantity, tax, freight, currency and rounding tolerances"
+        ],
+        "outro": "Exact and likely duplicate invoices are also checked.",
+        "value": "AP users spend less time manually checking ordered and received quantities."
+      },
+      {
+        "icon": "ledger",
+        "title": "Determine Accounting",
+        "intro": "Account and financial dimension recommendations are based on:",
+        "bullets": [
+          "Dynamics configuration",
+          "Explicit customer policy",
+          "Invoice content",
+          "Approved invoice history"
+        ],
+        "outro": "Historical patterns are supporting evidence only. Customer policy and Dynamics master data remain authoritative.",
+        "value": "Repetitive coding is reduced without letting the model redefine accounting policy."
+      },
+      {
+        "icon": "decision",
+        "title": "Make the AP Decision",
+        "intro": "The agent returns one controlled outcome, with a reason and evidence:",
+        "bullets": [
+          "Continue",
+          "Approval required",
+          "Review required",
+          "Exception",
+          "Hold"
+        ],
+        "outro": "AP users can correct information and resume processing without restarting the invoice.",
+        "value": "People focus on approvals, uncertainty and risk instead of touching every invoice."
+      },
+      {
+        "icon": "plug",
+        "title": "Create the Dynamics Transaction",
+        "intro": "Validated information is used to create draft ERP transactions through controlled services, MCP tools and APIs. Approvals use Dynamics approval workflows and authorization limits rather than an unrestricted custom approval path.",
+        "value": "Document understanding and ERP transaction creation become one governed flow."
+      },
+      {
+        "icon": "audit",
+        "title": "Maintain Audit Evidence",
+        "intro": "The platform records in one audit trail:",
+        "bullets": [
+          "Extracted values and Dynamics checks",
+          "History and policy applied",
+          "Agent recommendations and human overrides",
+          "Approvals and the ERP result"
+        ],
+        "value": "Automated AP decisions remain explainable and auditable."
+      }
+    ]
+  },
+  "why": {
+    "heading": "Why Two Early Adopters",
+    "intro": "The two customers provide complementary evidence for productization:",
+    "items": [
+      { "lead": "The Business Central early adopter", "text": "validates the faster implementation model for growing finance teams and proves reuse of the existing AP foundation." },
+      { "lead": "The Finance & Supply Chain Management early adopter", "text": "validates enterprise supplier context, financial dimensions, PO/receipt matching, workflow and higher-volume requirements." },
+      { "lead": "Together,", "text": "the two scenarios validate one product core with ERP-specific adapters rather than separate custom projects." },
+      { "lead": "Both customers", "text": "provide access to real invoice patterns, operational pain points and practical user feedback before broader commercialization." }
+    ]
+  },
+  "impact": {
+    "heading": "Impact & Outcomes",
+    "intro": "The early-adopter program is moving invoice processing from a document-capture problem to a controlled AP decisioning and execution platform. Because both customers are early adopters, the following are validation goals rather than published results:",
+    "img": "/wp-content/uploads/2026/01/impact-outcomes.webp",
+    "bullets": [
+      "Reduce repetitive invoice entry and correction.",
+      "Improve handling of images, scans, handwriting, long documents and high-volume batches.",
+      "Reduce incorrect vendor identification.",
+      "Reduce manual dimension and cost-center entry.",
+      "Improve PO and receipt matching.",
+      "Reduce repetitive cost-invoice processing.",
+      "Route only genuine exceptions and approvals to AP users.",
+      "Increase controlled straight-through processing for clean invoices.",
+      "Provide complete evidence for automated decisions.",
+      "Reduce unit processing cost as invoice volume grows."
+    ],
+    "principle": "The governing principle is the same in both environments: AI interprets, recommends and orchestrates, while customer policy, Dynamics controls and authorized people keep control over material financial decisions.",
+    "flow": ["Capture", "Understand", "Validate", "Match", "Decide", "Approve", "Execute"]
+  },
+  "closing": {
+    "heading": "Ready to put agentic AI to work on Accounts Payable?",
+    "subtitle": "Talk to our experts to see how an agentic AP platform can turn incoming supplier invoices into controlled, auditable Dynamics 365 transactions.",
+    "cta": { "text": "TALK TO OUR EXPERTS", "href": "#pgForm" },
+    "img": "/wp-content/uploads/2024/01/Scale-Your-Business-with-.png"
+  }
+}

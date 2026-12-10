@@ -312,6 +312,27 @@
         },
         {
           "t": "img",
+          "src": "https://azure.folio3.com/wp-content/uploads/2026/12/agentic-ap-automation-card.webp",
+          "w": 696,
+          "h": 476,
+          "alt": ""
+        },
+        {
+          "t": "h",
+          "tag": "h3",
+          "text": "Agentic AP Automation"
+        },
+        {
+          "t": "p",
+          "text": "See how two Dynamics 365 customers are validating an agentic AP platform that turns supplier invoices into controlled, auditable ERP transactions."
+        },
+        {
+          "t": "cta",
+          "text": "read more",
+          "href": "/case-studies/agentic-ap-automation-dynamics-365/"
+        },
+        {
+          "t": "img",
           "src": "https://azure.folio3.com/wp-content/uploads/2026/11/agentic-document-compliance-card.webp",
           "w": 696,
           "h": 476,
@@ -588,6 +609,10 @@
         {
           "tag": "h2",
           "text": "All Customer Stories"
+        },
+        {
+          "tag": "h3",
+          "text": "Agentic AP Automation"
         },
         {
           "tag": "h3",
