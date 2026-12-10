@@ -10,6 +10,7 @@ import { Accordion } from '@/components/sections/Accordion';
 import { Reveal } from '@/components/ui/Reveal';
 import { Breadcrumb } from '@/components/ui/Breadcrumb';
 import { PageSchema } from '@/components/seo/PageSchema';
+import { FdeFold } from '@/components/sections/FdeFold';
 
 const SLUG = 'microsoft-power-platform-services';
 const FORM = '#pgForm';
@@ -221,6 +222,8 @@ export default function MicrosoftPowerPlatformServicesPage() {
           </div>
         </div>
       </section>
+
+      <FdeFold />
 
       {/* §5 EQUIPPED TO DELIVER FULL CAPABILITIES — card grid */}
       <section className="py-16 lg:py-24">

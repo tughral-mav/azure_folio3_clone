@@ -104,6 +104,7 @@ function HubIntro({ hub }: { hub: (typeof HUBS)[string] }) {
 // Extra sections placed after a page's main service block (keyed by path, matched by section heading).
 const INSERT_AFTER: Record<string, InsertAfter> = {
   'data-science-ai/microsoft-copilot-consulting': { heading: 'Our Comprehensive Microsoft Copilot Services', node: <FdeFold /> },
+  'ai-powered-solutions': { heading: 'Our AI Services', node: <FdeFold /> },
   'ai-powered-solutions/copilot-for-recruitment': { heading: 'Intelligent Sourcing & Screening', node: <FdeFold /> },
   'ai-agents/smartexpense-agent': { heading: 'Instant, Chat-Based Submission & AI Extraction', node: <FdeFold /> },
   'ai-agents/it-asset-management-agent': { heading: 'Conversational Tracking & Provisioning', node: <FdeFold /> },
