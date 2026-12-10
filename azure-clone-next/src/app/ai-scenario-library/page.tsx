@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { getCaptured, localAsset, localImg, getCounters, getContentLink } from '@/lib/content';
 import type { CapturedItem } from '@/lib/content';
 import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
+import { FdeFold } from '@/components/sections/FdeFold';
 import { Counter } from '@/components/ui/Counter';
 import { Reveal } from '@/components/ui/Reveal';
 import { PageSchema } from '@/components/seo/PageSchema';
@@ -222,6 +223,8 @@ export default function AiScenarioLibraryPage() {
           </div>
         </div>
       </section>
+
+      <FdeFold />
 
       {/* BRINGING AI TO YOUR BUSINESS SCENARIOS — 2-col intro */}
       <section className="py-16 lg:py-24">

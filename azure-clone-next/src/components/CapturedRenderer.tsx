@@ -8,7 +8,7 @@ import { OneToOneCTA } from '@/components/sections/OneToOneCTA';
 import { Accordion } from '@/components/sections/Accordion';
 import { FaqSchema } from '@/components/seo/FaqSchema';
 import { Reveal } from '@/components/ui/Reveal';
-import { OrderedRenderer } from '@/components/OrderedRenderer';
+import { OrderedRenderer, type InsertAfter } from '@/components/OrderedRenderer';
 
 /**
  * Data-driven template for service / industry / solution marketing pages.
@@ -62,10 +62,10 @@ const localImgs = (imgs: { src: string }[], used: Set<string>) =>
 const cleanCta = (c: { text: string; href: string | null }): Cta | undefined =>
   c && c.text && c.href && c.href !== '#' ? { text: c.text.trim(), href: localAsset(c.href) || c.href } : undefined;
 
-export function CapturedRenderer({ page, title, slug, faq = [] }: { page: CapturedPage; title: string; slug?: string; faq?: string[] }) {
+export function CapturedRenderer({ page, title, slug, faq = [], insertAfter }: { page: CapturedPage; title: string; slug?: string; faq?: string[]; insertAfter?: InsertAfter }) {
   // Path A: if the page was re-captured with the ordered item model, render faithfully from it.
   if (page.sections?.some((s) => s.items && s.items.length)) {
-    return <OrderedRenderer page={page} title={title} slug={slug} faq={faq} />;
+    return <OrderedRenderer page={page} title={title} slug={slug} faq={faq} insertAfter={insertAfter} />;
   }
   const heroFg = slug ? HERO_FG[slug] : undefined;
   const contentSections = page.sections.filter((s) => !isChromeSection(s));

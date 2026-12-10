@@ -1,3 +1,4 @@
+import { Fragment } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import type { CapturedPage, CapturedItem } from '@/lib/content';
@@ -73,7 +74,10 @@ function isChrome(items: CapturedItem[]) {
   return false;
 }
 
-export function OrderedRenderer({ page, title, slug, faq = [] }: { page: CapturedPage; title: string; slug?: string; faq?: string[] }) {
+/** An extra section to render directly after the captured section with this exact heading. */
+export type InsertAfter = { heading: string; node: React.ReactNode };
+
+export function OrderedRenderer({ page, title, slug, faq = [], insertAfter }: { page: CapturedPage; title: string; slug?: string; faq?: string[]; insertAfter?: InsertAfter }) {
   const rawSections = (page.sections || []).filter((s) => s.items && s.items.length && !isChrome(s.items));
   const heroBg = (page.bgImages ?? []).map(localImg).find((b) => b && !isChromeImg(b)) ?? '';
   // nested page → breadcrumb shows the parent too (Home » Parent » Page), parent linked
@@ -137,9 +141,13 @@ export function OrderedRenderer({ page, title, slug, faq = [] }: { page: Capture
   let key = 0;
   let hasForm = false;
   const out: React.ReactNode[] = [];
+  // optional extra section placed right after the captured section whose heading matches
+  let insertPending = false;
 
   for (const sec of sections) {
+    if (insertPending && insertAfter) { out.push(<Fragment key={key++}>{insertAfter.node}</Fragment>); insertPending = false; }
     const { lead, units } = parse(sec.items!);
+    if (insertAfter && units[0]?.title.trim() === insertAfter.heading) insertPending = true;
     if (!units.length && !lead.imgs.length && !lead.paras.length) continue;
 
     // ---------- HERO (section containing the h1) ----------
@@ -776,6 +784,7 @@ export function OrderedRenderer({ page, title, slug, faq = [] }: { page: Capture
   // catch-all preload: the visible renderer above places the primary images, but special
   // sections (hero/awards/case) drop their secondary images and the live also ships section
   // backgrounds. Keep every captured asset present (lazy, hidden) so nothing is absent.
+  if (insertPending && insertAfter) out.push(<Fragment key={key++}>{insertAfter.node}</Fragment>);
   const allAssets = [...new Set([
     ...page.sections.flatMap((s) => (s.items ?? []).filter((i) => i.t === 'img').map((i) => localImg(i.src))),
     ...(page.bgImages ?? []).map(localImg),

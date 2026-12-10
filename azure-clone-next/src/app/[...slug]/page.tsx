@@ -3,6 +3,8 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getCaptured, getMarketingSlugs, getFaq } from '@/lib/content';
 import { CapturedRenderer } from '@/components/CapturedRenderer';
+import type { InsertAfter } from '@/components/OrderedRenderer';
+import { FdeFold } from '@/components/sections/FdeFold';
 import { NOINDEX_PATHS } from '@/lib/noindex';
 
 // SSG for marketing pages (per BLUEPRINT.md §1.3). Unknown paths 404.
@@ -99,6 +101,11 @@ function HubIntro({ hub }: { hub: (typeof HUBS)[string] }) {
   );
 }
 
+// Extra sections placed after a page's main service block (keyed by path, matched by section heading).
+const INSERT_AFTER: Record<string, InsertAfter> = {
+  'data-science-ai/microsoft-copilot-consulting': { heading: 'Our Comprehensive Microsoft Copilot Services', node: <FdeFold /> },
+};
+
 function titleFromSlug(slug: string[]) {
   return slug[slug.length - 1]
     .split('-')
@@ -161,7 +168,7 @@ export default async function MarketingPage({ params }: { params: Promise<{ slug
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }} />
       {HUBS[slug.join('/')] && <HubIntro hub={HUBS[slug.join('/')]} />}
-      <CapturedRenderer page={page} title={title} slug={slug[slug.length - 1]} faq={getFaq(slug.join('/'))} />
+      <CapturedRenderer page={page} title={title} slug={slug[slug.length - 1]} faq={getFaq(slug.join('/'))} insertAfter={INSERT_AFTER[slug.join('/')]} />
     </>
   );
 }
