@@ -42,7 +42,7 @@ export function AwardsBand({ autoScroll = false, title }: { autoScroll?: boolean
           ) : (
             <>
               <h3 className="text-xl font-bold leading-tight text-white">Awards &amp;</h3>
-              <h3 className="text-xl font-bold leading-tight text-white">Recognization</h3>
+              <h3 className="text-xl font-bold leading-tight text-white">Recognition</h3>
             </>
           )}
           {!autoScroll && (

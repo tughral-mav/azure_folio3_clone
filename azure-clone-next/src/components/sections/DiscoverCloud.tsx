@@ -34,7 +34,7 @@ const TABS: Tab[] = [
     label: 'Power Platform',
     heading: 'Microsoft Power Platform',
     body: 'Empower your organization by automating processes, optimizing workflows, and delivering personalized experiences with low-code solutions and seamless integrations that enhance customer engagement.',
-    href: '/microsoft-power-platform/',
+    href: '/microsoft-power-platform-services/',
     ctaLabel: 'Explore Our Power Platform Services',
     illustration: '/wp-content/uploads/2023/04/azure-Microsoft-Power-Platform.webp',
     items: [
@@ -84,7 +84,7 @@ export function DiscoverCloud() {
         <div className="mx-auto max-w-3xl text-center">
           <h2 className="text-3xl lg:text-4xl">Discover Cloud Opportunities</h2>
           <p className="mt-4 text-lg text-body">
-            Our team of certified Azure experts can help you design, deploy, and manage cloud-based solutions that scale with your business and drive growth.
+            Our team of certified Azure experts can help you design, deploy, and manage cloud-based solutions that scale with your business and drive growth. From Azure cloud consulting to managed services, pick the help you need.
           </p>
         </div>
 

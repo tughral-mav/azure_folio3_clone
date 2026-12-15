@@ -8,9 +8,17 @@ import { DiscoverCloud } from '@/components/sections/DiscoverCloud';
 import { FdeFold } from '@/components/sections/FdeFold';
 
 export const metadata: Metadata = {
+  title: { absolute: 'Microsoft Azure Partner for Cloud, Data & AI | Folio3' },
   alternates: { canonical: '/' },
   description:
-    'Folio3 is a Microsoft Solutions Partner for Azure cloud, data analytics, Microsoft Fabric and Copilot — build, run and manage applications on Azure.',
+    'Folio3 is a Microsoft Solutions Partner offering Azure consulting services across cloud, data, Microsoft Fabric and AI, from strategy to 24/7 support.',
+  openGraph: {
+    title: 'Microsoft Azure Partner for Cloud, Data & AI | Folio3',
+    description:
+      'Folio3 is a Microsoft Solutions Partner offering Azure consulting services across cloud, data, Microsoft Fabric and AI, from strategy to 24/7 support.',
+    url: '/',
+    type: 'website',
+  },
 };
 import { AwardsBand } from '@/components/sections/AwardsBand';
 import { CspExperts } from '@/components/sections/CspExperts';
@@ -48,11 +56,11 @@ const TRUST = [
 ];
 
 const FAQS = [
-  { q: 'What is Azure Consulting?', a: 'Azure consulting helps businesses plan, build, migrate and manage workloads on Microsoft Azure — from strategy and architecture through implementation and ongoing optimization.' },
+  { q: 'What is Azure Consulting?', a: 'Azure consulting helps businesses plan, build, migrate and manage workloads on Microsoft Azure, from strategy and architecture through implementation and ongoing optimization.' },
   { q: 'What is Microsoft Azure and How Does it Work?', a: 'Microsoft Azure is a cloud computing platform offering compute, storage, networking, data and AI services on demand, billed by usage, across a global network of data centers.' },
   { q: 'What are the top 10 most used Microsoft Azure services?', a: 'Commonly used services include Virtual Machines, App Service, Azure SQL, Blob Storage, AKS, Functions, Azure AD, Data Factory, Synapse/Fabric and Azure OpenAI.' },
   { q: 'What type of cloud service is Microsoft Azure?', a: 'Azure spans IaaS, PaaS and SaaS, letting you choose the level of control and management that fits each workload.' },
-  { q: 'Why Azure Folio3 is the best Azure Consulting Company?', a: 'As a Microsoft Solutions Partner with certified engineers across data, AI and infrastructure, Folio3 delivers end-to-end Azure solutions backed by 20+ years of experience.' },
+  { q: 'Why choose Folio3 as your Azure partner?', a: 'As a Microsoft Solutions Partner with certified engineers across data, AI and infrastructure, Folio3 delivers end-to-end Azure solutions backed by 20+ years of experience.' },
 ];
 
 export default function HomePage() {
@@ -73,7 +81,7 @@ export default function HomePage() {
       <Section>
         <SectionHeading
           title="Your Next Big Idea Starts in the Cloud"
-          subtitle="Take charge of your cloud like never before and soar towards success with ease. Don’t let the complexities of cloud computing hold you back — unlock your full potential today!"
+          subtitle="Take charge of your cloud like never before and soar towards success with ease. Don’t let the complexities of cloud computing hold you back. Unlock your full potential today!"
         />
         <div className="mt-12">
           <ServiceCardGrid cards={NEXT_BIG_IDEA} columns={3} />
@@ -81,8 +89,8 @@ export default function HomePage() {
       </Section>
 
       <CTABanner
-        title="Scale Your Business with Our Azure Professional Services"
-        subtitle="Don’t let the complexities of cloud computing hold you back — unlock your full potential with Azure today!"
+        title="Scale Your Business with Our Microsoft Azure Consulting Services"
+        subtitle="Don’t let the complexities of cloud computing hold you back. Unlock your full potential with Azure today!"
         cta={{ label: 'Get Started with Azure', href: '#pgForm' }}
         align="left"
         button="navy"

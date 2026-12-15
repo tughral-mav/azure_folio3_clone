@@ -11,10 +11,11 @@ import clsx from 'clsx';
  *  replicates the live Elementor carousel. */
 const SLIDES = [
   {
-    eyebrow: 'Microsoft Gold Partner with Global Expertise',
-    head: 'Unlock the Power of Cloud: Build, Run & Manage ',
-    highlight: 'Applications with Azure',
-    sub: 'Develop cutting-edge apps using the up-to-date AI models available on Azure, trusted by 80% of fortune top 500 companies.',
+    eyebrow: 'Microsoft Solutions Partner with Global Expertise',
+    head: 'Azure Consulting Services from a ',
+    highlight: 'Microsoft Azure Partner',
+    tagline: 'Build, Run & Manage Applications with Azure',
+    sub: "As a Microsoft Azure partner and Direct (Tier 1) CSP, Folio3's Azure consultants help you plan, build and run cloud, data and AI solutions. Develop cutting-edge apps using the up-to-date AI models available on Azure, trusted by 80% of Fortune 500 companies.",
     cta: 'Schedule a Free Consultation',
     href: '#pgForm',
     img: '/wp-content/uploads/2024/09/Azure-Herobanner-Illustration-updated-new.webp',
@@ -62,7 +63,7 @@ export function HeroSlider() {
               <div className="container-x grid items-center gap-8 pb-10 pt-16 lg:grid-cols-2 lg:pt-20">
                 <div>
                   <p className="mb-4 text-sm font-semibold uppercase tracking-wider text-brand">
-                    {s.eyebrow || 'Microsoft Gold Partner with Global Expertise'}
+                    {s.eyebrow || 'Microsoft Solutions Partner with Global Expertise'}
                   </p>
                   {/* only the first slide is an <h1> (SEO: one H1 per page) */}
                   {i === 0 ? (
@@ -76,6 +77,7 @@ export function HeroSlider() {
                       <span className="text-brand">{s.highlight}</span>
                     </div>
                   )}
+                  {s.tagline && <p className="mt-4 text-xl font-semibold text-ink lg:text-2xl">{s.tagline}</p>}
                   <p className="mt-6 max-w-xl text-lg text-body">{s.sub}</p>
                   <Link href={s.href} className="btn-primary mt-8 uppercase tracking-wide">{s.cta}</Link>
                 </div>

@@ -4,7 +4,7 @@ import { Section, SectionHeading } from '@/components/ui/Section';
 const PILLARS = [
   { title: 'Productivity', image: '/wp-content/uploads/2023/05/employee-image-1-1.png', body: 'Take charge of your cloud like never before and soar towards success with ease, backed by Azure’s productivity tooling.' },
   { title: 'Agility', image: '/wp-content/uploads/2023/05/agility.webp', body: 'Respond to change faster with scalable, cloud-native infrastructure that adapts to your business needs.' },
-  { title: 'Scalability', image: '/wp-content/uploads/2023/05/scalability1-1.webp', body: 'Grow without limits — Azure scales compute, storage and data services on demand as you expand.' },
+  { title: 'Scalability', image: '/wp-content/uploads/2023/05/scalability1-1.webp', body: 'Grow without limits. Azure scales compute, storage and data services on demand as you expand.' },
 ];
 
 /** "Ensuring Productivity, Agility, & Scalability." — 3-column pillars. */

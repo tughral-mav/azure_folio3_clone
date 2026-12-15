@@ -1,7 +1,7 @@
 import { ContactForm } from '@/components/forms/ContactForm';
 
 const STATS = [
-  { value: '5,000+', label: 'Projects Deilvered' },
+  { value: '5,000+', label: 'Projects Delivered' },
   { value: '700+', label: 'Global Employees' },
   { value: '1,000+', label: 'Companies Served' },
   { value: '20+', label: 'Global Awards won' },

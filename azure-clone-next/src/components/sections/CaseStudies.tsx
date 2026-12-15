@@ -11,13 +11,13 @@ const DEFAULT_CASES: CaseCard[] = [
   {
     name: 'Savills',
     img: '/wp-content/uploads/2023/06/savills-cs.webp',
-    blurb: 'Savills’ global real-estate services provider listed on the London Stock Exchange — modernized analytics on Azure.',
+    blurb: 'Savills’ global real-estate services provider listed on the London Stock Exchange: modernized analytics on Azure.',
     href: '/savills/',
   },
   {
     name: 'CityU',
     img: '/wp-content/uploads/2023/06/City4.webp',
-    blurb: 'The City University of Seattle is a highly-rated private university located in Seattle — data platform on Azure.',
+    blurb: 'The City University of Seattle is a highly-rated private university located in Seattle: data platform on Azure.',
     href: '/city-university-azure/',
   },
 ];
