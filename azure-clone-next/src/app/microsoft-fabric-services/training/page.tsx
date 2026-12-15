@@ -18,7 +18,7 @@ const caseStudies: CaseItem[] = [
     name: 'Weaver Popcorn Hybrids',
     img: '/wp-content/uploads/2026/01/weaver-popcorn-hybrids-1.webp',
     blurb: 'Weaver Popcorn Hybrids modernizes analytics with IntelliFabric on Microsoft Fabric.',
-    href: '/case-studies/wph-intellifabric/',
+    href: '/case-studies/popcorn-producer-intellifabric-dashboards/',
   },
   {
     name: 'Savills',

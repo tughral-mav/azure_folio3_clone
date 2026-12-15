@@ -33,7 +33,7 @@ const caseStudies: CaseItem[] = [
     name: 'Weaver Popcorn Hybrids',
     img: '/wp-content/uploads/2026/01/weaver-popcorn-hybrids-1.webp',
     blurb: 'Weaver Popcorn Hybrids modernizes analytics with IntelliFabric on Microsoft Fabric.',
-    href: '/case-studies/wph-intellifabric/',
+    href: '/case-studies/popcorn-producer-intellifabric-dashboards/',
   },
   {
     name: 'Alibaba — Power BI Reporting',
@@ -93,7 +93,7 @@ const painPoints = [
 
 const smartFirstStep = [
   { n: '01', title: 'Architecture fit.', body: 'Which parts of your current data platform are already Fabric-compatible on OneLake, and which are not.' },
-  { n: '02', title: 'Redesign vs. reuse.', body: 'What genuinely needs to be rebuilt for Fabric, and what can be migrated with minimal change to your existing ', link: { text: 'Power BI models and pipelines', href: 'https://azure.folio3.com/microsoft-power-platform/' }, tail: '.' },
+  { n: '02', title: 'Redesign vs. reuse.', body: 'What genuinely needs to be rebuilt for Fabric, and what can be migrated with minimal change to your existing ', link: { text: 'Power BI models and pipelines', href: 'https://azure.folio3.com/microsoft-power-platform-services/' }, tail: '.' },
   { n: '03', title: 'Strategy alignment.', body: 'How Microsoft Fabric fits alongside your existing ', link: { text: 'Azure Synapse, Databricks, and Azure Machine Learning', href: 'https://azure.folio3.com/azure-data-analytics/' }, tail: ' investments, not against them.' },
   { n: '04', title: 'Migration approach.', body: 'Whether a full replacement, phased migration, or long-term coexistence with your current stack makes the strongest commercial case.' },
   { n: '05', title: 'Real effort and ROI.', body: 'Honest numbers on migration effort, run cost on Fabric capacity, and payback period, before you commit to an F-SKU tier.' },
@@ -166,7 +166,7 @@ const whyBullets = [
 const relatedServices = [
   { label: 'Azure cloud services', href: 'https://azure.folio3.com/azure-cloud-service/' },
   { label: 'Azure managed services', href: 'https://azure.folio3.com/azure-managed-services/' },
-  { label: 'Microsoft Power Platform', href: 'https://azure.folio3.com/microsoft-power-platform/' },
+  { label: 'Microsoft Power Platform', href: 'https://azure.folio3.com/microsoft-power-platform-services/' },
 ];
 
 const faqs = [
@@ -501,7 +501,7 @@ export default function AnalyticsModernizationAssessmentPage() {
                 body: (
                   <>
                     Where your{' '}
-                    <a href="https://azure.folio3.com/microsoft-power-platform/" className="text-brand underline">
+                    <a href="https://azure.folio3.com/microsoft-power-platform-services/" className="text-brand underline">
                       Power BI reports, semantic models
                     </a>
                     , KPIs, data products, and AI workloads stand today, and how each one lands in Microsoft Fabric with

@@ -753,7 +753,7 @@ export default function HealthcareDataAnalyticsPage() {
           <p className="mx-auto mt-8 max-w-3xl text-center text-body">
             <strong className="text-ink">Bottom line:</strong> Start pre-built when your questions are standard
             healthcare KPIs. Choose a custom build when your workflows are unique. Folio3 offers both, through{' '}
-            <Link href="/azure-data-analytics/healthcare-data-analytics/" className={link}>
+            <Link href="/azure-for-healthcare/" className={link}>
               healthcare data analytics services
             </Link>{' '}
             for custom projects.
