@@ -7,8 +7,8 @@ import { Reveal } from '@/components/ui/Reveal';
 
 const STEPS = [
   { n: 'Step 1', title: 'Schedule a Free Consultation', body: 'Looking to harness Azure at its maximum potential? Just book your 30-minute discovery call with our Azure experts and jumpstart your cloud journey with a personalized consultation session.', icon: '/wp-content/uploads/2023/07/free-consultation-blue.png' },
-  { n: 'Step 2', title: 'Choose the Services that’s right for you', body: 'Our Azure consultants will listen to your business needs and guide you to the best service that fits your budget.', icon: '/wp-content/uploads/2023/07/choose_services_blue.png' },
-  { n: 'Step 3', title: 'Meet with your new Senior-Level Expert', body: 'Sit back and leave the implementation process to our senior-level experts with years of experience and the latest Azure skills.', icon: '/wp-content/uploads/2023/07/senior_level_expert.png' },
+  { n: 'Step 2', title: 'Choose the Services That Are Right for You', body: 'Our Azure consultants will listen to your business needs and guide you to the service that fits your budget.', icon: '/wp-content/uploads/2023/07/choose_services_blue.png' },
+  { n: 'Step 3', title: 'Meet Your Senior Azure Consultant', body: 'Sit back and leave the implementation process to our senior-level experts with years of experience and the latest Azure skills.', icon: '/wp-content/uploads/2023/07/senior_level_expert.png' },
   { n: 'Step 4', title: 'Let the Cloud Empower you', body: 'Experience tangible results with our seamless implementation strategies to help you achieve your goals and drive business success.', icon: '/wp-content/uploads/2023/07/cloud_empover.webp' },
 ];
 
