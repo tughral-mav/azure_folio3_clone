@@ -1,0 +1,200 @@
+{
+  "url": "https://azure.folio3.com/blog/windows-server-2016-end-of-life/",
+  "capturedRobust": true,
+  "meta": {
+    "title": "Windows Server 2016 End of Life: Your Options Before January 2027",
+    "description": "Windows Server 2016 support ends January 12, 2027. Compare upgrading, Extended Security Updates via Azure Arc, and migrating to Azure.",
+    "seoTitle": "Windows Server 2016 End of Life (Jan 2027): Your Options",
+    "seoDescription": "Windows Server 2016 support ends January 12, 2027. Compare upgrading, Extended Security Updates via Azure Arc, and migrating to Azure.",
+    "canonical": "https://azure.folio3.com/blog/windows-server-2016-end-of-life/",
+    "ogImage": "https://azure.folio3.com/wp-content/uploads/2026/12/windows-server-2016-end-of-life.jpg",
+    "h1Count": 1,
+    "datePublished": "2026-12-17",
+    "dateModified": "2026-12-17",
+    "hideDescription": true
+  },
+  "sections": [
+    {
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "Windows Server 2016 End of Life: Your Options Before January 2027"
+        },
+        {
+          "tag": "h2",
+          "text": "What Happens When Windows Server 2016 Reaches End of Life?"
+        },
+        {
+          "tag": "h2",
+          "text": "Your Four Options After Windows Server 2016 End of Support"
+        },
+        {
+          "tag": "h3",
+          "text": "1. Upgrade Windows Server 2016 to 2025"
+        },
+        {
+          "tag": "h3",
+          "text": "2. Purchase Windows Server 2016 Extended Security Updates"
+        },
+        {
+          "tag": "h3",
+          "text": "3. Migrate Windows Server Workloads to Microsoft Azure"
+        },
+        {
+          "tag": "h3",
+          "text": "4. Modernize Legacy Applications"
+        },
+        {
+          "tag": "h2",
+          "text": "Do You Get Free Extended Security Updates by Moving to Azure?"
+        },
+        {
+          "tag": "h2",
+          "text": "How to Prepare for the Windows Server 2016 End of Life"
+        },
+        {
+          "tag": "h2",
+          "text": "Prepare Your Windows Server 2016 Exit Strategy With Folio3"
+        },
+        {
+          "tag": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "tag": "h3",
+          "text": "When does Windows Server 2016 support end?"
+        },
+        {
+          "tag": "h3",
+          "text": "What can I do after Windows Server 2016 reaches end of life?"
+        },
+        {
+          "tag": "h3",
+          "text": "Does moving Windows Server 2016 to Azure provide free ESUs?"
+        },
+        {
+          "tag": "h3",
+          "text": "How long is Windows Server 2025 supported?"
+        },
+        {
+          "tag": "h3",
+          "text": "Do Extended Security Updates include new features or technical support?"
+        },
+        {
+          "tag": "h3",
+          "text": "Can I upgrade directly from Windows Server 2016 to Windows Server 2025?"
+        }
+      ],
+      "paragraphs": [
+        "Windows Server 2016 End of Life Date: January 12, 2027",
+        "Microsoft will end extended support for Windows Server 2016 on January 12, 2027. After this date, organizations will no longer receive regular security updates for the operating system unless they have eligible Extended Security Update (ESU) coverage.",
+        "For businesses running legacy applications, databases, file servers, and other critical workloads on Windows Server 2016, the deadline presents an important infrastructure decision.",
+        "Should you upgrade to a newer operating system, migrate to Microsoft Azure, purchase additional security coverage, or modernize your applications altogether?",
+        "The right answer depends on your application dependencies, infrastructure costs, security requirements, and long-term cloud strategy.",
+        "Windows Server 2016 reached the end of mainstream support in January 2022. The upcoming end of extended support marks the conclusion of its standard Microsoft support lifecycle.",
+        "According to Microsoft's Windows Server release information, January 12, 2027, is the end-of-support deadline.",
+        "While your servers will continue to operate, running an unsupported operating system introduces several risks:",
+        "Security vulnerabilities: Newly discovered vulnerabilities may remain unpatched without ESU coverage.",
+        "Compliance challenges: Unsupported infrastructure can complicate regulatory compliance and security audits.",
+        "Application compatibility: Software vendors may discontinue support for applications running on older operating systems.",
+        "Operational risk: Aging infrastructure can increase maintenance complexity and make recovery more difficult.",
+        "Technical debt: Delaying modernization can make future migrations more expensive and complicated.",
+        "End of support does not mean that your infrastructure immediately stops functioning. It means that continuing to operate it requires a more deliberate approach to risk management.",
+        "Organizations have four primary paths for addressing the upcoming deadline.",
+        "Upgrading to Windows Server 2025 allows organizations to retain a familiar Windows Server environment while moving to an actively supported operating system.",
+        "Microsoft supports a direct in-place upgrade from Windows Server 2016 to Windows Server 2025 for eligible nonclustered systems. However, organizations should evaluate application compatibility, server roles, drivers, and deployment-specific restrictions before proceeding.",
+        "A successful upgrade should include:",
+        "An inventory of installed applications and dependencies.",
+        "Hardware and operating system compatibility checks.",
+        "Verified backups and rollback procedures.",
+        "Application testing in a representative environment.",
+        "A scheduled production cutover.",
+        "This approach is particularly suitable for organizations that need to retain workloads on-premises because of regulatory, latency, or operational requirements.",
+        "Extended Security Updates provide temporary protection for eligible organizations that cannot complete their transition before January 2027.",
+        "The Windows Server 2016 ESU program provides up to three additional years of critical and important security updates, extending coverage into January 2030.",
+        "Organizations operating on-premises or in hybrid environments can explore ESU licensing through Azure Arc, subject to Microsoft's eligibility requirements.",
+        "Azure Arc also enables centralized management of servers outside Azure. Organizations can use capabilities such as Azure Update Manager to monitor update compliance across their hybrid infrastructure.",
+        "Learn more about managing hybrid cloud with Azure Arc.",
+        "ESUs should be treated as a temporary measure rather than a permanent infrastructure strategy.",
+        "Migrating to Azure provides an opportunity to address aging infrastructure while reducing dependence on physical servers and data centers.",
+        "Depending on your workloads, Azure migration can involve:",
+        "Rehosting existing applications on Azure Virtual Machines.",
+        "Moving compatible databases to managed Azure database services.",
+        "Replacing traditional backup infrastructure with Azure Backup.",
+        "Improving disaster recovery through Azure Site Recovery.",
+        "Introducing centralized security monitoring and governance.",
+        "Azure Migrate can help organizations discover existing servers, assess dependencies, evaluate Azure readiness, and estimate infrastructure requirements.",
+        "The assessment process is particularly important for organizations running interconnected legacy applications. Moving a server without understanding its database, authentication, and networking dependencies can create unexpected downtime.",
+        "Planning your migration? Book a free migration assessment through Folio3's Azure cloud migration services to evaluate workload readiness and establish a migration roadmap.",
+        "Some Windows Server 2016 workloads may not require a traditional server environment in the future.",
+        "An application modernization strategy can involve moving eligible applications to managed platforms, replacing legacy databases, containerizing services, or redesigning individual application components.",
+        "For example, a legacy web application running on an IIS server could potentially move to Azure App Service after compatibility and architecture assessments.",
+        "Modernization generally requires more effort than a straightforward infrastructure migration. However, it can reduce operating system maintenance, improve deployment flexibility, and address the technical debt that created the original infrastructure challenge.",
+        "Organizations should not assume that moving Windows Server 2016 to Azure automatically provides free ESUs.",
+        "Microsoft introduced a revised pricing approach for new ESU offerings beginning April 1, 2026, including Windows Server 2016. Businesses should assess the applicable ESU charges alongside Azure infrastructure, operating system licensing, and migration expenses.",
+        "Azure Hybrid Benefit may help eligible customers reduce certain Azure licensing costs, but it should be evaluated separately from ESU coverage.",
+        "Review the latest Microsoft Extended Security Updates guidance before finalizing your budget.",
+        "Need help evaluating ESU coverage and Azure Hybrid Benefit? Folio3's Microsoft licensing (CSP) team can help you assess your licensing options.",
+        "With the January 2027 deadline approaching, organizations should prioritize the workloads that represent the greatest business and security risk.",
+        "For organizations with limited internal infrastructure resources, Azure managed services can also support ongoing cloud operations after migration.",
+        "The Windows Server 2016 end-of-support deadline is an opportunity to evaluate whether your existing infrastructure still meets your business requirements.",
+        "Folio3 helps organizations assess legacy workloads, evaluate migration and modernization options, plan Azure infrastructure, and establish an operational strategy beyond end of support.",
+        "Get a Windows Server 2016 exit plan before January 12. Speak with our Azure Cloud Service team to determine the right transition path for your business.",
+        "Windows Server 2016 reaches the end of extended support on January 12, 2027. Regular security updates will end unless eligible Extended Security Update coverage is in place.",
+        "You can upgrade to a supported operating system such as Windows Server 2025, purchase eligible Extended Security Updates, migrate workloads to Azure, or modernize legacy applications.",
+        "Not automatically. Microsoft's revised ESU pricing approach applies to Windows Server 2016. Organizations should confirm current licensing terms and account for ESU costs when evaluating migration.",
+        "Microsoft's published lifecycle provides mainstream support through November 2029 and extended support through November 2034.",
+        "No. ESUs provide eligible security updates. They do not restore the operating system's regular support lifecycle or provide new features.",
+        "Yes, eligible nonclustered installations support a direct in-place upgrade. Application compatibility, server roles, and other upgrade restrictions should be assessed beforehand."
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://azure.folio3.com/wp-content/uploads/2026/12/windows-server-2016-end-of-life.jpg",
+      "alt": "Windows Server 2016 end of support timeline and four migration paths before January 2027"
+    }
+  ],
+  "bgImages": [],
+  "bodyHtml": "<p><strong>Windows Server 2016 End of Life Date: January 12, 2027</strong></p>\n<p>Microsoft will end extended support for Windows Server 2016 on January 12, 2027. After this date, organizations will no longer receive regular security updates for the operating system unless they have eligible Extended Security Update (ESU) coverage.</p>\n<p>For businesses running legacy applications, databases, file servers, and other critical workloads on Windows Server 2016, the deadline presents an important infrastructure decision.</p>\n<p>Should you upgrade to a newer operating system, migrate to Microsoft Azure, purchase additional security coverage, or modernize your applications altogether?</p>\n<p>The right answer depends on your application dependencies, infrastructure costs, security requirements, and long-term cloud strategy.</p>\n<h2 id=\"what-happens-when-windows-server-2016-reaches-end-of-life\">What Happens When Windows Server 2016 Reaches End of Life?</h2>\n<p>Windows Server 2016 reached the end of mainstream support in January 2022. The upcoming end of extended support marks the conclusion of its standard Microsoft support lifecycle.</p>\n<p>According to <a href=\"https://learn.microsoft.com/en-us/windows/release-health/windows-server-release-info\" target=\"_blank\" rel=\"noopener\">Microsoft's Windows Server release information</a>, January 12, 2027, is the end-of-support deadline.</p>\n<p>While your servers will continue to operate, running an unsupported operating system introduces several risks:</p>\n<ul>\n<li><strong>Security vulnerabilities:</strong> Newly discovered vulnerabilities may remain unpatched without ESU coverage.</li>\n<li><strong>Compliance challenges:</strong> Unsupported infrastructure can complicate regulatory compliance and security audits.</li>\n<li><strong>Application compatibility:</strong> Software vendors may discontinue support for applications running on older operating systems.</li>\n<li><strong>Operational risk:</strong> Aging infrastructure can increase maintenance complexity and make recovery more difficult.</li>\n<li><strong>Technical debt:</strong> Delaying modernization can make future migrations more expensive and complicated.</li>\n</ul>\n<p>End of support does not mean that your infrastructure immediately stops functioning. It means that continuing to operate it requires a more deliberate approach to risk management.</p>\n<h2 id=\"your-four-options-after-windows-server-2016-end-of-support\">Your Four Options After Windows Server 2016 End of Support</h2>\n<p>Organizations have four primary paths for addressing the upcoming deadline.</p>\n<figure class=\"wp-block-table\"><table><thead><tr><th>Option</th><th>Best Suited For</th><th>Key Consideration</th></tr></thead><tbody>\n<tr><td>Upgrade to Windows Server 2025</td><td>Organizations retaining their existing infrastructure</td><td>Application and hardware compatibility</td></tr>\n<tr><td>Purchase Extended Security Updates</td><td>Businesses requiring additional migration time</td><td>Temporary protection and licensing costs</td></tr>\n<tr><td>Migrate to Azure</td><td>Organizations reducing on-premises infrastructure</td><td>Migration planning and ongoing cloud costs</td></tr>\n<tr><td>Modernize applications</td><td>Businesses addressing long-term technical debt</td><td>Greater upfront development effort</td></tr>\n</tbody></table></figure>\n<h3 id=\"1-upgrade-windows-server-2016-to-2025\">1. Upgrade Windows Server 2016 to 2025</h3>\n<p>Upgrading to Windows Server 2025 allows organizations to retain a familiar Windows Server environment while moving to an actively supported operating system.</p>\n<p>Microsoft supports a direct in-place upgrade from Windows Server 2016 to Windows Server 2025 for eligible nonclustered systems. However, organizations should evaluate application compatibility, server roles, drivers, and deployment-specific restrictions before proceeding.</p>\n<p>A successful upgrade should include:</p>\n<ul>\n<li>An inventory of installed applications and dependencies.</li>\n<li>Hardware and operating system compatibility checks.</li>\n<li>Verified backups and rollback procedures.</li>\n<li>Application testing in a representative environment.</li>\n<li>A scheduled production cutover.</li>\n</ul>\n<p>This approach is particularly suitable for organizations that need to retain workloads on-premises because of regulatory, latency, or operational requirements.</p>\n<h3 id=\"2-purchase-windows-server-2016-extended-security-updates\">2. Purchase Windows Server 2016 Extended Security Updates</h3>\n<p>Extended Security Updates provide temporary protection for eligible organizations that cannot complete their transition before January 2027.</p>\n<p>The Windows Server 2016 ESU program provides up to three additional years of critical and important security updates, extending coverage into January 2030.</p>\n<p>Organizations operating on-premises or in hybrid environments can explore ESU licensing through Azure Arc, subject to Microsoft's eligibility requirements.</p>\n<p>Azure Arc also enables centralized management of servers outside Azure. Organizations can use capabilities such as Azure Update Manager to monitor update compliance across their hybrid infrastructure.</p>\n<p>Learn more about <a href=\"https://azure.folio3.com/blog/managing-hybrid-cloud-with-azure-arc/\">managing hybrid cloud with Azure Arc</a>.</p>\n<p>ESUs should be treated as a temporary measure rather than a permanent infrastructure strategy.</p>\n<h3 id=\"3-migrate-windows-server-workloads-to-microsoft-azure\">3. Migrate Windows Server Workloads to Microsoft Azure</h3>\n<p>Migrating to Azure provides an opportunity to address aging infrastructure while reducing dependence on physical servers and data centers.</p>\n<p>Depending on your workloads, Azure migration can involve:</p>\n<ul>\n<li>Rehosting existing applications on Azure Virtual Machines.</li>\n<li>Moving compatible databases to managed Azure database services.</li>\n<li>Replacing traditional backup infrastructure with Azure Backup.</li>\n<li>Improving disaster recovery through Azure Site Recovery.</li>\n<li>Introducing centralized security monitoring and governance.</li>\n</ul>\n<p>Azure Migrate can help organizations discover existing servers, assess dependencies, evaluate Azure readiness, and estimate infrastructure requirements.</p>\n<p>The assessment process is particularly important for organizations running interconnected legacy applications. Moving a server without understanding its database, authentication, and networking dependencies can create unexpected downtime.</p>\n<p><strong>Planning your migration?</strong> Book a free migration assessment through Folio3's <a href=\"https://azure.folio3.com/azure-cloud/cloud-migration/\">Azure cloud migration services</a> to evaluate workload readiness and establish a migration roadmap.</p>\n<h3 id=\"4-modernize-legacy-applications\">4. Modernize Legacy Applications</h3>\n<p>Some Windows Server 2016 workloads may not require a traditional server environment in the future.</p>\n<p>An application modernization strategy can involve moving eligible applications to managed platforms, replacing legacy databases, containerizing services, or redesigning individual application components.</p>\n<p>For example, a legacy web application running on an IIS server could potentially move to Azure App Service after compatibility and architecture assessments.</p>\n<p>Modernization generally requires more effort than a straightforward infrastructure migration. However, it can reduce operating system maintenance, improve deployment flexibility, and address the technical debt that created the original infrastructure challenge.</p>\n<h2 id=\"do-you-get-free-extended-security-updates-by-moving-to-azure\">Do You Get Free Extended Security Updates by Moving to Azure?</h2>\n<p>Organizations should not assume that moving Windows Server 2016 to Azure automatically provides free ESUs.</p>\n<p>Microsoft introduced a revised pricing approach for new ESU offerings beginning April 1, 2026, including Windows Server 2016. Businesses should assess the applicable ESU charges alongside Azure infrastructure, operating system licensing, and migration expenses.</p>\n<p>Azure Hybrid Benefit may help eligible customers reduce certain Azure licensing costs, but it should be evaluated separately from ESU coverage.</p>\n<p>Review the latest <a href=\"https://learn.microsoft.com/en-us/lifecycle/faq/extended-security-updates\" target=\"_blank\" rel=\"noopener\">Microsoft Extended Security Updates guidance</a> before finalizing your budget.</p>\n<p>Need help evaluating ESU coverage and Azure Hybrid Benefit? Folio3's <a href=\"https://azure.folio3.com/microsoft-licensing-process/\">Microsoft licensing (CSP)</a> team can help you assess your licensing options.</p>\n<h2 id=\"how-to-prepare-for-the-windows-server-2016-end-of-life\">How to Prepare for the Windows Server 2016 End of Life</h2>\n<p>With the January 2027 deadline approaching, organizations should prioritize the workloads that represent the greatest business and security risk.</p>\n<figure class=\"wp-block-table\"><table><thead><tr><th>Step</th><th>Action</th></tr></thead><tbody>\n<tr><td>Inventory</td><td>Identify all Windows Server 2016 installations and their owners.</td></tr>\n<tr><td>Classify</td><td>Determine application criticality, dependencies, and compliance requirements.</td></tr>\n<tr><td>Assess</td><td>Evaluate upgrade, migration, modernization, and ESU eligibility.</td></tr>\n<tr><td>Budget</td><td>Estimate transition costs and temporary security coverage.</td></tr>\n<tr><td>Test</td><td>Validate application compatibility, backups, and recovery procedures.</td></tr>\n<tr><td>Execute</td><td>Move workloads in prioritized migration or upgrade waves.</td></tr>\n<tr><td>Monitor</td><td>Track performance, security, and operational stability after transition.</td></tr>\n</tbody></table></figure>\n<p>For organizations with limited internal infrastructure resources, <a href=\"https://azure.folio3.com/azure-managed-services/\">Azure managed services</a> can also support ongoing cloud operations after migration.</p>\n<h2 id=\"prepare-your-windows-server-2016-exit-strategy-with-folio3\">Prepare Your Windows Server 2016 Exit Strategy With Folio3</h2>\n<p>The Windows Server 2016 end-of-support deadline is an opportunity to evaluate whether your existing infrastructure still meets your business requirements.</p>\n<p>Folio3 helps organizations assess legacy workloads, evaluate migration and modernization options, plan Azure infrastructure, and establish an operational strategy beyond end of support.</p>\n<p><strong>Get a Windows Server 2016 exit plan before January 12.</strong> Speak with our <a href=\"https://azure.folio3.com/azure-cloud-service/\">Azure Cloud Service</a> team to determine the right transition path for your business.</p>\n<h2 id=\"frequently-asked-questions\">Frequently Asked Questions</h2>\n<h3 id=\"when-does-windows-server-2016-support-end\">When does Windows Server 2016 support end?</h3>\n<p>Windows Server 2016 reaches the end of extended support on January 12, 2027. Regular security updates will end unless eligible Extended Security Update coverage is in place.</p>\n<h3 id=\"what-can-i-do-after-windows-server-2016-reaches-end-of-life\">What can I do after Windows Server 2016 reaches end of life?</h3>\n<p>You can upgrade to a supported operating system such as Windows Server 2025, purchase eligible Extended Security Updates, migrate workloads to Azure, or modernize legacy applications.</p>\n<h3 id=\"does-moving-windows-server-2016-to-azure-provide-free-esus\">Does moving Windows Server 2016 to Azure provide free ESUs?</h3>\n<p>Not automatically. Microsoft's revised ESU pricing approach applies to Windows Server 2016. Organizations should confirm current licensing terms and account for ESU costs when evaluating migration.</p>\n<h3 id=\"how-long-is-windows-server-2025-supported\">How long is Windows Server 2025 supported?</h3>\n<p>Microsoft's published lifecycle provides mainstream support through November 2029 and extended support through November 2034.</p>\n<h3 id=\"do-extended-security-updates-include-new-features-or-technical-support\">Do Extended Security Updates include new features or technical support?</h3>\n<p>No. ESUs provide eligible security updates. They do not restore the operating system's regular support lifecycle or provide new features.</p>\n<h3 id=\"can-i-upgrade-directly-from-windows-server-2016-to-windows-server-2025\">Can I upgrade directly from Windows Server 2016 to Windows Server 2025?</h3>\n<p>Yes, eligible nonclustered installations support a direct in-place upgrade. Application compatibility, server roles, and other upgrade restrictions should be assessed beforehand.</p>",
+  "faq": [
+    {
+      "q": "When does Windows Server 2016 support end?",
+      "a": "Windows Server 2016 reaches the end of extended support on January 12, 2027. Regular security updates will end unless eligible Extended Security Update coverage is in place."
+    },
+    {
+      "q": "What can I do after Windows Server 2016 reaches end of life?",
+      "a": "You can upgrade to a supported operating system such as Windows Server 2025, purchase eligible Extended Security Updates, migrate workloads to Azure, or modernize legacy applications."
+    },
+    {
+      "q": "Does moving Windows Server 2016 to Azure provide free ESUs?",
+      "a": "Not automatically. Microsoft's revised ESU pricing approach applies to Windows Server 2016. Organizations should confirm current licensing terms and account for ESU costs when evaluating migration."
+    },
+    {
+      "q": "How long is Windows Server 2025 supported?",
+      "a": "Microsoft's published lifecycle provides mainstream support through November 2029 and extended support through November 2034."
+    },
+    {
+      "q": "Do Extended Security Updates include new features or technical support?",
+      "a": "No. ESUs provide eligible security updates. They do not restore the operating system's regular support lifecycle or provide new features."
+    },
+    {
+      "q": "Can I upgrade directly from Windows Server 2016 to Windows Server 2025?",
+      "a": "Yes, eligible nonclustered installations support a direct in-place upgrade. Application compatibility, server roles, and other upgrade restrictions should be assessed beforehand."
+    }
+  ],
+  "related": [
+    {
+      "title": "",
+      "href": "/blog/managing-hybrid-cloud-with-azure-arc/"
+    },
+    {
+      "title": "",
+      "href": "/blog/azure-coud-migration-tools/"
+    },
+    {
+      "title": "",
+      "href": "/blog/data-warehouse-modernization-azure/"
+    }
+  ]
+}
