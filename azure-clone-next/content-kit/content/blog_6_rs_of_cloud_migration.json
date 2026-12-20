@@ -1,0 +1,236 @@
+{
+  "url": "https://azure.folio3.com/blog/6-rs-of-cloud-migration/",
+  "capturedRobust": true,
+  "meta": {
+    "title": "The 6 Rs of Cloud Migration: Rehost vs Replatform vs Refactor, Explained",
+    "description": "The 6 Rs of cloud migration explained with Azure examples: when to lift-and-shift, replatform or refactor each workload, with cost and risk compared.",
+    "seoTitle": "6 Rs of Cloud Migration: Rehost vs Replatform vs Refactor",
+    "seoDescription": "The 6 Rs of cloud migration explained with Azure examples: when to lift-and-shift, replatform or refactor each workload, with cost and risk compared.",
+    "canonical": "https://azure.folio3.com/blog/6-rs-of-cloud-migration/",
+    "ogImage": "https://azure.folio3.com/wp-content/uploads/2026/12/6-rs-of-cloud-migration.jpg",
+    "h1Count": 1,
+    "datePublished": "2026-12-20",
+    "dateModified": "2026-12-20",
+    "hideDescription": true
+  },
+  "sections": [
+    {
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "The 6 Rs of Cloud Migration: Rehost vs Replatform vs Refactor, Explained"
+        },
+        {
+          "tag": "h2",
+          "text": "What Are the 6 Rs of Cloud Migration?"
+        },
+        {
+          "tag": "h2",
+          "text": "Understanding the Six Cloud Migration Strategies"
+        },
+        {
+          "tag": "h3",
+          "text": "1. Rehost: Lift and Shift Your Existing Workloads"
+        },
+        {
+          "tag": "h3",
+          "text": "2. Replatform: Improve the Hosting Environment Without Rebuilding the Application"
+        },
+        {
+          "tag": "h3",
+          "text": "3. Refactor: Modernize Applications for the Cloud"
+        },
+        {
+          "tag": "h3",
+          "text": "4. Repurchase: Replace an Existing Application"
+        },
+        {
+          "tag": "h3",
+          "text": "5. Retain: Keep Selected Workloads Where They Are"
+        },
+        {
+          "tag": "h3",
+          "text": "6. Retire: Remove Applications That No Longer Deliver Value"
+        },
+        {
+          "tag": "h2",
+          "text": "Lift and Shift vs Replatform vs Refactor"
+        },
+        {
+          "tag": "h2",
+          "text": "Why Do Companies Modernize Applications as Part of Cloud Migration?"
+        },
+        {
+          "tag": "h2",
+          "text": "How to Choose the Right Cloud Migration Strategy"
+        },
+        {
+          "tag": "h2",
+          "text": "Build a Workload-Specific Migration Roadmap With Folio3"
+        },
+        {
+          "tag": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "tag": "h3",
+          "text": "What are the 6 Rs of cloud migration?"
+        },
+        {
+          "tag": "h3",
+          "text": "What is the difference between lift and shift and replatforming?"
+        },
+        {
+          "tag": "h3",
+          "text": "Why do companies modernize applications during cloud migration?"
+        },
+        {
+          "tag": "h3",
+          "text": "Which cloud migration strategy is the fastest?"
+        },
+        {
+          "tag": "h3",
+          "text": "Can organizations use multiple cloud migration strategies?"
+        }
+      ],
+      "paragraphs": [
+        "Not every application should follow the same path to the cloud.",
+        "A stable accounting application with minimal development requirements may only need to move to a cloud-based virtual machine. A customer-facing platform experiencing performance problems may require significant architectural improvements. Meanwhile, an application that duplicates functionality available elsewhere in the organization may not need to migrate at all.",
+        "The challenge is determining which approach delivers the right balance of business value, migration effort, operational risk, and long-term cost.",
+        "The 6 Rs of cloud migration provide a framework for making that decision at the individual workload level.",
+        "The six commonly used cloud migration strategies are rehost, replatform, refactor, repurchase, retain, and retire. Each represents a different approach to managing an existing application during a cloud transformation.",
+        "Different cloud adoption frameworks use variations of these strategies. Some include relocation as a seventh R, while Microsoft\u2019s Cloud Adoption Framework also distinguishes rebuilding, rearchitecting, and replacing workloads.",
+        "The underlying principle remains consistent: assess each application individually rather than applying one migration strategy to the entire IT estate.",
+        "Rehosting, commonly known as lift and shift migration, involves moving applications to cloud infrastructure with minimal changes to their existing configuration or code.",
+        "For example, an organization operating Windows Server virtual machines in its own data center can migrate compatible workloads to Azure Virtual Machines.",
+        "The applications continue operating in a familiar environment, while the underlying physical infrastructure is replaced by cloud-based resources.",
+        "Rehosting is particularly suitable when:",
+        "A data center contract is approaching expiration.",
+        "Existing hardware requires replacement.",
+        "Applications are stable and meet business requirements.",
+        "Organizations need to minimize development effort during migration.",
+        "Legacy applications have limited compatibility with managed cloud platforms.",
+        "The primary limitation is that rehosting does not automatically resolve existing application problems.",
+        "An inefficient application may remain inefficient in Azure. Organizations also continue to manage many operating system, application maintenance, and licensing responsibilities.",
+        "Rehosting can therefore be an effective first step, but it should not prevent subsequent modernization.",
+        "Replatforming involves moving an application to a different platform while preserving most of its existing functionality and architecture.",
+        "Unlike rehosting, replatforming introduces selected changes that allow organizations to benefit from managed cloud services.",
+        "For example, a business could migrate a compatible SQL Server database from an on-premises server to Azure SQL Managed Instance.",
+        "Depending on the service and configuration, Microsoft assumes responsibility for elements of infrastructure maintenance, operating system patching, backups, and availability.",
+        "Another example is moving a compatible web application from a self-managed IIS server to Azure App Service.",
+        "Replatforming is suitable when:",
+        "Infrastructure maintenance consumes significant IT resources.",
+        "Applications are compatible with managed cloud services.",
+        "Organizations want to reduce operational overhead without extensive redevelopment.",
+        "Existing platforms introduce avoidable availability or scaling limitations.",
+        "Replatforming requires more assessment and testing than a straightforward rehost. Database compatibility, authentication methods, application dependencies, and platform restrictions must be evaluated before migration.",
+        "Refactoring involves modifying an application\u2019s code to improve its maintainability, performance, or suitability for cloud environments.",
+        "More extensive structural changes may constitute rearchitecting or rebuilding, depending on the scope of the project.",
+        "Consider an order-processing application that handles all transactions through a single application component. During periods of high demand, the entire application must scale even when only one function requires additional capacity.",
+        "A modernization initiative could separate selected processing functions into independently scalable components, subject to the application\u2019s technical requirements.",
+        "Azure services such as Azure Functions, Azure Container Apps, and Azure Service Bus can support these architectural changes.",
+        "Refactoring is particularly relevant when existing code creates persistent operational problems or restricts the organization\u2019s ability to introduce new functionality.",
+        "It typically requires greater development investment than rehosting or replatforming, but it can also address limitations that infrastructure migration alone cannot resolve.",
+        "Repurchasing involves replacing an existing application with an alternative commercial product, often delivered through a software-as-a-service model.",
+        "For example, a company maintaining a custom-built customer relationship management system may determine that Microsoft Dynamics 365 Sales provides the functionality it needs without maintaining the original application.",
+        "Repurchasing can reduce custom development and infrastructure responsibilities, but it introduces other considerations:",
+        "Data migration and historical record retention.",
+        "Business process changes.",
+        "Integration requirements.",
+        "User training and adoption.",
+        "Subscription licensing costs.",
+        "Functional gaps between the old and new systems.",
+        "The decision should be based on business process suitability and total cost of ownership, not simply the availability of a replacement product.",
+        "Not every workload needs to move to the cloud immediately.",
+        "Some applications may have hardware dependencies, latency requirements, regulatory restrictions, or vendor limitations that make migration impractical.",
+        "Retaining these workloads can be appropriate when the existing environment continues to meet business requirements.",
+        "Organizations adopting a hybrid cloud model can use services such as Azure Arc to extend certain management and governance capabilities to supported infrastructure outside Azure.",
+        "Retained workloads should still be reviewed periodically. Changes in hardware support, application compatibility, business requirements, or operating costs may create a stronger case for migration in the future.",
+        "Cloud migration provides an opportunity to identify applications that are no longer necessary.",
+        "These may include duplicate reporting systems, discontinued business applications, unused servers, or legacy tools replaced by newer platforms.",
+        "Retiring unnecessary workloads prevents organizations from paying to migrate, secure, and maintain applications that provide limited business value.",
+        "Before decommissioning an application, teams should confirm:",
+        "Whether any users still depend on it.",
+        "Whether other applications exchange data with it.",
+        "Whether historical records must be retained.",
+        "Whether regulatory or contractual retention requirements apply.",
+        "Whether replacement functionality is operational.",
+        "Retirement is an important part of migration planning because reducing the number of workloads can simplify the entire cloud transformation.",
+        "Rehosting, replatforming, and refactoring are frequently compared because all three involve retaining an existing application\u2019s core business functionality.",
+        "However, they differ significantly in implementation effort and potential long-term benefits.",
+        "Lift-and-shift migration moves a workload with relatively few changes. Replatforming introduces managed services or a more suitable hosting platform. Refactoring addresses limitations within the application itself.",
+        "The most appropriate strategy depends on the workload\u2019s business importance, technical condition, modernization requirements, and available resources.",
+        "Moving an application to Azure changes where it operates. It does not necessarily change how efficiently it operates.",
+        "A direct migration can carry existing technical debt, licensing obligations, resource inefficiencies, and maintenance requirements into the cloud.",
+        "Modernization becomes particularly valuable when an application:",
+        "Requires frequent releases or functionality updates.",
+        "Experiences recurring performance issues.",
+        "Cannot scale efficiently during demand fluctuations.",
+        "Depends on unsupported application components.",
+        "Requires considerable manual maintenance.",
+        "Limits integration with newer business systems.",
+        "For these workloads, combining migration with targeted modernization can help organizations improve application agility and reduce long-term operational complexity.",
+        "Explore the reasons to modernize your app with Azure to understand where modernization can deliver additional value.",
+        "Looking for a practical Azure infrastructure example? Explore Folio3\u2019s Daraz Azure hosting case for an example of cloud delivery in practice.",
+        "Organizations should begin by evaluating the business and technical characteristics of each application.",
+        "The following decision framework provides a starting point.",
+        "The initial strategy should then be validated through a workload assessment.",
+        "Azure Migrate and other cloud migration tools for Azure can help organizations collect infrastructure information, identify dependencies, and evaluate migration readiness.",
+        "Not sure which strategy fits each application? Get a free migration assessment through Folio3\u2019s Azure cloud migration services.",
+        "A successful cloud migration is not measured solely by the number of applications moved to Azure.",
+        "It also depends on whether those applications operate reliably, meet business requirements, and deliver appropriate value after migration.",
+        "Folio3 helps organizations assess existing applications, identify dependencies, evaluate modernization opportunities, and establish migration strategies suited to individual workloads.",
+        "Map each workload to the right R with our Azure Cloud Service team.",
+        "The six commonly used strategies are rehost, replatform, refactor, repurchase, retain, and retire. Some frameworks introduce relocation or distinguish additional modernization approaches.",
+        "Lift and shift moves an application to cloud infrastructure with minimal changes. Replatforming introduces a more suitable platform or managed service, generally requiring limited application modifications.",
+        "Modernization can address technical debt, improve scalability, reduce infrastructure maintenance, and support faster application development. These benefits may not be achieved through infrastructure migration alone.",
+        "Rehosting is often among the quickest strategies for compatible workloads because it requires relatively few application changes. Dependencies, data volumes, and testing requirements still influence migration timelines.",
+        "Yes. Most organizations benefit from selecting migration strategies at the workload level. A single migration program may involve rehosting some applications, replatforming databases, refactoring business-critical systems, and retiring redundant workloads."
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://azure.folio3.com/wp-content/uploads/2026/12/6-rs-of-cloud-migration.jpg",
+      "alt": "The 6 Rs of cloud migration: rehost, replatform and refactor compared, plus repurchase, retain and retire"
+    }
+  ],
+  "bgImages": [],
+  "bodyHtml": "<p>Not every application should follow the same path to the cloud.</p>\n<p>A stable accounting application with minimal development requirements may only need to move to a cloud-based virtual machine. A customer-facing platform experiencing performance problems may require significant architectural improvements. Meanwhile, an application that duplicates functionality available elsewhere in the organization may not need to migrate at all.</p>\n<p>The challenge is determining which approach delivers the right balance of business value, migration effort, operational risk, and long-term cost.</p>\n<p>The 6 Rs of cloud migration provide a framework for making that decision at the individual workload level.</p>\n<h2 id=\"what-are-the-6-rs-of-cloud-migration\">What Are the 6 Rs of Cloud Migration?</h2>\n<p>The six commonly used cloud migration strategies are rehost, replatform, refactor, repurchase, retain, and retire. Each represents a different approach to managing an existing application during a cloud transformation.</p>\n<figure class=\"wp-block-table\"><table>\n<thead><tr><th>Migration Strategy</th><th>What It Means</th><th>Azure Example</th></tr></thead>\n<tbody>\n<tr><td>Rehost</td><td>Move an application with minimal changes</td><td>Migrate an on-premises server to Azure Virtual Machines</td></tr>\n<tr><td>Replatform</td><td>Move an application to a more suitable platform with limited changes</td><td>Move a compatible SQL Server database to Azure SQL Managed Instance</td></tr>\n<tr><td>Refactor</td><td>Modify application code or architecture to improve cloud suitability</td><td>Redesign application components using Azure Functions or managed services</td></tr>\n<tr><td>Repurchase</td><td>Replace an existing application with a commercial solution</td><td>Replace an on-premises CRM with Dynamics 365 Sales</td></tr>\n<tr><td>Retain</td><td>Keep a workload in its existing environment</td><td>Retain a specialized manufacturing system on-premises</td></tr>\n<tr><td>Retire</td><td>Decommission an application that is no longer required</td><td>Remove a redundant reporting application after validating its dependencies</td></tr>\n</tbody>\n</table></figure>\n<p>Different cloud adoption frameworks use variations of these strategies. Some include relocation as a seventh R, while Microsoft&#8217;s Cloud Adoption Framework also distinguishes rebuilding, rearchitecting, and replacing workloads.</p>\n<p>The underlying principle remains consistent: assess each application individually rather than applying one migration strategy to the entire IT estate.</p>\n<h2 id=\"understanding-the-six-cloud-migration-strategies\">Understanding the Six Cloud Migration Strategies</h2>\n<h3 id=\"1-rehost-lift-and-shift-your-existing-workloads\">1. Rehost: Lift and Shift Your Existing Workloads</h3>\n<p>Rehosting, commonly known as lift and shift migration, involves moving applications to cloud infrastructure with minimal changes to their existing configuration or code.</p>\n<p>For example, an organization operating Windows Server virtual machines in its own data center can migrate compatible workloads to Azure Virtual Machines.</p>\n<p>The applications continue operating in a familiar environment, while the underlying physical infrastructure is replaced by cloud-based resources.</p>\n<p><strong>Rehosting is particularly suitable when:</strong></p>\n<ul>\n<li>A data center contract is approaching expiration.</li>\n<li>Existing hardware requires replacement.</li>\n<li>Applications are stable and meet business requirements.</li>\n<li>Organizations need to minimize development effort during migration.</li>\n<li>Legacy applications have limited compatibility with managed cloud platforms.</li>\n</ul>\n<p>The primary limitation is that rehosting does not automatically resolve existing application problems.</p>\n<p>An inefficient application may remain inefficient in Azure. Organizations also continue to manage many operating system, application maintenance, and licensing responsibilities.</p>\n<p>Rehosting can therefore be an effective first step, but it should not prevent subsequent modernization.</p>\n<h3 id=\"2-replatform-improve-the-hosting-environment-without-rebuilding-the-application\">2. Replatform: Improve the Hosting Environment Without Rebuilding the Application</h3>\n<p>Replatforming involves moving an application to a different platform while preserving most of its existing functionality and architecture.</p>\n<p>Unlike rehosting, replatforming introduces selected changes that allow organizations to benefit from managed cloud services.</p>\n<p>For example, a business could migrate a compatible SQL Server database from an on-premises server to Azure SQL Managed Instance.</p>\n<p>Depending on the service and configuration, Microsoft assumes responsibility for elements of infrastructure maintenance, operating system patching, backups, and availability.</p>\n<p>Another example is moving a compatible web application from a self-managed IIS server to Azure App Service.</p>\n<p><strong>Replatforming is suitable when:</strong></p>\n<ul>\n<li>Infrastructure maintenance consumes significant IT resources.</li>\n<li>Applications are compatible with managed cloud services.</li>\n<li>Organizations want to reduce operational overhead without extensive redevelopment.</li>\n<li>Existing platforms introduce avoidable availability or scaling limitations.</li>\n</ul>\n<p>Replatforming requires more assessment and testing than a straightforward rehost. Database compatibility, authentication methods, application dependencies, and platform restrictions must be evaluated before migration.</p>\n<h3 id=\"3-refactor-modernize-applications-for-the-cloud\">3. Refactor: Modernize Applications for the Cloud</h3>\n<p>Refactoring involves modifying an application&#8217;s code to improve its maintainability, performance, or suitability for cloud environments.</p>\n<p>More extensive structural changes may constitute rearchitecting or rebuilding, depending on the scope of the project.</p>\n<p>Consider an order-processing application that handles all transactions through a single application component. During periods of high demand, the entire application must scale even when only one function requires additional capacity.</p>\n<p>A modernization initiative could separate selected processing functions into independently scalable components, subject to the application&#8217;s technical requirements.</p>\n<p>Azure services such as Azure Functions, Azure Container Apps, and Azure Service Bus can support these architectural changes.</p>\n<p>Refactoring is particularly relevant when existing code creates persistent operational problems or restricts the organization&#8217;s ability to introduce new functionality.</p>\n<p>It typically requires greater development investment than rehosting or replatforming, but it can also address limitations that infrastructure migration alone cannot resolve.</p>\n<h3 id=\"4-repurchase-replace-an-existing-application\">4. Repurchase: Replace an Existing Application</h3>\n<p>Repurchasing involves replacing an existing application with an alternative commercial product, often delivered through a software-as-a-service model.</p>\n<p>For example, a company maintaining a custom-built customer relationship management system may determine that Microsoft Dynamics 365 Sales provides the functionality it needs without maintaining the original application.</p>\n<p>Repurchasing can reduce custom development and infrastructure responsibilities, but it introduces other considerations:</p>\n<ul>\n<li>Data migration and historical record retention.</li>\n<li>Business process changes.</li>\n<li>Integration requirements.</li>\n<li>User training and adoption.</li>\n<li>Subscription licensing costs.</li>\n<li>Functional gaps between the old and new systems.</li>\n</ul>\n<p>The decision should be based on business process suitability and total cost of ownership, not simply the availability of a replacement product.</p>\n<h3 id=\"5-retain-keep-selected-workloads-where-they-are\">5. Retain: Keep Selected Workloads Where They Are</h3>\n<p>Not every workload needs to move to the cloud immediately.</p>\n<p>Some applications may have hardware dependencies, latency requirements, regulatory restrictions, or vendor limitations that make migration impractical.</p>\n<p>Retaining these workloads can be appropriate when the existing environment continues to meet business requirements.</p>\n<p>Organizations adopting a hybrid cloud model can use services such as Azure Arc to extend certain management and governance capabilities to supported infrastructure outside Azure.</p>\n<p>Retained workloads should still be reviewed periodically. Changes in hardware support, application compatibility, business requirements, or operating costs may create a stronger case for migration in the future.</p>\n<h3 id=\"6-retire-remove-applications-that-no-longer-deliver-value\">6. Retire: Remove Applications That No Longer Deliver Value</h3>\n<p>Cloud migration provides an opportunity to identify applications that are no longer necessary.</p>\n<p>These may include duplicate reporting systems, discontinued business applications, unused servers, or legacy tools replaced by newer platforms.</p>\n<p>Retiring unnecessary workloads prevents organizations from paying to migrate, secure, and maintain applications that provide limited business value.</p>\n<p>Before decommissioning an application, teams should confirm:</p>\n<ul>\n<li>Whether any users still depend on it.</li>\n<li>Whether other applications exchange data with it.</li>\n<li>Whether historical records must be retained.</li>\n<li>Whether regulatory or contractual retention requirements apply.</li>\n<li>Whether replacement functionality is operational.</li>\n</ul>\n<p>Retirement is an important part of migration planning because reducing the number of workloads can simplify the entire cloud transformation.</p>\n<h2 id=\"lift-and-shift-vs-replatform-vs-refactor\">Lift and Shift vs Replatform vs Refactor</h2>\n<p>Rehosting, replatforming, and refactoring are frequently compared because all three involve retaining an existing application&#8217;s core business functionality.</p>\n<p>However, they differ significantly in implementation effort and potential long-term benefits.</p>\n<figure class=\"wp-block-table\"><table>\n<thead><tr><th>Factor</th><th>Rehost</th><th>Replatform</th><th>Refactor</th></tr></thead>\n<tbody>\n<tr><td>Migration effort</td><td>Relatively low</td><td>Moderate</td><td>Moderate to high</td></tr>\n<tr><td>Application changes</td><td>Minimal</td><td>Limited</td><td>Potentially substantial</td></tr>\n<tr><td>Upfront investment</td><td>Generally lower</td><td>Moderate</td><td>Generally higher</td></tr>\n<tr><td>Migration risk</td><td>Lower for compatible, stable workloads</td><td>Depends on platform compatibility</td><td>Depends on development and testing scope</td></tr>\n<tr><td>Operational savings</td><td>Variable</td><td>Potentially greater through managed services</td><td>Depends on architecture improvements</td></tr>\n<tr><td>Technical debt reduction</td><td>Limited</td><td>Partial</td><td>Potentially significant</td></tr>\n<tr><td>Best use case</td><td>Rapid infrastructure transition</td><td>Reducing platform maintenance</td><td>Addressing application limitations</td></tr>\n</tbody>\n</table></figure>\n<p>Lift-and-shift migration moves a workload with relatively few changes. Replatforming introduces managed services or a more suitable hosting platform. Refactoring addresses limitations within the application itself.</p>\n<p>The most appropriate strategy depends on the workload&#8217;s business importance, technical condition, modernization requirements, and available resources.</p>\n<h2 id=\"why-do-companies-modernize-applications-as-part-of-cloud-migration\">Why Do Companies Modernize Applications as Part of Cloud Migration?</h2>\n<p>Moving an application to Azure changes where it operates. It does not necessarily change how efficiently it operates.</p>\n<p>A direct migration can carry existing technical debt, licensing obligations, resource inefficiencies, and maintenance requirements into the cloud.</p>\n<p>Modernization becomes particularly valuable when an application:</p>\n<ul>\n<li>Requires frequent releases or functionality updates.</li>\n<li>Experiences recurring performance issues.</li>\n<li>Cannot scale efficiently during demand fluctuations.</li>\n<li>Depends on unsupported application components.</li>\n<li>Requires considerable manual maintenance.</li>\n<li>Limits integration with newer business systems.</li>\n</ul>\n<p>For these workloads, combining migration with targeted modernization can help organizations improve application agility and reduce long-term operational complexity.</p>\n<p>Explore the <a href=\"/blog/modernize-your-app-with-azure/\">reasons to modernize your app with Azure</a> to understand where modernization can deliver additional value.</p>\n<p><strong>Looking for a practical Azure infrastructure example?</strong> Explore Folio3&#8217;s <a href=\"/daraz/\">Daraz Azure hosting case</a> for an example of cloud delivery in practice.</p>\n<h2 id=\"how-to-choose-the-right-cloud-migration-strategy\">How to Choose the Right Cloud Migration Strategy</h2>\n<p>Organizations should begin by evaluating the business and technical characteristics of each application.</p>\n<p>The following decision framework provides a starting point.</p>\n<figure class=\"wp-block-table\"><table>\n<thead><tr><th>Question</th><th>If Yes</th><th>If No</th></tr></thead>\n<tbody>\n<tr><td>Is the application still necessary?</td><td>Continue assessment</td><td>Consider retirement</td></tr>\n<tr><td>Can a commercial product meet its requirements?</td><td>Evaluate repurchasing</td><td>Continue assessment</td></tr>\n<tr><td>Must it remain in its current environment?</td><td>Consider retention</td><td>Continue assessment</td></tr>\n<tr><td>Does its existing functionality and architecture meet business needs?</td><td>Evaluate rehosting or replatforming</td><td>Evaluate refactoring</td></tr>\n<tr><td>Can a managed platform reduce maintenance without major changes?</td><td>Consider replatforming</td><td>Consider rehosting or deeper modernization</td></tr>\n</tbody>\n</table></figure>\n<p>The initial strategy should then be validated through a workload assessment.</p>\n<p>Azure Migrate and other <a href=\"/blog/azure-coud-migration-tools/\">cloud migration tools for Azure</a> can help organizations collect infrastructure information, identify dependencies, and evaluate migration readiness.</p>\n<p><strong>Not sure which strategy fits each application?</strong> Get a free migration assessment through Folio3&#8217;s <a href=\"/azure-cloud/cloud-migration/\">Azure cloud migration services</a>.</p>\n<h2 id=\"build-a-workload-specific-migration-roadmap-with-folio3\">Build a Workload-Specific Migration Roadmap With Folio3</h2>\n<p>A successful cloud migration is not measured solely by the number of applications moved to Azure.</p>\n<p>It also depends on whether those applications operate reliably, meet business requirements, and deliver appropriate value after migration.</p>\n<p>Folio3 helps organizations assess existing applications, identify dependencies, evaluate modernization opportunities, and establish migration strategies suited to individual workloads.</p>\n<p><strong>Map each workload to the right R with our <a href=\"/azure-cloud-service/\">Azure Cloud Service</a> team.</strong></p>\n<h2 id=\"frequently-asked-questions\">Frequently Asked Questions</h2>\n<h3 id=\"what-are-the-6-rs-of-cloud-migration\">What are the 6 Rs of cloud migration?</h3>\n<p>The six commonly used strategies are rehost, replatform, refactor, repurchase, retain, and retire. Some frameworks introduce relocation or distinguish additional modernization approaches.</p>\n<h3 id=\"what-is-the-difference-between-lift-and-shift-and-replatforming\">What is the difference between lift and shift and replatforming?</h3>\n<p>Lift and shift moves an application to cloud infrastructure with minimal changes. Replatforming introduces a more suitable platform or managed service, generally requiring limited application modifications.</p>\n<h3 id=\"why-do-companies-modernize-applications-during-cloud-migration\">Why do companies modernize applications during cloud migration?</h3>\n<p>Modernization can address technical debt, improve scalability, reduce infrastructure maintenance, and support faster application development. These benefits may not be achieved through infrastructure migration alone.</p>\n<h3 id=\"which-cloud-migration-strategy-is-the-fastest\">Which cloud migration strategy is the fastest?</h3>\n<p>Rehosting is often among the quickest strategies for compatible workloads because it requires relatively few application changes. Dependencies, data volumes, and testing requirements still influence migration timelines.</p>\n<h3 id=\"can-organizations-use-multiple-cloud-migration-strategies\">Can organizations use multiple cloud migration strategies?</h3>\n<p>Yes. Most organizations benefit from selecting migration strategies at the workload level. A single migration program may involve rehosting some applications, replatforming databases, refactoring business-critical systems, and retiring redundant workloads.</p>\n",
+  "faq": [
+    {
+      "q": "What are the 6 Rs of cloud migration?",
+      "a": "The six commonly used strategies are rehost, replatform, refactor, repurchase, retain, and retire. Some frameworks introduce relocation or distinguish additional modernization approaches."
+    },
+    {
+      "q": "What is the difference between lift and shift and replatforming?",
+      "a": "Lift and shift moves an application to cloud infrastructure with minimal changes. Replatforming introduces a more suitable platform or managed service, generally requiring limited application modifications."
+    },
+    {
+      "q": "Why do companies modernize applications during cloud migration?",
+      "a": "Modernization can address technical debt, improve scalability, reduce infrastructure maintenance, and support faster application development. These benefits may not be achieved through infrastructure migration alone."
+    },
+    {
+      "q": "Which cloud migration strategy is the fastest?",
+      "a": "Rehosting is often among the quickest strategies for compatible workloads because it requires relatively few application changes. Dependencies, data volumes, and testing requirements still influence migration timelines."
+    },
+    {
+      "q": "Can organizations use multiple cloud migration strategies?",
+      "a": "Yes. Most organizations benefit from selecting migration strategies at the workload level. A single migration program may involve rehosting some applications, replatforming databases, refactoring business-critical systems, and retiring redundant workloads."
+    }
+  ],
+  "related": [
+    {
+      "title": "",
+      "href": "/blog/azure-coud-migration-tools/"
+    },
+    {
+      "title": "",
+      "href": "/blog/azure-landing-zone/"
+    },
+    {
+      "title": "",
+      "href": "/blog/modernize-your-app-with-azure/"
+    }
+  ]
+}
