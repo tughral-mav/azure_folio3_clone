@@ -1,0 +1,284 @@
+{
+  "url": "https://azure.folio3.com/blog/power-bi-semantic-model/",
+  "capturedRobust": true,
+  "meta": {
+    "title": "What Is a Power BI Semantic Model? (And Why Your Reports Depend on It)",
+    "description": "Power BI semantic models explained: what they hold, storage modes, why one governed model beats many datasets, and how to fix failed refreshes.",
+    "seoTitle": "What Is a Power BI Semantic Model? Guide + Refresh Fixes",
+    "seoDescription": "Power BI semantic models explained: what they hold, storage modes, why one governed model beats many datasets, and how to fix failed refreshes.",
+    "canonical": "https://azure.folio3.com/blog/power-bi-semantic-model/",
+    "ogImage": "https://azure.folio3.com/wp-content/uploads/2026/12/power-bi-semantic-model.jpg",
+    "h1Count": 1,
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "hideDescription": true
+  },
+  "sections": [
+    {
+      "headings": [
+        {
+          "tag": "h1",
+          "text": "What Is a Power BI Semantic Model? (And Why Your Reports Depend on It)"
+        },
+        {
+          "tag": "h2",
+          "text": "What Is a Semantic Model in Power BI?"
+        },
+        {
+          "tag": "h2",
+          "text": "What Does a Power BI Semantic Model Contain?"
+        },
+        {
+          "tag": "h3",
+          "text": "Tables and Relationships"
+        },
+        {
+          "tag": "h3",
+          "text": "Measures and Business Logic"
+        },
+        {
+          "tag": "h3",
+          "text": "Security and Access Controls"
+        },
+        {
+          "tag": "h2",
+          "text": "Why Do Analytics Teams Build Semantic Models for Business Reporting?"
+        },
+        {
+          "tag": "h2",
+          "text": "Power BI Semantic Model Storage Modes"
+        },
+        {
+          "tag": "h3",
+          "text": "Import Mode"
+        },
+        {
+          "tag": "h3",
+          "text": "DirectQuery"
+        },
+        {
+          "tag": "h3",
+          "text": "Composite Models"
+        },
+        {
+          "tag": "h3",
+          "text": "Direct Lake"
+        },
+        {
+          "tag": "h2",
+          "text": "One Semantic Model, Many Reports: Enabling Self-Service Analytics"
+        },
+        {
+          "tag": "h3",
+          "text": "How Does Self-Service Reporting Reduce Analytics Workloads?"
+        },
+        {
+          "tag": "h2",
+          "text": "How to Troubleshoot Failed Power BI Semantic Model Refreshes"
+        },
+        {
+          "tag": "h3",
+          "text": "Step 1: Review Refresh History"
+        },
+        {
+          "tag": "h3",
+          "text": "Step 2: Check Credentials and Gateway Connectivity"
+        },
+        {
+          "tag": "h3",
+          "text": "Step 3: Investigate Source Changes"
+        },
+        {
+          "tag": "h3",
+          "text": "Step 4: Evaluate Refresh Performance"
+        },
+        {
+          "tag": "h3",
+          "text": "Step 5: Review Capacity and Scheduling"
+        },
+        {
+          "tag": "h2",
+          "text": "Why Semantic Models Matter for Copilot and Fabric IQ"
+        },
+        {
+          "tag": "h2",
+          "text": "From Fragmented Data to Reliable Business Reporting"
+        },
+        {
+          "tag": "h2",
+          "text": "Build a Trusted Reporting Foundation With Folio3"
+        },
+        {
+          "tag": "h2",
+          "text": "Frequently Asked Questions"
+        },
+        {
+          "tag": "h3",
+          "text": "What is a Power BI semantic model?"
+        },
+        {
+          "tag": "h3",
+          "text": "Is a Power BI semantic model the same as a dataset?"
+        },
+        {
+          "tag": "h3",
+          "text": "Why do analytics teams build semantic models?"
+        },
+        {
+          "tag": "h3",
+          "text": "Which storage modes are available in Power BI semantic models?"
+        },
+        {
+          "tag": "h3",
+          "text": "Why does a Power BI semantic model refresh fail?"
+        },
+        {
+          "tag": "h3",
+          "text": "How do semantic models relate to Copilot and Fabric IQ?"
+        }
+      ],
+      "paragraphs": [
+        "A Power BI semantic model is a reusable data model that connects underlying data sources to business reports through defined tables, relationships, calculations, and security rules. Analytics teams build semantic models so multiple reports can use consistent business definitions without recreating the same logic independently.",
+        "Imagine a finance department reporting monthly revenue of $2.4 million while the sales department reports $2.6 million for the same period.",
+        "Both teams use Power BI. Both access data from the organization\u2019s ERP system. However, their reports calculate revenue differently.",
+        "One includes returned orders, while the other excludes them. One uses invoice dates, while the other uses order dates.",
+        "The problem is not necessarily the dashboards. It is the absence of a shared definition of the data behind them.",
+        "Power BI semantic models help organizations address this challenge by establishing a governed foundation for business reporting.",
+        "A semantic model translates underlying data structures into concepts that business users can understand and analyze.",
+        "It provides a layer between source systems and reporting experiences, allowing users to work with familiar business measures such as revenue, gross margin, inventory turnover, and outstanding receivables.",
+        "In November 2023, Microsoft renamed the Power BI dataset content type to semantic model to better reflect its role in enterprise analytics.",
+        "A semantic model can support multiple Power BI reports, Excel-based analysis, and eligible AI-powered analytics experiences.",
+        "A semantic model includes several components that work together to define how business information is organized, calculated, and accessed.",
+        "Tables organize information into business entities and transactional records.",
+        "A typical retail semantic model may include sales transactions, customers, products, stores, and dates.",
+        "Relationships allow Power BI to connect these tables so users can analyze sales by product category, customer segment, location, or reporting period.",
+        "A well-designed model frequently uses a star schema, where transactional fact tables connect to descriptive dimension tables.",
+        "Measures define how business metrics are calculated.",
+        "Power BI uses Data Analysis Expressions (DAX) to support calculations such as total sales, gross profit, year-over-year growth, and inventory turnover.",
+        "Instead of rebuilding these calculations across multiple reports, analytics teams can define and maintain them within a shared semantic model.",
+        "For example, once finance approves the definition of net revenue, other authorized reports can reuse that measure rather than independently calculating it.",
+        "Semantic models can incorporate security requirements through capabilities such as row-level security and object-level security.",
+        "Row-level security can restrict users to relevant records, while object-level security can restrict access to particular tables or columns.",
+        "For example, regional managers may use the same sales report while viewing information only for their assigned territories.",
+        "Security configurations must be tested against user permissions and workspace roles before reports are distributed.",
+        "Organizations frequently collect data from multiple systems, including ERP platforms, CRM applications, ecommerce stores, spreadsheets, and operational databases.",
+        "Without a governed reporting layer, individual analytics teams may independently transform this data and create their own business calculations.",
+        "Over time, this introduces several problems:",
+        "Different reports present inconsistent performance metrics.",
+        "Analysts repeatedly prepare and transform the same information.",
+        "Business users depend on technical teams for routine reporting.",
+        "Updating a business definition requires changes across numerous reports.",
+        "Maintaining security and data access becomes more complicated.",
+        "A well-managed semantic model allows organizations to reuse approved data structures and business definitions across reporting experiences.",
+        "The result is not automatically accurate reporting, but a more manageable foundation for establishing and maintaining consistency.",
+        "Selecting an appropriate storage approach influences report performance, data freshness, infrastructure requirements, and capacity consumption.",
+        "Import mode loads data into Power BI\u2019s analytical engine.",
+        "It often provides strong interactive report performance because the model can answer queries without contacting the original source for every interaction.",
+        "However, imported data needs to be refreshed to reflect changes in the underlying systems.",
+        "Large imported models also require appropriate memory and capacity resources.",
+        "DirectQuery allows Power BI to query the underlying source during report interactions rather than importing all the relevant data into the model.",
+        "This can be useful when data freshness requirements or data volumes make full imports less suitable.",
+        "Report performance depends significantly on the underlying source, query design, network connectivity, and workload conditions.",
+        "Composite models allow organizations to combine compatible storage modes or data connections within a single modeling approach.",
+        "For example, an organization might import historical sales data while accessing selected operational information through DirectQuery.",
+        "The design must account for relationships, performance, source compatibility, and security behavior.",
+        "Direct Lake is available in Microsoft Fabric and provides a semantic modeling approach over supported data stored in OneLake.",
+        "It can reduce the need for traditional full data imports while supporting analytical performance.",
+        "Organizations should evaluate capacity requirements, model limitations, and applicable Direct Lake behavior before selecting it for production workloads.",
+        "Learn how these capabilities support Power BI dashboards in Fabric.",
+        "One of the most valuable characteristics of a Power BI semantic model is its reusability.",
+        "Consider an organization using Microsoft Dynamics 365 Business Central as its ERP system.",
+        "A governed semantic model could provide approved measures and dimensions for finance, sales, purchasing, and inventory analysis.",
+        "Authorized teams could then create different reports using that shared foundation.",
+        "Finance could monitor gross profit and receivables. Sales could analyze customer and product performance. Purchasing could track supplier spending and inventory requirements.",
+        "Each department would have a reporting experience tailored to its responsibilities without independently rebuilding the same calculations.",
+        "This approach is sometimes implemented using thin reports, where report files connect to an existing semantic model instead of maintaining their own full data model.",
+        "Self-service reporting allows authorized business users to explore approved data, create visualizations, and answer routine questions without requesting a new data preparation project for every report.",
+        "Analytics teams can focus on maintaining shared models, improving data quality, and supporting more complex analytical requirements.",
+        "However, self-service reporting still requires governance.",
+        "Organizations should establish ownership, access permissions, documentation, approved model definitions, and processes for requesting changes.",
+        "Semantic model refresh failures can disrupt reporting and reduce confidence in business data.",
+        "The first step is determining whether the issue originates in the data source, gateway, credentials, model, or available infrastructure capacity.",
+        "Inspect the semantic model\u2019s refresh history in the Power BI service.",
+        "Identify the recorded error, affected data source, and whether the problem occurs consistently or intermittently.",
+        "Confirm that authentication credentials remain valid and that any required on-premises data gateway is operational.",
+        "Gateway configuration, expired credentials, and network changes can prevent successful refreshes.",
+        "Changes to source tables or columns may invalidate existing transformations and model dependencies.",
+        "Review recent database, ERP, or application updates and adjust the model accordingly.",
+        "Large data volumes and inefficient transformations can increase refresh durations.",
+        "Consider improving source queries, removing unnecessary data, and implementing incremental refresh where supported.",
+        "Competing workloads may contribute to refresh failures or performance degradation.",
+        "Review capacity utilization and ensure refresh schedules align with the availability of upstream data.",
+        "For organizations operating across regions, understanding timezones in Power BI is also important when coordinating reporting and refresh schedules.",
+        "Refreshes keep failing? Folio3\u2019s Power BI services team can help troubleshoot and improve existing semantic models.",
+        "Semantic models are becoming increasingly important as organizations introduce AI-powered reporting and conversational analytics.",
+        "Copilot in Power BI uses relevant report and model context to help answer questions, generate report content, and summarize insights.",
+        "If business definitions are ambiguous or calculations are inconsistent, AI-generated responses may reflect those underlying problems.",
+        "Preparing a semantic model for AI involves maintaining meaningful field names, documented measures, appropriate permissions, and relevant business definitions.",
+        "Microsoft Fabric IQ extends this approach by connecting analytical models with a broader representation of business entities and relationships.",
+        "Read our guide to what Fabric IQ is to explore how semantic models and ontologies support AI agents.",
+        "Reliable analytics requires more than creating visualizations.",
+        "Folio3\u2019s work with SLB illustrates the importance of improving the processes that feed reporting systems.",
+        "Through an Azure-powered data ingestion and reporting solution, Folio3 reports that SLB\u2019s OFMP team achieved 99.9% data accuracy.",
+        "See SLB\u2019s 99.9% data accuracy case to understand how automated data processing can support more reliable reporting.",
+        "Whether your organization is experiencing inconsistent reporting, recurring refresh failures, or difficulty scaling self-service analytics, the underlying data model should be part of the assessment.",
+        "Folio3 helps organizations design semantic models, integrate business data, improve reporting performance, and establish governed analytics environments using Power BI and Microsoft Fabric.",
+        "Get one trusted model for every report: talk to our Azure Analytics Services team.",
+        "A Power BI semantic model is a reusable analytical model containing tables, relationships, calculations, and security definitions that support business reporting.",
+        "Microsoft renamed the Power BI dataset content type to semantic model in November 2023. The new terminology reflects its broader analytical and business modeling capabilities.",
+        "They establish reusable business definitions and provide a governed data foundation for multiple reports, reducing duplicated work and inconsistent calculations.",
+        "Power BI supports Import, DirectQuery, composite modeling approaches, and Direct Lake in Microsoft Fabric, among other applicable table-level storage configurations.",
+        "Common causes include expired credentials, gateway problems, source schema changes, inefficient queries, timeouts, permission issues, and capacity limitations.",
+        "Semantic models provide curated business information that can support Copilot\u2019s analytical responses. They also form a core component of Microsoft Fabric IQ\u2019s broader business context capabilities."
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "https://azure.folio3.com/wp-content/uploads/2026/12/power-bi-semantic-model.jpg",
+      "alt": "What is a Power BI semantic model: one governed model with shared tables, measures and security feeding many reports"
+    }
+  ],
+  "bgImages": [],
+  "bodyHtml": "<p><strong>A Power BI semantic model is a reusable data model that connects underlying data sources to business reports through defined tables, relationships, calculations, and security rules. Analytics teams build semantic models so multiple reports can use consistent business definitions without recreating the same logic independently.</strong></p>\n<p>Imagine a finance department reporting monthly revenue of $2.4 million while the sales department reports $2.6 million for the same period.</p>\n<p>Both teams use Power BI. Both access data from the organization&#8217;s ERP system. However, their reports calculate revenue differently.</p>\n<p>One includes returned orders, while the other excludes them. One uses invoice dates, while the other uses order dates.</p>\n<p>The problem is not necessarily the dashboards. It is the absence of a shared definition of the data behind them.</p>\n<p>Power BI semantic models help organizations address this challenge by establishing a governed foundation for business reporting.</p>\n<h2 id=\"what-is-a-semantic-model-in-power-bi\">What Is a Semantic Model in Power BI?</h2>\n<p>A semantic model translates underlying data structures into concepts that business users can understand and analyze.</p>\n<p>It provides a layer between source systems and reporting experiences, allowing users to work with familiar business measures such as revenue, gross margin, inventory turnover, and outstanding receivables.</p>\n<p>In November 2023, Microsoft renamed the Power BI dataset content type to semantic model to better reflect its role in enterprise analytics.</p>\n<p>A semantic model can support multiple Power BI reports, Excel-based analysis, and eligible AI-powered analytics experiences.</p>\n<h2 id=\"what-does-a-power-bi-semantic-model-contain\">What Does a Power BI Semantic Model Contain?</h2>\n<p>A semantic model includes several components that work together to define how business information is organized, calculated, and accessed.</p>\n<figure class=\"wp-block-table\"><table>\n<thead><tr><th>Component</th><th>Purpose</th><th>Example</th></tr></thead>\n<tbody>\n<tr><td>Tables</td><td>Organize business data</td><td>Customers, products, sales transactions</td></tr>\n<tr><td>Relationships</td><td>Connect related records</td><td>Sales transactions linked to products</td></tr>\n<tr><td>Measures</td><td>Calculate business metrics</td><td>Revenue, gross profit, sales growth</td></tr>\n<tr><td>Hierarchies</td><td>Support structured analysis</td><td>Year, quarter, month, day</td></tr>\n<tr><td>Security roles</td><td>Restrict access to relevant data</td><td>Regional sales managers see their assigned regions</td></tr>\n<tr><td>Metadata</td><td>Describe business concepts and fields</td><td>Definitions, descriptions, display names</td></tr>\n</tbody>\n</table></figure>\n<h3 id=\"tables-and-relationships\">Tables and Relationships</h3>\n<p>Tables organize information into business entities and transactional records.</p>\n<p>A typical retail semantic model may include sales transactions, customers, products, stores, and dates.</p>\n<p>Relationships allow Power BI to connect these tables so users can analyze sales by product category, customer segment, location, or reporting period.</p>\n<p>A well-designed model frequently uses a star schema, where transactional fact tables connect to descriptive dimension tables.</p>\n<h3 id=\"measures-and-business-logic\">Measures and Business Logic</h3>\n<p>Measures define how business metrics are calculated.</p>\n<p>Power BI uses Data Analysis Expressions (DAX) to support calculations such as total sales, gross profit, year-over-year growth, and inventory turnover.</p>\n<p>Instead of rebuilding these calculations across multiple reports, analytics teams can define and maintain them within a shared semantic model.</p>\n<p>For example, once finance approves the definition of net revenue, other authorized reports can reuse that measure rather than independently calculating it.</p>\n<h3 id=\"security-and-access-controls\">Security and Access Controls</h3>\n<p>Semantic models can incorporate security requirements through capabilities such as row-level security and object-level security.</p>\n<p>Row-level security can restrict users to relevant records, while object-level security can restrict access to particular tables or columns.</p>\n<p>For example, regional managers may use the same sales report while viewing information only for their assigned territories.</p>\n<p>Security configurations must be tested against user permissions and workspace roles before reports are distributed.</p>\n<h2 id=\"why-do-analytics-teams-build-semantic-models-for-business-reporting\">Why Do Analytics Teams Build Semantic Models for Business Reporting?</h2>\n<p>Organizations frequently collect data from multiple systems, including ERP platforms, CRM applications, ecommerce stores, spreadsheets, and operational databases.</p>\n<p>Without a governed reporting layer, individual analytics teams may independently transform this data and create their own business calculations.</p>\n<p>Over time, this introduces several problems:</p>\n<ul>\n<li>Different reports present inconsistent performance metrics.</li>\n<li>Analysts repeatedly prepare and transform the same information.</li>\n<li>Business users depend on technical teams for routine reporting.</li>\n<li>Updating a business definition requires changes across numerous reports.</li>\n<li>Maintaining security and data access becomes more complicated.</li>\n</ul>\n<p>A well-managed semantic model allows organizations to reuse approved data structures and business definitions across reporting experiences.</p>\n<p>The result is not automatically accurate reporting, but a more manageable foundation for establishing and maintaining consistency.</p>\n<h2 id=\"power-bi-semantic-model-storage-modes\">Power BI Semantic Model Storage Modes</h2>\n<p>Selecting an appropriate storage approach influences report performance, data freshness, infrastructure requirements, and capacity consumption.</p>\n<figure class=\"wp-block-table\"><table>\n<thead><tr><th>Mode</th><th>How It Works</th><th>Suitable For</th></tr></thead>\n<tbody>\n<tr><td>Import</td><td>Data is loaded into the semantic model and refreshed periodically</td><td>Interactive reporting with predictable data refresh requirements</td></tr>\n<tr><td>DirectQuery</td><td>Queries are sent to the underlying data source</td><td>Scenarios requiring access to source data without a full import</td></tr>\n<tr><td>Composite</td><td>Combines compatible storage modes or model connections</td><td>Workloads with different performance and data freshness requirements</td></tr>\n<tr><td>Direct Lake</td><td>Accesses supported data in OneLake through Fabric&#8217;s semantic modeling capabilities</td><td>Fabric-based analytics over supported lakehouse or warehouse data</td></tr>\n</tbody>\n</table></figure>\n<h3 id=\"import-mode\">Import Mode</h3>\n<p>Import mode loads data into Power BI&#8217;s analytical engine.</p>\n<p>It often provides strong interactive report performance because the model can answer queries without contacting the original source for every interaction.</p>\n<p>However, imported data needs to be refreshed to reflect changes in the underlying systems.</p>\n<p>Large imported models also require appropriate memory and capacity resources.</p>\n<h3 id=\"directquery\">DirectQuery</h3>\n<p>DirectQuery allows Power BI to query the underlying source during report interactions rather than importing all the relevant data into the model.</p>\n<p>This can be useful when data freshness requirements or data volumes make full imports less suitable.</p>\n<p>Report performance depends significantly on the underlying source, query design, network connectivity, and workload conditions.</p>\n<h3 id=\"composite-models\">Composite Models</h3>\n<p>Composite models allow organizations to combine compatible storage modes or data connections within a single modeling approach.</p>\n<p>For example, an organization might import historical sales data while accessing selected operational information through DirectQuery.</p>\n<p>The design must account for relationships, performance, source compatibility, and security behavior.</p>\n<h3 id=\"direct-lake\">Direct Lake</h3>\n<p>Direct Lake is available in Microsoft Fabric and provides a semantic modeling approach over supported data stored in OneLake.</p>\n<p>It can reduce the need for traditional full data imports while supporting analytical performance.</p>\n<p>Organizations should evaluate capacity requirements, model limitations, and applicable Direct Lake behavior before selecting it for production workloads.</p>\n<p>Learn how these capabilities support <a href=\"/blog/power-bi-dashboards-with-microsoft-fabric/\">Power BI dashboards in Fabric</a>.</p>\n<h2 id=\"one-semantic-model-many-reports-enabling-self-service-analytics\">One Semantic Model, Many Reports: Enabling Self-Service Analytics</h2>\n<p>One of the most valuable characteristics of a Power BI semantic model is its reusability.</p>\n<p>Consider an organization using Microsoft Dynamics 365 Business Central as its ERP system.</p>\n<p>A governed semantic model could provide approved measures and dimensions for finance, sales, purchasing, and inventory analysis.</p>\n<p>Authorized teams could then create different reports using that shared foundation.</p>\n<p>Finance could monitor gross profit and receivables. Sales could analyze customer and product performance. Purchasing could track supplier spending and inventory requirements.</p>\n<p>Each department would have a reporting experience tailored to its responsibilities without independently rebuilding the same calculations.</p>\n<p>This approach is sometimes implemented using thin reports, where report files connect to an existing semantic model instead of maintaining their own full data model.</p>\n<h3 id=\"how-does-self-service-reporting-reduce-analytics-workloads\">How Does Self-Service Reporting Reduce Analytics Workloads?</h3>\n<p>Self-service reporting allows authorized business users to explore approved data, create visualizations, and answer routine questions without requesting a new data preparation project for every report.</p>\n<p>Analytics teams can focus on maintaining shared models, improving data quality, and supporting more complex analytical requirements.</p>\n<p>However, self-service reporting still requires governance.</p>\n<p>Organizations should establish ownership, access permissions, documentation, approved model definitions, and processes for requesting changes.</p>\n<h2 id=\"how-to-troubleshoot-failed-power-bi-semantic-model-refreshes\">How to Troubleshoot Failed Power BI Semantic Model Refreshes</h2>\n<p>Semantic model refresh failures can disrupt reporting and reduce confidence in business data.</p>\n<p>The first step is determining whether the issue originates in the data source, gateway, credentials, model, or available infrastructure capacity.</p>\n<figure class=\"wp-block-table\"><table>\n<thead><tr><th>Common Issue</th><th>What to Check</th><th>Potential Resolution</th></tr></thead>\n<tbody>\n<tr><td>Invalid credentials</td><td>Authentication and connection settings</td><td>Update credentials or restore authorized access</td></tr>\n<tr><td>Gateway unavailable</td><td>Gateway status and network connectivity</td><td>Restore connectivity or update the gateway</td></tr>\n<tr><td>Source schema changes</td><td>Renamed, deleted, or modified fields</td><td>Update model queries and affected dependencies</td></tr>\n<tr><td>Refresh timeout</td><td>Query duration and data volumes</td><td>Optimize queries or evaluate incremental refresh</td></tr>\n<tr><td>Capacity limitations</td><td>Memory pressure and competing workloads</td><td>Optimize the model or evaluate capacity sizing</td></tr>\n<tr><td>Incorrect refresh timing</td><td>Source data availability and time-zone settings</td><td>Align schedules with upstream data processing</td></tr>\n<tr><td>Insufficient permissions</td><td>Source and model access</td><td>Restore the appropriate permissions</td></tr>\n</tbody>\n</table></figure>\n<h3 id=\"step-1-review-refresh-history\">Step 1: Review Refresh History</h3>\n<p>Inspect the semantic model&#8217;s refresh history in the Power BI service.</p>\n<p>Identify the recorded error, affected data source, and whether the problem occurs consistently or intermittently.</p>\n<h3 id=\"step-2-check-credentials-and-gateway-connectivity\">Step 2: Check Credentials and Gateway Connectivity</h3>\n<p>Confirm that authentication credentials remain valid and that any required on-premises data gateway is operational.</p>\n<p>Gateway configuration, expired credentials, and network changes can prevent successful refreshes.</p>\n<h3 id=\"step-3-investigate-source-changes\">Step 3: Investigate Source Changes</h3>\n<p>Changes to source tables or columns may invalidate existing transformations and model dependencies.</p>\n<p>Review recent database, ERP, or application updates and adjust the model accordingly.</p>\n<h3 id=\"step-4-evaluate-refresh-performance\">Step 4: Evaluate Refresh Performance</h3>\n<p>Large data volumes and inefficient transformations can increase refresh durations.</p>\n<p>Consider improving source queries, removing unnecessary data, and implementing incremental refresh where supported.</p>\n<h3 id=\"step-5-review-capacity-and-scheduling\">Step 5: Review Capacity and Scheduling</h3>\n<p>Competing workloads may contribute to refresh failures or performance degradation.</p>\n<p>Review capacity utilization and ensure refresh schedules align with the availability of upstream data.</p>\n<p>For organizations operating across regions, understanding <a href=\"/blog/implementing-timezones-in-power-bi/\">timezones in Power BI</a> is also important when coordinating reporting and refresh schedules.</p>\n<p><strong>Refreshes keep failing?</strong> Folio3&#8217;s <a href=\"/power-bi-services/\">Power BI services</a> team can help troubleshoot and improve existing semantic models.</p>\n<h2 id=\"why-semantic-models-matter-for-copilot-and-fabric-iq\">Why Semantic Models Matter for Copilot and Fabric IQ</h2>\n<p>Semantic models are becoming increasingly important as organizations introduce AI-powered reporting and conversational analytics.</p>\n<p>Copilot in Power BI uses relevant report and model context to help answer questions, generate report content, and summarize insights.</p>\n<p>If business definitions are ambiguous or calculations are inconsistent, AI-generated responses may reflect those underlying problems.</p>\n<p>Preparing a semantic model for AI involves maintaining meaningful field names, documented measures, appropriate permissions, and relevant business definitions.</p>\n<p>Microsoft Fabric IQ extends this approach by connecting analytical models with a broader representation of business entities and relationships.</p>\n<p>Read our guide to what Fabric IQ is to explore how semantic models and ontologies support AI agents.</p>\n<h2 id=\"from-fragmented-data-to-reliable-business-reporting\">From Fragmented Data to Reliable Business Reporting</h2>\n<p>Reliable analytics requires more than creating visualizations.</p>\n<p>Folio3&#8217;s work with SLB illustrates the importance of improving the processes that feed reporting systems.</p>\n<p>Through an Azure-powered data ingestion and reporting solution, Folio3 reports that SLB&#8217;s OFMP team achieved 99.9% data accuracy.</p>\n<p><a href=\"/azure-automated-data-reporting-for-slb/\">See SLB&#8217;s 99.9% data accuracy case</a> to understand how automated data processing can support more reliable reporting.</p>\n<h2 id=\"build-a-trusted-reporting-foundation-with-folio3\">Build a Trusted Reporting Foundation With Folio3</h2>\n<p>Whether your organization is experiencing inconsistent reporting, recurring refresh failures, or difficulty scaling self-service analytics, the underlying data model should be part of the assessment.</p>\n<p>Folio3 helps organizations design semantic models, integrate business data, improve reporting performance, and establish governed analytics environments using Power BI and Microsoft Fabric.</p>\n<p><strong>Get one trusted model for every report: talk to our <a href=\"/azure-data-analytics/\">Azure Analytics Services</a> team.</strong></p>\n<h2 id=\"frequently-asked-questions\">Frequently Asked Questions</h2>\n<h3 id=\"what-is-a-power-bi-semantic-model\">What is a Power BI semantic model?</h3>\n<p>A Power BI semantic model is a reusable analytical model containing tables, relationships, calculations, and security definitions that support business reporting.</p>\n<h3 id=\"is-a-power-bi-semantic-model-the-same-as-a-dataset\">Is a Power BI semantic model the same as a dataset?</h3>\n<p>Microsoft renamed the Power BI dataset content type to semantic model in November 2023. The new terminology reflects its broader analytical and business modeling capabilities.</p>\n<h3 id=\"why-do-analytics-teams-build-semantic-models\">Why do analytics teams build semantic models?</h3>\n<p>They establish reusable business definitions and provide a governed data foundation for multiple reports, reducing duplicated work and inconsistent calculations.</p>\n<h3 id=\"which-storage-modes-are-available-in-power-bi-semantic-models\">Which storage modes are available in Power BI semantic models?</h3>\n<p>Power BI supports Import, DirectQuery, composite modeling approaches, and Direct Lake in Microsoft Fabric, among other applicable table-level storage configurations.</p>\n<h3 id=\"why-does-a-power-bi-semantic-model-refresh-fail\">Why does a Power BI semantic model refresh fail?</h3>\n<p>Common causes include expired credentials, gateway problems, source schema changes, inefficient queries, timeouts, permission issues, and capacity limitations.</p>\n<h3 id=\"how-do-semantic-models-relate-to-copilot-and-fabric-iq\">How do semantic models relate to Copilot and Fabric IQ?</h3>\n<p>Semantic models provide curated business information that can support Copilot&#8217;s analytical responses. They also form a core component of Microsoft Fabric IQ&#8217;s broader business context capabilities.</p>",
+  "faq": [
+    {
+      "q": "What is a Power BI semantic model?",
+      "a": "A Power BI semantic model is a reusable analytical model containing tables, relationships, calculations, and security definitions that support business reporting."
+    },
+    {
+      "q": "Is a Power BI semantic model the same as a dataset?",
+      "a": "Microsoft renamed the Power BI dataset content type to semantic model in November 2023. The new terminology reflects its broader analytical and business modeling capabilities."
+    },
+    {
+      "q": "Why do analytics teams build semantic models?",
+      "a": "They establish reusable business definitions and provide a governed data foundation for multiple reports, reducing duplicated work and inconsistent calculations."
+    },
+    {
+      "q": "Which storage modes are available in Power BI semantic models?",
+      "a": "Power BI supports Import, DirectQuery, composite modeling approaches, and Direct Lake in Microsoft Fabric, among other applicable table-level storage configurations."
+    },
+    {
+      "q": "Why does a Power BI semantic model refresh fail?",
+      "a": "Common causes include expired credentials, gateway problems, source schema changes, inefficient queries, timeouts, permission issues, and capacity limitations."
+    },
+    {
+      "q": "How do semantic models relate to Copilot and Fabric IQ?",
+      "a": "Semantic models provide curated business information that can support Copilot\u2019s analytical responses. They also form a core component of Microsoft Fabric IQ\u2019s broader business context capabilities."
+    }
+  ],
+  "related": [
+    {
+      "title": "",
+      "href": "/blog/power-bi-dashboards-with-microsoft-fabric/"
+    },
+    {
+      "title": "",
+      "href": "/blog/implementing-timezones-in-power-bi/"
+    },
+    {
+      "title": "",
+      "href": "/blog/power-bi-dashboard-vs-report/"
+    }
+  ]
+}
